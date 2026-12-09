@@ -1,0 +1,2 @@
+lincodegen.exe SDV2_27_27_182.1p0_NCF_DSP_RRR_AGG_LIN11_connector.ldf -nDSP_RRR_AGG_LIN11_connector -olin_database -ln -rhs
+pause

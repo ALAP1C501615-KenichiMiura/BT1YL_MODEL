@@ -1,0 +1,1473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 89d6c681-6576-47c0-aeec-c26e19055ceb</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">RL78F13_14Package</_name>
+			<_modifiedTimeWeak type="a">9.30.2026::10:13:23</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_textRTF type="a">{\rtf1\ansi\ansicpg932\deff0\deflang1033\deflangfe1041{\fonttbl{\f0\ftech\fprq13\fcharset128 \'82\'6c\'82\'72 \'83\'53\'83\'56\'83\'62\'83\'4e;}{\f1\ftech\fprq4\fcharset128 \'82\'6c\'82\'72 \'83\'53\'83\'56\'83\'62\'83\'4e;}}%0D
+{\colortbl ;\red2\green0\blue2;}%0D
+\viewkind4\uc1\pard\lang1041\f0\fs20 VER. DATE       NAME            DESCRIPTION \par%0D
+---- ---------- --------------- --------------------------------------------\par%0D
+0.1  2013-04-23 H.Ishikawa      Initial version\par%0D
+0.2  2013-04-23 H.Ishikawa      \'83\'66\'81\'5b\'83\'5e\'83\'56\'81\'5b\'83\'67\'82\'cc\'83\'74\'83\'40\'83\'43\'83\'8b\'96\'bc\'82\'f0\'8f\'43\'90\'b3\'81\'42\par%0D
+0.3  2013-04-25 H.Ishikawa      PIOR\'82\'cc\'8f\'89\'8a\'fa\'89\'bb\'82\'f0\'92\'c7\'89\'c1(\'83\'52\'83\'93\'83\'70\'83\'43\'83\'89\'82\'aa\'91\'ce\'89\'9e\'82\'b5\'82\'bd\'82\'bd\'82\'df)\'81\'42\par%0D
+0.4  2013-04-26 H.Ishikawa      \'8a\'84\'82\'e8\'8d\'9e\'82\'dd\'83\'78\'83\'4e\'83\'5e\'82\'cc\'92\'e8\'8b\'60\'95\'fb\'96\'40\'82\'f0.h\'82\'a9\'82\'e7.c\'82\'c9\'95\'cf\'8d\'58\'81\'42\par%0D
+0.5  2013-05-01 H.Ishikawa      \cf1\lang1024 HOCODIV\'83\'8c\'83\'57\'83\'58\'83\'5e\'82\'f0\'92\'c7\'89\'c1\'81\'42\par%0D
+\cf0\lang1041                                 CLOCK_setModePLL\'82\'f0setModeHighSpeed\'82\'c9\'95\'cf\'8d\'58(PLL\'82\'f0\'93\'e0\'91\'a0\'82\'b5\'82\'c4\'82\'a2\'82\'c8\'82\'a2\'82\'bd\'82\'df)\'81\'42\par%0D
+0.6  2013-05-08 H.Ishikawa      CLOCK_setModeHighSpeed\'82\'f0\'8f\'43\'90\'b3\cf1\lang1024\'81\'42\par%0D
+\cf0\lang1041                                 20PIN\'83\'70\'83\'62\'83\'50\'81\'5b\'83\'57\'82\'c9\'91\'ce\'89\'9e\'81\'42\par%0D
+0.7  2013-05-22 H.Ishikawa      ADC\'82\'ccRead\'8a\'d6\'90\'94\'82\'cc\'83\'60\'83\'83\'83\'6c\'83\'8b\'94\'bb\'92\'e8\'8f\'f0\'8c\'8f\'82\'f0\'8f\'43\'90\'b3\'81\'42\par%0D
+                                GPIO\'82\'c9\'8f\'91\'82\'ab\'8d\'9e\'82\'dd\'97\'70\'82\'cc\'83\'7d\'83\'4e\'83\'8d\'82\'f0\'92\'c7\'89\'c1\'81\'42\par%0D
+0.8  2013-07-11 H.Ishikawa      RESETInterface_IsPowerOnReset()\'82\'cc\'90\'e6\'93\'aa\'95\'b6\'8e\'9a\'82\'f0\'89\'70\'91\'e5\'95\'b6\'8e\'9a\'82\'c9\'95\'cf\'8d\'58\'81\'42\par%0D
+0.9  2013-07-22 H.Ishikawa      INTInterface_DI(), INTInterface_EI()\'82\'cc\'96\'df\'82\'e8\'92\'6c\'82\'c6\'88\'f8\'90\'94\'82\'f0\'95\'cf\'8d\'58\'81\'42\par%0D
+0.10 2013-10-30 H.Ishikawa      64pin\'83\'70\'83\'62\'83\'50\'81\'5b\'83\'57\'8e\'9e\'82\'ccPIM5\'82\'cc\'8f\'89\'8a\'fa\'92\'6c\'82\'f0\'8f\'43\'90\'b3\'81\'42\par%0D
+0.11 2013-11-27 H.Ishikawa      TIMER_Wait1us()\'82\'cc\'95\'73\'97\'76\'82\'c8volatile\'82\'f0\'8d\'ed\'8f\'9c\'81\'42\par%0D
+0.12 2013-12-05 H.Ishikawa      TIMER_Start()\'82\'cc(~TE0)\'82\'c9\'83\'4c\'83\'83\'83\'58\'83\'67\'8e\'ae\'82\'f0\'92\'c7\'89\'c1\'81\'69int=32bit\'8e\'9e\'82\'cc\'90\'c3\'93\'49\'89\'f0\'90\'cd\'91\'ce\'8d\'f4\'81\'6a\'81\'42\par%0D
+0.13 2013-12-13 H.Ishikawa      LLD-REG-RL78F12\'82\'c6mcu_sfr.h\'82\'f0\'8d\'58\'90\'56\'81\'42\par%0D
+0.14 2013-12-18 H.Ishikawa      startup.asm\'82\'c5CPUInitializer_Init\'82\'cc\'8c\'c4\'82\'d1\'8f\'6f\'82\'b5\'82\'c9\'88\'f8\'90\'94\'82\'f0\'92\'c7\'89\'c1\'81\'42\par%0D
+0.15 2013-12-24 H.Ishikawa      LLD-REG-RL78F12\'82\'f0\'8d\'58\'90\'56\'81\'42\par%0D
+0.16 2014-02-04 H.Ishikawa      LLD-REG-RL78F12\'82\'f0\'8d\'58\'90\'56\'81\'42\par%0D
+0.17 2014-02-06 H.Ishikawa      main()\'8a\'d6\'90\'94\'82\'f0TargetMain_Main()\'82\'c9\'95\'cf\'8d\'58\'81\'42\par%0D
+0.18 2014-02-26 H.Ishikawa      \'95\'cf\'8d\'58\'97\'9a\'97\'f0\'82\'f0ActualPackage\'82\'a9\'82\'e7RL78F12Package\'82\'d6\'88\'da\'93\'ae\'81\'42\par%0D
+0.19 2014-03-04 O.Ogawa         HALT\'8a\'d6\'90\'94\'82\'f0\'92\'c7\'89\'c1\'81\'42\par%0D
+0.20 2014-03-13 H.Ishikawa      LLD-REG-RL78F12\'82\'f0\'8d\'58\'90\'56\'81\'69\'83\'73\'83\'93\'94\'7a\'92\'75\'82\'cc\'90\'a7\'8c\'c0\'82\'cc\'90\'e0\'96\'be\'82\'f0\'92\'c7\'89\'c1\'81\'6a\'81\'42\par%0D
+\f1 0.21 2014-11-04 H.Ishikawa      \'89\'70\'8c\'ea\'94\'c5\'82\'cc\'83\'66\'81\'5b\'83\'5e\'83\'56\'81\'5b\'83\'67\'82\'f0\'8d\'ed\'8f\'9c\'81\'42\f0\par%0D
+}</_textRTF>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">9.30.2026::10:13:23</_modifiedTime>
+			<_lastID type="a">3</_lastID>
+			<weakCGTime type="a">9.30.2026::10:13:23</weakCGTime>
+			<strongCGTime type="a">6.15.2026::8:54:9</strongCGTime>
+			<_defaultComposite type="s">GUID 2ed3c2d4-080c-4b9d-8f45-571e4fe01c18</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">4.17.2013::9:0:11</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 11782e3f-0425-4daa-be8b-3f67d3358bf2</value>
+				<value>GUID 88f889ed-80ac-43f1-b3ee-0d2e6ded0ef1</value>
+				<value>GUID 96b4f334-57f0-4636-b3e6-67037a288975</value>
+				<value>GUID 5e040137-8ae6-489a-b557-6a79fcf09c9a</value>
+				<value>GUID d6a08199-aaf6-4bef-a8ce-b8e45b4f01a6</value>
+				<value>GUID 33ac6391-4493-4843-89aa-723aa184fe2f</value>
+				<value>GUID 2ed3c2d4-080c-4b9d-8f45-571e4fe01c18</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IComment type="e">
+			<_id type="a">GUID 11782e3f-0425-4daa-be8b-3f67d3358bf2</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">comment_1</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::2:22:57</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_textRTF type="a">{\rtf1\ansi\ansicpg932\deff0\deflang1033\deflangfe1041{\fonttbl{\f0\froman\fprq10\fcharset186 MS UI Gothic;}{\f1\froman\fprq10\fcharset128 MS UI Gothic;}{\f2\froman\fprq10\fcharset0 MS UI Gothic;}}%0D
+\viewkind4\uc1\pard\lang1041\f0\fs20 MCU\f1\'82\'cc\f2 I/O\f1\'92\'e8\'8b\'60\'82\'cd\'81\'41\f0 CubeSuite\f1\'82\'cc\'83\'66\'83\'6f\'83\'43\'83\'58\'83\'74\'83\'40\'83\'43\'83\'8b\'82\'c5\'92\'e8\'8b\'60\'82\'b3\'82\'ea\'82\'e9\'81\'42\f0 C\f1\'83\'5c\'81\'5b\'83\'58\'82\'c5\'82\'cd\'8b\'9f\'8b\'8b\'82\'b3\'82\'ea\'82\'c8\'82\'a2\'81\'42\par%0D
+\f0\par%0D
+MISRA-C\f1\'83\'60\'83\'46\'83\'62\'83\'4e\'8e\'9e\'82\'cd\'81\'41\f0 mcu_sfr.h\f1\'93\'e0\'82\'c9\'92\'e8\'8b\'60\'82\'f0\'92\'c7\'89\'c1\'82\'b7\'82\'e9\'81\'42\par%0D
+}%0D
+</_textRTF>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">3.16.2026::3:30:7</_modifiedTime>
+			<_lastID type="a">4</_lastID>
+		</IComment>
+		<IComment type="e">
+			<_id type="a">GUID 88f889ed-80ac-43f1-b3ee-0d2e6ded0ef1</_id>
+			<_myState type="a">10240</_myState>
+			<_name type="a">comment_2</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::2:22:57</_modifiedTimeWeak>
+			<_description type="p"><IDescription type="e">
+				<_textRTF type="a">{\rtf1\ansi\ansicpg932\deff0\deflang1033\deflangfe1041{\fonttbl{\f0\fnil\fprq3\fcharset128 MS UI Gothic;}{\f1\fnil\fprq3\fcharset0 MS UI Gothic;}}%0D
+\viewkind4\uc1\pard\lang1041\f0\fs20 TMP-HSI-PORT-RL78F14\'81\'41\'96\'94\'82\'cd\par%0D
+TMP-HSI-PORT-RL78F13_14\'81\'41\'82\'a9\'82\'e7\f1 pf_hal_reg.h\f0\'82\'f0\'90\'b6\'90\'ac\'82\'b7\'82\'e9\'81\'42\par%0D
+\par%0D
+\f1 TMP_HSI\f0\'82\'cd\'81\'41\'88\'c8\'89\'ba\'82\'cc\'82\'a2\'82\'b8\'82\'ea\'82\'a9\'82\'a9\'82\'e7\'93\'fc\'8e\'e8\'89\'c2\'94\'5c\par%0D
+svn://10.10.238.216/PLATFORM/0120_WG2/20_Compiler/10_MCU/RL78\par%0D
+http://aa-fs-80010/gb/auto4/PF/\'83\'7d\'83\'43\'83\'52\'83\'93\'8f\'ee\'95\'f1/RL78\par%0D
+\par%0D
+}%0D
+</_textRTF>
+			</IDescription>
+			</_description>
+			<_modifiedTime type="a">5.15.2026::2:7:11</_modifiedTime>
+			<_lastID type="a">4</_lastID>
+		</IComment>
+		<IEmbededFile type="e">
+			<_id type="a">GUID 96b4f334-57f0-4636-b3e6-67037a288975</_id>
+			<_name type="a">startup.asm</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::8:3:24</_modifiedTime>
+			<_MayNeedToRelocate type="a">0</_MayNeedToRelocate>
+			<_LastKnownFullPath type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\10_Model\10_RL78\UG_BT1YL_RL78_rpy\Rear\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\startup.asm</_LastKnownFullPath>
+		</IEmbededFile>
+		<IEmbededFile type="e">
+			<_id type="a">GUID 5e040137-8ae6-489a-b557-6a79fcf09c9a</_id>
+			<_name type="a">pf_hal_reg.h</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::9:28:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::9:28:38</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_MayNeedToRelocate type="a">0</_MayNeedToRelocate>
+			<_LastKnownFullPath type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\10_Model\10_RL78\UG_BT1YL_RL78_rpy\Rear\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\pf_hal_reg.h</_LastKnownFullPath>
+			<AggregatesList type="e">
+				<value>GUID 251f159f-7127-441b-81de-e73d19c78a79</value>
+			</AggregatesList>
+		</IEmbededFile>
+		<IDependency type="e">
+			<_id type="a">GUID 251f159f-7127-441b-81de-e73d19c78a79</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">TMP_HSI_PORT_RL78F13_14</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::9:28:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::9:28:38</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 60c3fd98-3c3c-4234-b3c6-e12e944d1731</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IEmbededFile</_hm2Class>
+					<_hid type="a">GUID 5e040137-8ae6-489a-b557-6a79fcf09c9a</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IEmbededFile type="e">
+			<_id type="a">GUID d6a08199-aaf6-4bef-a8ce-b8e45b4f01a6</_id>
+			<_name type="a">link.dr</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">6.15.2026::8:54:17</_modifiedTime>
+			<_MayNeedToRelocate type="a">0</_MayNeedToRelocate>
+			<_LastKnownFullPath type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\10_Model\10_RL78\UG_BT1YL_RL78_rpy\Rear\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\link.dr</_LastKnownFullPath>
+		</IEmbededFile>
+		<IDiagram type="e">
+			<_id type="a">GUID 33ac6391-4493-4843-89aa-723aa184fe2f</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Anchor</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Association</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">221,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Comment</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,0,84,96</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,207</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">225,225,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">ControlledFile</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Depends</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">0,16,230</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Object</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,34,84,148</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">12</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Underline@Child.NameCompartment@Name</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">121,122,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Package</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,0,216,151</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">12</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">221,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">McuSfrDependencies</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::9:28:40</_modifiedTime>
+			<_lastModifiedTime type="a">5.15.2026::9:28:40</_lastModifiedTime>
+			<m_hReferencedDiagram type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_hReferencedDiagram>
+			<_defaultSubsystem type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hid type="a">GUID 89d6c681-6576-47c0-aeec-c26e19055ceb</_hid>
+				</IHandle>
+			</_defaultSubsystem>
+			<AggregatesList type="e">
+				<value>GUID e3705b48-42a8-4277-9c4d-542c71334152</value>
+			</AggregatesList>
+		</IDiagram>
+		<CGIClassChart type="e">
+			<_id type="a">GUID e3705b48-42a8-4277-9c4d-542c71334152</_id>
+			<m_type type="a">0</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hid type="a">GUID 33ac6391-4493-4843-89aa-723aa184fe2f</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<elementList type="a">9</elementList>
+			
+			<m_access type="a">'Z'</m_access>
+			<m_modified type="a">'N'</m_modified>
+			<m_nModifyDate type="a">0</m_nModifyDate>
+			<m_nCreateDate type="a">0</m_nCreateDate>
+			<m_bScaleWithZoom type="a">1</m_bScaleWithZoom>
+			<m_arrowStyle type="a">'S'</m_arrowStyle>
+			<m_pRoot type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pRoot>
+			<m_currentLeftTop type="a">0 0 </m_currentLeftTop>
+			<m_currentRightBottom type="a">0 0 </m_currentRightBottom>
+			<m_bFreezeCompartmentContent type="a">0</m_bFreezeCompartmentContent>
+			<AggregatesList type="e">
+				<value>GUID 06205622-e225-4a55-91b3-c11b17bf5284</value>
+				<value>GUID 00b9d162-b1bb-4c7a-a041-ed45d81f96d8</value>
+				<value>GUID ae459ec9-cfc0-4683-9eec-f8678be24fb4</value>
+				<value>GUID ebd20837-d308-4a64-8a5f-b4515672c800</value>
+				<value>GUID e5af24ae-6d55-47d6-ac4c-09260e5382bb</value>
+				<value>GUID 8b0a7075-cc5a-4d8d-982a-257ac70ff723</value>
+				<value>GUID 1f3548cc-5e89-45fc-80a9-d457afdde1f4</value>
+				<value>GUID 47b08554-ad57-496f-99d0-c7fa9581c7b6</value>
+				<value>GUID 9cfc62d5-74b6-4cea-b39d-9c1db6d5b689</value>
+			</AggregatesList>
+		</CGIClassChart>
+		<CGIClass type="e">
+			<_id type="a">GUID 06205622-e225-4a55-91b3-c11b17bf5284</_id>
+			<m_type type="a">78</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 2ed3c2d4-080c-4b9d-8f45-571e4fe01c18</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TopLevel</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">0 </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<AggregatesList type="e">
+				<value>GUID 142a36ed-d8db-4b87-aea2-50432e6dcd90</value>
+				<value>GUID e6c97a08-4463-4b2d-b506-855e10d601df</value>
+			</AggregatesList>
+		</CGIClass>
+		<CGICompartment type="e">
+			<_id type="a">GUID 142a36ed-d8db-4b87-aea2-50432e6dcd90</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">Explicit</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<Items type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Items>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID e6c97a08-4463-4b2d-b506-855e10d601df</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">Explicit</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<Items type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Items>
+		</CGICompartment>
+		<CGIAnnotation type="e">
+			<_id type="a">GUID 00b9d162-b1bb-4c7a-a041-ed45d81f96d8</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Comment</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">MS UI Gothic</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">173</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IComment</_hm2Class>
+					<_hid type="a">GUID 11782e3f-0425-4daa-be8b-3f67d3358bf2</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">comment_1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">2056</m_drawBehavior>
+			<m_transform type="a">0.581179 0 0 0.095978 525 419.5 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 3  0 1097  1084 1097  1084 3  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<_iTempdisplayTextFlag type="a">2</_iTempdisplayTextFlag>
+			<m_bIsBoxStyle type="a">0</m_bIsBoxStyle>
+		</CGIAnnotation>
+		<CGIObjectInstance type="e">
+			<_id type="a">GUID ae459ec9-cfc0-4683-9eec-f8678be24fb4</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">ObjectModelGe</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Object</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Compartments</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">106</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IModule</_hm2Class>
+					<_hid type="a">GUID d84485c8-e152-4abb-a5cb-f98ab39e00cf</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TMP_HSI_PORT_RL78F13_14</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">526440</m_drawBehavior>
+			<m_transform type="a">0.311614 0 0 0.101604 119.377 2.5722 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=50%25,50%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<m_multiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_multiplicity>
+			<AggregatesList type="e">
+				<value>GUID 274b3d27-2cc0-4dfa-8478-926db7d56eb8</value>
+				<value>GUID c0052b56-3749-4514-9b6a-714058363267</value>
+			</AggregatesList>
+		</CGIObjectInstance>
+		<CGICompartment type="e">
+			<_id type="a">GUID 274b3d27-2cc0-4dfa-8478-926db7d56eb8</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID c0052b56-3749-4514-9b6a-714058363267</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGIAnnotation type="e">
+			<_id type="a">GUID ebd20837-d308-4a64-8a5f-b4515672c800</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Comment</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">%82l%82r %83S%83V%83b%83N</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">ObjectModelGe</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Comment</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Compartments</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">173</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IComment</_hm2Class>
+					<_hid type="a">GUID 88f889ed-80ac-43f1-b3ee-0d2e6ded0ef1</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">comment_2</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">2056</m_drawBehavior>
+			<m_transform type="a">0.58118 0 0 0.150822 526 104.548 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 3  0 1097  1084 1097  1084 3  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<_iTempdisplayTextFlag type="a">2</_iTempdisplayTextFlag>
+			<m_bIsBoxStyle type="a">0</m_bIsBoxStyle>
+		</CGIAnnotation>
+		<CGIPackage type="e">
+			<_id type="a">GUID e5af24ae-6d55-47d6-ac4c-09260e5382bb</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">127</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\Common\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\RL78F13_14Package.sbsx</_hfilename>
+					<_hsubsystem type="a">Common::PlatformPackage::ActualPackage::ExternalPackage</_hsubsystem>
+					<_hname type="a">RL78F13_14Package</_hname>
+					<_hid type="a">GUID b93abf0e-646d-4442-8503-871f0ff2df1a</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">RL78F13_14Package</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.296053 0 0 0.156386 105 375 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIPackage>
+		<CGIGenericElement type="e">
+			<_id type="a">GUID 8b0a7075-cc5a-4d8d-982a-257ac70ff723</_id>
+			<m_type type="a">202</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEmbededFile</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\Common\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\RL78F13_14Package.sbsx</_hfilename>
+					<_hsubsystem type="a">Common::PlatformPackage::ActualPackage::ExternalPackage::RL78F13_14Package</_hsubsystem>
+					<_hname type="a">mcu_sfr.h</_hname>
+					<_hid type="a">GUID c7cbbad4-d5ab-442d-943a-903133a2cfc7</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID e5af24ae-6d55-47d6-ac4c-09260e5382bb</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">mcu_sfr.h</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.942237 0 0 0.598987 50.6667 289.547 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 -3  0 1214  1183 1214  1183 -3  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIGenericElement>
+		<CGIGenericElement type="e">
+			<_id type="a">GUID 1f3548cc-5e89-45fc-80a9-d457afdde1f4</_id>
+			<m_type type="a">202</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IEmbededFile</_hm2Class>
+					<_hid type="a">GUID 5e040137-8ae6-489a-b557-6a79fcf09c9a</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 06205622-e225-4a55-91b3-c11b17bf5284</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">pf_hal_reg.h</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.278952 0 0 0.093673 120 210.281 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 -3  0 1214  1183 1214  1183 -3  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIGenericElement>
+		<CGIInheritance type="e">
+			<_id type="a">GUID 47b08554-ad57-496f-99d0-c7fa9581c7b6</_id>
+			<m_type type="a">128</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDependency</_hm2Class>
+					<_hname type="a">pf_hal_reg_h</_hname>
+					<_hid type="a">GUID 71fb873d-4e2c-46a8-bf6c-ed27b60fd4b8</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">pf_hal_reg_h</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 8b0a7075-cc5a-4d8d-982a-257ac70ff723</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 1f3548cc-5e89-45fc-80a9-d457afdde1f4</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">591 -3 </m_SourcePort>
+			<m_TargetPort type="a">592 1214 </m_TargetPort>
+			<m_ShowName type="a">0</m_ShowName>
+			<m_ShowStereotype type="a">1</m_ShowStereotype>
+		</CGIInheritance>
+		<CGIInheritance type="e">
+			<_id type="a">GUID 9cfc62d5-74b6-4cea-b39d-9c1db6d5b689</_id>
+			<m_type type="a">128</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDependency</_hm2Class>
+					<_hid type="a">GUID 251f159f-7127-441b-81de-e73d19c78a79</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TMP_HSI_PORT_RL78F13_14</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 1f3548cc-5e89-45fc-80a9-d457afdde1f4</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID ae459ec9-cfc0-4683-9eec-f8678be24fb4</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">595 -3 </m_SourcePort>
+			<m_TargetPort type="a">535 1451 </m_TargetPort>
+			<m_ShowName type="a">0</m_ShowName>
+			<m_ShowStereotype type="a">1</m_ShowStereotype>
+		</CGIInheritance>
+		<IClass type="e">
+			<_id type="a">GUID 2ed3c2d4-080c-4b9d-8f45-571e4fe01c18</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">6.30.2026::5:13:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">6.30.2026::5:13:57</_modifiedTime>
+			<weakCGTime type="a">6.30.2026::5:13:57</weakCGTime>
+			<strongCGTime type="a">6.15.2026::8:54:9</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID fdf8179e-02bb-40de-b503-4a8373f271cb</value>
+				<value>GUID d84485c8-e152-4abb-a5cb-f98ab39e00cf</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID fdf8179e-02bb-40de-b503-4a8373f271cb</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">startup</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">External</_hname>
+							<_hid type="a">GUID 9e77c32a-6461-438a-9bd8-a88d89bf3a35</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">6.15.2026::8:54:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.31.2017::11:14:12</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 3f22e0cb-2306-4761-a0ea-65349612ed6d</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 3f22e0cb-2306-4761-a0ea-65349612ed6d</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">startup</_name>
+				<_modifiedTimeWeak type="a">6.15.2026::8:54:9</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.31.2017::11:14:12</_modifiedTime>
+				<weakCGTime type="a">6.15.2026::8:54:9</weakCGTime>
+				<strongCGTime type="a">6.15.2026::8:54:9</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 4c2d8a66-4add-4deb-bd7e-4a867e37bc87</value>
+				</AggregatesList>
+			</IClass>
+			<IDependency type="e">
+				<_id type="a">GUID 4c2d8a66-4add-4deb-bd7e-4a867e37bc87</_id>
+				<_myState type="a">2048</_myState>
+				<_name type="a">TargetMain</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+								<_hname type="a">Usage</_hname>
+								<_hid type="a">GUID 42aa4325-6112-4e88-87ce-66008878f1db</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">1.31.2017::11:14:12</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.16.2026::3:30:7</_modifiedTime>
+				<_dependsOn type="r">
+					<INObjectHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hfilename type="a">.\..\..\ActualPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Rear::PlatformPackage::ActualPackage</_hsubsystem>
+						<_hclass type="a">TopLevel</_hclass>
+						<_hname type="a">TargetMain</_hname>
+						<_hid type="a">GUID e50b6ace-dcb2-4ac3-9e87-ce6a0bd517f0</_hid>
+					</INObjectHandle>
+				</_dependsOn>
+				<_dependent type="r">
+					<INObjectHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hid type="a">GUID 3f22e0cb-2306-4761-a0ea-65349612ed6d</_hid>
+					</INObjectHandle>
+				</_dependent>
+			</IDependency>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID d84485c8-e152-4abb-a5cb-f98ab39e00cf</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TMP_HSI_PORT_RL78F13_14</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">External</_hname>
+							<_hid type="a">GUID 9e77c32a-6461-438a-9bd8-a88d89bf3a35</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">6.15.2026::8:54:9</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::1:22:49</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 60c3fd98-3c3c-4234-b3c6-e12e944d1731</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 60c3fd98-3c3c-4234-b3c6-e12e944d1731</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TMP_HSI_PORT_RL78F13_14</_name>
+				<_modifiedTimeWeak type="a">6.15.2026::8:54:9</_modifiedTimeWeak>
+				<_modifiedTime type="a">5.15.2026::1:22:49</_modifiedTime>
+				<weakCGTime type="a">6.15.2026::8:54:9</weakCGTime>
+				<strongCGTime type="a">6.15.2026::8:54:9</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+			</IClass>
+			</_implicitClass>
+		</IModule>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

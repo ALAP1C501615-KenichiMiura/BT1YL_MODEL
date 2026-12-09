@@ -1,0 +1,16 @@
+#ifndef _LIN_NM_SETTING_H
+#define _LIN_NM_SETTING_H
+
+#define NM_EXE_CYCLE_1MS					(10)
+
+#define BUS_INACTIVE_TIMEOUT_1MS			(4500)
+
+#define WAKEUP_RETRY_NUM					(5)
+#if (WAKEUP_RETRY_NUM > 255)
+	#error "WAKEUP_RETRY_NUM over 255"
+#endif
+
+#define WAKEUP_RETRY_INTERVAL_SHORT_1MS		( 200)
+#define WAKEUP_RETRY_INTERVAL_LONG_1MS		(1600)
+
+#endif

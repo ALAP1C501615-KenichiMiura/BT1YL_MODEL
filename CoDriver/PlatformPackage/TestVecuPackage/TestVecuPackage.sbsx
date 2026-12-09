@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID b034d32b-d785-4099-9caa-bebfce216492</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestVecuPackage</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::6:34:56</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::6:34:56</_modifiedTime>
+			<_lastID type="a">2</_lastID>
+			<weakCGTime type="a">11.25.2026::6:34:56</weakCGTime>
+			<strongCGTime type="a">11.25.2026::6:29:29</strongCGTime>
+			<_defaultComposite type="s">GUID ed8d2cac-0892-4863-925a-6d6186d4dd57</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">11.25.2026::6:29:13</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 9ad8a945-d60d-4ec2-9d0e-b55020e7118e</value>
+				<value>GUID 56c4d84b-2a64-40f0-bc4e-73943e460279</value>
+				<value>GUID ed8d2cac-0892-4863-925a-6d6186d4dd57</value>
+			</AggregatesList>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">TestHalPackage</fileName>
+			<_persistAs type="a">TestHalPackage</_persistAs>
+			<_id type="a">GUID 9ad8a945-d60d-4ec2-9d0e-b55020e7118e</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">TestLibraryPackage</fileName>
+			<_persistAs type="a">TestLibraryPackage</_persistAs>
+			<_id type="a">GUID 56c4d84b-2a64-40f0-bc4e-73943e460279</_id>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID ed8d2cac-0892-4863-925a-6d6186d4dd57</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::6:29:29</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::6:29:29</_modifiedTime>
+			<weakCGTime type="a">11.25.2026::6:29:29</weakCGTime>
+			<strongCGTime type="a">11.25.2026::6:28:42</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID bd8939d9-1f87-43d8-96e4-aa118d5e1c3d</value>
+				<value>GUID 6e1a130a-8c74-4d41-8c2f-ba4ab37be1bc</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID bd8939d9-1f87-43d8-96e4-aa118d5e1c3d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestVecuPackage</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::6:29:19</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::6:29:19</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 4b4d38ca-622f-4bf7-98d8-8acba1c7ada9</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 4b4d38ca-622f-4bf7-98d8-8acba1c7ada9</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TestVecuPackage</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::6:29:19</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.25.2026::6:29:19</_modifiedTime>
+				<weakCGTime type="a">11.25.2026::6:29:19</weakCGTime>
+				<strongCGTime type="a">11.25.2026::6:29:19</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+			</IClass>
+			</_implicitClass>
+			<_partKind type="a">Block</_partKind>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID 6e1a130a-8c74-4d41-8c2f-ba4ab37be1bc</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestVecuMain</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::6:29:29</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::6:29:29</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 94a28bfb-70fd-43c0-8ef1-d9d5ecf844bc</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 94a28bfb-70fd-43c0-8ef1-d9d5ecf844bc</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TestVecuMain</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::6:29:29</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.25.2026::6:29:29</_modifiedTime>
+				<weakCGTime type="a">11.25.2026::6:29:29</weakCGTime>
+				<strongCGTime type="a">11.25.2026::6:29:29</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+			</IClass>
+			</_implicitClass>
+			<_partKind type="a">Block</_partKind>
+		</IModule>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

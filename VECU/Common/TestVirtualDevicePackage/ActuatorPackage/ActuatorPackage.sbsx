@@ -1,0 +1,3386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 6d01df4e-5e5b-479e-870c-ac05638c1cb5</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ActuatorPackage</_name>
+			<_modifiedTimeWeak type="a">12.1.2026::1:4:45</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\TestVirtualDevicePackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Common::TestVirtualDevicePackage</_hsubsystem>
+					<_hname type="a">TestVirtualDeviceStructureView</_hname>
+					<_hid type="a">GUID fc58e18e-fc48-4dca-b2a6-b1d655c466bb</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">12.1.2026::1:7:8</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<weakCGTime type="a">12.1.2026::1:10:35</weakCGTime>
+			<strongCGTime type="a">12.1.2026::0:33:3</strongCGTime>
+			<_defaultComposite type="s">GUID 80a9fe55-c4a0-414f-af59-689ccb74084c</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">8.26.2026::3:57:47</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID e7adaa77-4265-4645-9921-f4c586b6eeee</value>
+				<value>GUID 80a9fe55-c4a0-414f-af59-689ccb74084c</value>
+				<value>GUID cd9a1462-2490-4d24-88d1-9cb82690bfa9</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IDiagram type="e">
+			<_id type="a">GUID e7adaa77-4265-4645-9921-f4c586b6eeee</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">Format</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Association</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">221,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Class</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,34,84,148</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">12</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">121,122,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Composition</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">121,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Depends</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">0,16,230</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Inheritance</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Arial</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,128</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">10</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">0,16,230</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Object</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,34,84,148</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">12</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Underline@Child.NameCompartment@Name</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">121,122,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineStyle</_Name>
+													<_Value type="a">0</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Package</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DefaultSize</_Name>
+													<_Value type="a">0,0,216,151</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Fill.FillColor</_Name>
+													<_Value type="a">255,255,255</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Font</_Name>
+													<_Value type="a">Tahoma</_Value>
+													<_Type type="a">String</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.FontColor</_Name>
+													<_Value type="a">0,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Size</_Name>
+													<_Value type="a">12</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Font.Weight@Child.NameCompartment@Name</_Name>
+													<_Value type="a">700</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineColor</_Name>
+													<_Value type="a">221,0,0</_Value>
+													<_Type type="a">Color</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">Line.LineWidth</_Name>
+													<_Value type="a">1</_Value>
+													<_Type type="a">Int</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">TestActuatorStructureView</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.1.2026::1:10:35</_modifiedTime>
+			<_lastModifiedTime type="a">12.1.2026::1:10:35</_lastModifiedTime>
+			<m_hReferencedDiagram type="r">
+				<IHandle type="e">
+				</IHandle>
+			</m_hReferencedDiagram>
+			<_defaultSubsystem type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hid type="a">GUID 6d01df4e-5e5b-479e-870c-ac05638c1cb5</_hid>
+				</IHandle>
+			</_defaultSubsystem>
+			<AggregatesList type="e">
+				<value>GUID 9231e38c-cfa2-4368-88de-1ff96cbe9e88</value>
+			</AggregatesList>
+		</IDiagram>
+		<CGIClassChart type="e">
+			<_id type="a">GUID 9231e38c-cfa2-4368-88de-1ff96cbe9e88</_id>
+			<m_type type="a">0</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hid type="a">GUID e7adaa77-4265-4645-9921-f4c586b6eeee</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<elementList type="a">14</elementList>
+			
+			<m_access type="a">'Z'</m_access>
+			<m_modified type="a">'N'</m_modified>
+			<m_nModifyDate type="a">0</m_nModifyDate>
+			<m_nCreateDate type="a">0</m_nCreateDate>
+			<m_bScaleWithZoom type="a">1</m_bScaleWithZoom>
+			<m_arrowStyle type="a">'S'</m_arrowStyle>
+			<m_pRoot type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pRoot>
+			<m_currentLeftTop type="a">0 0 </m_currentLeftTop>
+			<m_currentRightBottom type="a">0 0 </m_currentRightBottom>
+			<m_bFreezeCompartmentContent type="a">0</m_bFreezeCompartmentContent>
+			<AggregatesList type="e">
+				<value>GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</value>
+				<value>GUID a03d1c93-85dd-4545-9051-70311abc451f</value>
+				<value>GUID 1989f56d-a683-43b3-b403-bab30644f8ff</value>
+				<value>GUID 684fa5dc-0786-4032-9ea3-9c677be91b7b</value>
+				<value>GUID 86b58d08-36a8-418b-8779-c77e47783aff</value>
+				<value>GUID 1eeb3abd-5e18-4550-8264-3fa98d060e05</value>
+				<value>GUID 9f189c4a-ff57-4400-ad5a-db4144ba7df9</value>
+				<value>GUID 06f89a0b-aafd-40d6-a4d4-635b33ce5fde</value>
+				<value>GUID 7e68a109-00a6-4281-8b07-eb597a433054</value>
+				<value>GUID 099774cb-6852-440f-94d2-b4ff08ec69cb</value>
+				<value>GUID b87488c0-d347-4f7c-b470-1ec51423faa7</value>
+				<value>GUID c11a65c8-8130-4829-a749-342889868d0d</value>
+				<value>GUID 08a17791-1120-47c2-800a-ddc0c1d08f3d</value>
+				<value>GUID 0ec2e122-3773-4f29-b5e1-857224de6d02</value>
+			</AggregatesList>
+		</CGIClassChart>
+		<CGIClass type="e">
+			<_id type="a">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</_id>
+			<m_type type="a">78</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 80a9fe55-c4a0-414f-af59-689ccb74084c</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TopLevel</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">0</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">0</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">0 </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+		</CGIClass>
+		<CGIObjectInstance type="e">
+			<_id type="a">GUID a03d1c93-85dd-4545-9051-70311abc451f</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">106</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IModule</_hm2Class>
+					<_hid type="a">GUID 5d1ba7bf-dd96-4283-8283-07ead85ba885</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TestActuatorPackage</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">526440</m_drawBehavior>
+			<m_transform type="a">0.453258 0 0 0.131016 311.093 16.8957 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=47%25,53%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<m_multiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_multiplicity>
+			<AggregatesList type="e">
+				<value>GUID f8787e7a-d74d-4103-abc9-6c115964f0c8</value>
+				<value>GUID 64744296-d355-4475-a94e-457a87de4602</value>
+			</AggregatesList>
+		</CGIObjectInstance>
+		<CGICompartment type="e">
+			<_id type="a">GUID f8787e7a-d74d-4103-abc9-6c115964f0c8</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID 64744296-d355-4475-a94e-457a87de4602</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">2</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIObjectInstance type="e">
+			<_id type="a">GUID 1989f56d-a683-43b3-b403-bab30644f8ff</_id>
+			<m_type type="a">106</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IModule</_hm2Class>
+					<_hid type="a">GUID 701b79b5-bd52-4c86-8146-a951521ab92e</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TestOneMotorBy2Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">526440</m_drawBehavior>
+			<m_transform type="a">0.208687 0 0 0.2041 311.583 220.851 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=23%25,77%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<m_multiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_multiplicity>
+			<AggregatesList type="e">
+				<value>GUID f17843ff-29ba-4cd7-8487-327763e2b631</value>
+				<value>GUID bf6b7f3f-6b4a-4997-a502-0372bfd737ce</value>
+			</AggregatesList>
+		</CGIObjectInstance>
+		<CGICompartment type="e">
+			<_id type="a">GUID f17843ff-29ba-4cd7-8487-327763e2b631</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID bf6b7f3f-6b4a-4997-a502-0372bfd737ce</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">5</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIObjectInstance type="e">
+			<_id type="a">GUID 684fa5dc-0786-4032-9ea3-9c677be91b7b</_id>
+			<m_type type="a">106</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IModule</_hm2Class>
+					<_hid type="a">GUID a206997b-4821-45cf-8582-c92f655e798a</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TestTwoMotorBy3Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">526440</m_drawBehavior>
+			<m_transform type="a">0.208687 0 0 0.2041 563.583 220.851 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=23%25,77%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<m_multiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_multiplicity>
+			<AggregatesList type="e">
+				<value>GUID 2d8241d7-e385-4ded-af1a-4f37d61798e0</value>
+				<value>GUID d8d25711-6f4c-4f72-8a6a-9a49798ca91f</value>
+			</AggregatesList>
+		</CGIObjectInstance>
+		<CGICompartment type="e">
+			<_id type="a">GUID 2d8241d7-e385-4ded-af1a-4f37d61798e0</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID d8d25711-6f4c-4f72-8a6a-9a49798ca91f</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">5</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIAssociationEnd type="e">
+			<_id type="a">GUID 86b58d08-36a8-418b-8779-c77e47783aff</_id>
+			<m_type type="a">92</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hid type="a">GUID 70309e35-ef12-40ac-bf33-e9408ecc935a</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID a03d1c93-85dd-4545-9051-70311abc451f</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 1989f56d-a683-43b3-b403-bab30644f8ff</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">7</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">240 1451 </m_SourcePort>
+			<m_TargetPort type="a">520 329 </m_TargetPort>
+			<m_pInverseModelObject type="r">
+				<IAssociationEndHandle type="e">
+				</IAssociationEndHandle>
+			</m_pInverseModelObject>
+			<m_pInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInstance>
+			<m_pInverseInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInverseInstance>
+			<m_bShowSourceMultiplicity type="a">1</m_bShowSourceMultiplicity>
+			<m_bShowSourceRole type="a">1</m_bShowSourceRole>
+			<m_bShowTargetMultiplicity type="a">1</m_bShowTargetMultiplicity>
+			<m_bShowTargetRole type="a">1</m_bShowTargetRole>
+			<m_bShowLinkName type="a">1</m_bShowLinkName>
+			<m_bShowSpecificType type="a">0</m_bShowSpecificType>
+			<m_bInstance type="a">0</m_bInstance>
+			<m_bShowQualifier1 type="a">1</m_bShowQualifier1>
+			<m_bShowQualifier2 type="a">1</m_bShowQualifier2>
+			<m_sourceRole type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">2</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceRole>
+			<m_targetRole type="p">
+				<CGIText type="e">
+					<m_str type="a">itsTestOneMotorBy2Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">3</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">4</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetRole>
+			<m_sourceMultiplicity type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">4</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceMultiplicity>
+			<m_targetMultiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">5</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">6</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetMultiplicity>
+			<m_sourceQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">6</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceQualifier>
+			<m_targetQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">7</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetQualifier>
+			<m_specificType type="a">type_122</m_specificType>
+		</CGIAssociationEnd>
+		<CGIAssociationEnd type="e">
+			<_id type="a">GUID 1eeb3abd-5e18-4550-8264-3fa98d060e05</_id>
+			<m_type type="a">92</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hid type="a">GUID 5e72455a-b44f-4fc7-bafd-1829f3bfaa4d</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID a03d1c93-85dd-4545-9051-70311abc451f</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 684fa5dc-0786-4032-9ea3-9c677be91b7b</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">7</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">796 1451 </m_SourcePort>
+			<m_TargetPort type="a">520 329 </m_TargetPort>
+			<m_pInverseModelObject type="r">
+				<IAssociationEndHandle type="e">
+				</IAssociationEndHandle>
+			</m_pInverseModelObject>
+			<m_pInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInstance>
+			<m_pInverseInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInverseInstance>
+			<m_bShowSourceMultiplicity type="a">1</m_bShowSourceMultiplicity>
+			<m_bShowSourceRole type="a">1</m_bShowSourceRole>
+			<m_bShowTargetMultiplicity type="a">1</m_bShowTargetMultiplicity>
+			<m_bShowTargetRole type="a">1</m_bShowTargetRole>
+			<m_bShowLinkName type="a">1</m_bShowLinkName>
+			<m_bShowSpecificType type="a">0</m_bShowSpecificType>
+			<m_bInstance type="a">0</m_bInstance>
+			<m_bShowQualifier1 type="a">1</m_bShowQualifier1>
+			<m_bShowQualifier2 type="a">1</m_bShowQualifier2>
+			<m_sourceRole type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">2</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceRole>
+			<m_targetRole type="p">
+				<CGIText type="e">
+					<m_str type="a">itsTestTwoMotorBy3Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">3</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">4</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetRole>
+			<m_sourceMultiplicity type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">4</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceMultiplicity>
+			<m_targetMultiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">5</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">6</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetMultiplicity>
+			<m_sourceQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">6</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceQualifier>
+			<m_targetQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">7</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetQualifier>
+			<m_specificType type="a">type_122</m_specificType>
+		</CGIAssociationEnd>
+		<CGIPackage type="e">
+			<_id type="a">GUID 9f189c4a-ff57-4400-ad5a-db4144ba7df9</_id>
+			<m_type type="a">127</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\..\..\..\Driver\ACUnitPackage\TestAllPackage\TestAllPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Driver::ACUnitPackage</_hsubsystem>
+					<_hname type="a">TestAllPackage</_hname>
+					<_hid type="a">GUID c02dbc32-a0a2-4241-b9e0-e4bde99e941d</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TestAllPackage</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.177632 0 0 0.13119 36 36 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIPackage>
+		<CGIClass type="e">
+			<_id type="a">GUID 06f89a0b-aafd-40d6-a4d4-635b33ce5fde</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">87</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\..\..\..\Driver\ACUnitPackage\TestAllPackage\TestAllPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Driver::ACUnitPackage::TestAllPackage</_hsubsystem>
+					<_hname type="a">TestAllInterface</_hname>
+					<_hid type="a">GUID 47758d66-77a0-469b-9266-150f4110e7fd</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 9f189c4a-ff57-4400-ad5a-db4144ba7df9</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TestAllInterface</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">2152</m_drawBehavior>
+			<m_transform type="a">1.02067 0 0 0.733718 65.5142 33.0174 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=37%25,63%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<AggregatesList type="e">
+				<value>GUID 3853f501-83de-486d-b132-125d02910441</value>
+				<value>GUID 9ad5f8ba-513e-42ba-b800-a87de25d786a</value>
+			</AggregatesList>
+		</CGIClass>
+		<CGICompartment type="e">
+			<_id type="a">GUID 3853f501-83de-486d-b132-125d02910441</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID 9ad5f8ba-513e-42ba-b800-a87de25d786a</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">2</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIInheritance type="e">
+			<_id type="a">GUID 7e68a109-00a6-4281-8b07-eb597a433054</_id>
+			<m_type type="a">103</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IGeneralization</_hm2Class>
+					<_hid type="a">GUID ae6ac294-65ff-4908-9758-35a9adeb7d21</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID a03d1c93-85dd-4545-9051-70311abc451f</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID 06f89a0b-aafd-40d6-a4d4-635b33ce5fde</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_str type="a">Realization</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">2 894 </m_SourcePort>
+			<m_TargetPort type="a">1061 973 </m_TargetPort>
+			<m_ShowName type="a">0</m_ShowName>
+			<m_ShowStereotype type="a">1</m_ShowStereotype>
+		</CGIInheritance>
+		<CGIPackage type="e">
+			<_id type="a">GUID 099774cb-6852-440f-94d2-b4ff08ec69cb</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">127</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">ISubsystem</_hm2Class>
+					<_hfilename type="a">.\..\..\VirtualDevicePackage\ActuatorPackage\ActuatorPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Common::VirtualDevicePackage</_hsubsystem>
+					<_hname type="a">ActuatorPackage</_hname>
+					<_hid type="a">GUID 49e76db5-09a8-4d28-9e1a-5a44a754960c</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID c06f05bc-6fde-4754-bb97-dd140e1b6875</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">ActuatorPackage</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4104</m_drawBehavior>
+			<m_transform type="a">0.414474 0 0 0.208514 300 528 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 0 0  0 1151  1216 1151  1216 0  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+		</CGIPackage>
+		<CGIClass type="e">
+			<_id type="a">GUID b87488c0-d347-4f7c-b470-1ec51423faa7</_id>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">General</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Graphics</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">FitBoxToItsTextuals</_Name>
+													<_Value type="a">False</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<m_type type="a">87</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\..\..\VirtualDevicePackage\ActuatorPackage\ActuatorPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Common::VirtualDevicePackage::ActuatorPackage</_hsubsystem>
+					<_hname type="a">OneMotorBy2Bridge</_hname>
+					<_hid type="a">GUID e570167e-d98c-4d04-b31e-3ffa8ad2e284</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 099774cb-6852-440f-94d2-b4ff08ec69cb</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">OneMotorBy2Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">2152</m_drawBehavior>
+			<m_transform type="a">0.5035 0 0 0.564216 27.9453 102.123 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=59%25,41%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<AggregatesList type="e">
+				<value>GUID 40cac6e0-0aef-4269-84a6-4aabcfb9160b</value>
+				<value>GUID 84381cfd-e558-43f1-ac19-b91866fc3308</value>
+			</AggregatesList>
+		</CGIClass>
+		<CGICompartment type="e">
+			<_id type="a">GUID 40cac6e0-0aef-4269-84a6-4aabcfb9160b</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">8</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID 84381cfd-e558-43f1-ac19-b91866fc3308</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">5</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIClass type="e">
+			<_id type="a">GUID c11a65c8-8130-4829-a749-342889868d0d</_id>
+			<m_type type="a">87</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hfilename type="a">.\..\..\VirtualDevicePackage\ActuatorPackage\ActuatorPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Common::VirtualDevicePackage::ActuatorPackage</_hsubsystem>
+					<_hname type="a">TwoMotorBy3Bridge</_hname>
+					<_hid type="a">GUID 76eabe1d-6f41-42c2-96d1-01b0fb34d8cb</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s">GUID 099774cb-6852-440f-94d2-b4ff08ec69cb</m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_str type="a">TwoMotorBy3Bridge</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">5</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">2152</m_drawBehavior>
+			<m_transform type="a">0.5035 0 0 0.564216 606.993 102.123 </m_transform>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_AdditionalLabel type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">1</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_AdditionalLabel>
+			<m_polygon type="a">4 2 329  2 1451  1061 1451  1061 329  </m_polygon>
+			<m_nNameFormat type="a">0</m_nNameFormat>
+			<m_nIsNameFormat type="a">0</m_nIsNameFormat>
+			<frameset type="a">&lt;frameset rows=59%25,41%25&gt;
+&lt;frame name=AttributeListCompartment&gt;
+&lt;frame name=OperationListCompartment&gt;</frameset>
+			<Attrs type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Attrs>
+			<Operations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Operations>
+			<AggregatesList type="e">
+				<value>GUID 4bd3f5ef-f219-40a4-a294-70dc238ef971</value>
+				<value>GUID 72588d1f-bbc4-47b2-b984-b61775275e13</value>
+			</AggregatesList>
+		</CGIClass>
+		<CGICompartment type="e">
+			<_id type="a">GUID 4bd3f5ef-f219-40a4-a294-70dc238ef971</_id>
+			<m_name type="a">Attribute</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">8</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGICompartment type="e">
+			<_id type="a">GUID 72588d1f-bbc4-47b2-b984-b61775275e13</_id>
+			<m_name type="a">Operation</m_name>
+			<m_displayOption type="a">All</m_displayOption>
+			<m_bShowInherited type="a">0</m_bShowInherited>
+			<m_bOrdered type="a">0</m_bOrdered>
+			<_itemValueOfFontPropertiesMapCount type="a">5</_itemValueOfFontPropertiesMapCount>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+			<_fontPropValues type="a">Tahoma 10 400 0 0 0 0</_fontPropValues>
+		</CGICompartment>
+		<CGIAssociationEnd type="e">
+			<_id type="a">GUID 08a17791-1120-47c2-800a-ddc0c1d08f3d</_id>
+			<m_type type="a">36</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hid type="a">GUID d5917851-3222-42d6-b31d-5de7c67c779f</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 1989f56d-a683-43b3-b403-bab30644f8ff</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID b87488c0-d347-4f7c-b470-1ec51423faa7</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">7</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">520 1451 </m_SourcePort>
+			<m_TargetPort type="a">520 329 </m_TargetPort>
+			<m_pInverseModelObject type="r">
+				<IAssociationEndHandle type="e">
+				</IAssociationEndHandle>
+			</m_pInverseModelObject>
+			<m_pInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInstance>
+			<m_pInverseInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInverseInstance>
+			<m_bShowSourceMultiplicity type="a">1</m_bShowSourceMultiplicity>
+			<m_bShowSourceRole type="a">1</m_bShowSourceRole>
+			<m_bShowTargetMultiplicity type="a">1</m_bShowTargetMultiplicity>
+			<m_bShowTargetRole type="a">1</m_bShowTargetRole>
+			<m_bShowLinkName type="a">1</m_bShowLinkName>
+			<m_bShowSpecificType type="a">0</m_bShowSpecificType>
+			<m_bInstance type="a">0</m_bInstance>
+			<m_bShowQualifier1 type="a">1</m_bShowQualifier1>
+			<m_bShowQualifier2 type="a">1</m_bShowQualifier2>
+			<m_sourceRole type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">2</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceRole>
+			<m_targetRole type="p">
+				<CGIText type="e">
+					<m_str type="a">TestOneMotorBy2BridgeInstance</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">3</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">4</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetRole>
+			<m_sourceMultiplicity type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">4</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceMultiplicity>
+			<m_targetMultiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">5</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">6</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetMultiplicity>
+			<m_sourceQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">6</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceQualifier>
+			<m_targetQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">7</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetQualifier>
+			<m_specificType type="a">type_122</m_specificType>
+		</CGIAssociationEnd>
+		<CGIAssociationEnd type="e">
+			<_id type="a">GUID 0ec2e122-3773-4f29-b5e1-857224de6d02</_id>
+			<m_type type="a">36</m_type>
+			<m_pModelObject type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IAssociationEnd</_hm2Class>
+					<_hid type="a">GUID a5832855-a56a-4636-828a-b6f7258bd208</_hid>
+				</IHandle>
+			</m_pModelObject>
+			<m_pParent type="s"></m_pParent>
+			<m_name type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_name>
+			<m_drawBehavior type="a">4096</m_drawBehavior>
+			<m_bIsPreferencesInitialized type="a">1</m_bIsPreferencesInitialized>
+			<m_pSource type="s">GUID 684fa5dc-0786-4032-9ea3-9c677be91b7b</m_pSource>
+			<m_sourceType type="a">'F'</m_sourceType>
+			<m_pTarget type="s">GUID c11a65c8-8130-4829-a749-342889868d0d</m_pTarget>
+			<m_targetType type="a">'T'</m_targetType>
+			<m_direction type="a">' '</m_direction>
+			<m_rpn type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">0</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">7</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_rpn>
+			<m_anglePoint1 type="a">0 0 </m_anglePoint1>
+			<m_anglePoint2 type="a">0 0 </m_anglePoint2>
+			<m_line_style type="a">2</m_line_style>
+			<m_SourcePort type="a">577 1451 </m_SourcePort>
+			<m_TargetPort type="a">635 329 </m_TargetPort>
+			<m_pInverseModelObject type="r">
+				<IAssociationEndHandle type="e">
+				</IAssociationEndHandle>
+			</m_pInverseModelObject>
+			<m_pInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInstance>
+			<m_pInverseInstance type="r">
+				<IObjectLinkHandle type="e">
+				</IObjectLinkHandle>
+			</m_pInverseInstance>
+			<m_bShowSourceMultiplicity type="a">1</m_bShowSourceMultiplicity>
+			<m_bShowSourceRole type="a">1</m_bShowSourceRole>
+			<m_bShowTargetMultiplicity type="a">1</m_bShowTargetMultiplicity>
+			<m_bShowTargetRole type="a">1</m_bShowTargetRole>
+			<m_bShowLinkName type="a">1</m_bShowLinkName>
+			<m_bShowSpecificType type="a">0</m_bShowSpecificType>
+			<m_bInstance type="a">0</m_bInstance>
+			<m_bShowQualifier1 type="a">1</m_bShowQualifier1>
+			<m_bShowQualifier2 type="a">1</m_bShowQualifier2>
+			<m_sourceRole type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">2</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">2</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceRole>
+			<m_targetRole type="p">
+				<CGIText type="e">
+					<m_str type="a">TestTwoMotorBy3BridgeInstance</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">3</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">4</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetRole>
+			<m_sourceMultiplicity type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">4</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">0</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceMultiplicity>
+			<m_targetMultiplicity type="p">
+				<CGIText type="e">
+					<m_str type="a">1</m_str>
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">5</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nVerticalSpacing type="a">-7</m_nVerticalSpacing>
+					<m_nOrientationCtrlPt type="a">6</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetMultiplicity>
+			<m_sourceQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">6</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_sourceQualifier>
+			<m_targetQualifier type="p">
+				<CGIText type="e">
+					<m_style type="a">Arial; 10 0 0 0 1 </m_style>
+					<m_color type="p">
+						<IColor type="e">
+							<m_fgColor type="a">0</m_fgColor>
+							<m_bgColor type="a">0</m_bgColor>
+							<m_bgFlag type="a">0</m_bgFlag>
+						</IColor>
+					</m_color>
+					<m_position type="a">1 0 0  </m_position>
+					<m_nIdent type="a">7</m_nIdent>
+					<m_bImplicitSetRectPoints type="a">0</m_bImplicitSetRectPoints>
+					<m_nOrientationCtrlPt type="a">8</m_nOrientationCtrlPt>
+				</CGIText>
+			</m_targetQualifier>
+			<m_specificType type="a">type_122</m_specificType>
+		</CGIAssociationEnd>
+		<IClass type="e">
+			<_id type="a">GUID 80a9fe55-c4a0-414f-af59-689ccb74084c</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">12.1.2026::1:10:35</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.1.2026::1:10:35</_modifiedTime>
+			<weakCGTime type="a">12.1.2026::1:10:35</weakCGTime>
+			<strongCGTime type="a">12.1.2026::0:33:3</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 5d1ba7bf-dd96-4283-8283-07ead85ba885</value>
+				<value>GUID 701b79b5-bd52-4c86-8146-a951521ab92e</value>
+				<value>GUID a206997b-4821-45cf-8582-c92f655e798a</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID 5d1ba7bf-dd96-4283-8283-07ead85ba885</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestActuatorPackage</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">Test</_hname>
+							<_hid type="a">GUID 479b1908-16cf-4004-90c4-403b1b335ea0</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.1.2026::0:33:3</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.22.2026::23:23:16</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 1b6834d9-7a53-493c-99e9-35d75af60b95</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 1b6834d9-7a53-493c-99e9-35d75af60b95</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TestActuatorPackage</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:33:3</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\TestVirtualDevicePackage.sbsx</_hfilename>
+						<_hsubsystem type="a">VECU::Common::TestVirtualDevicePackage</_hsubsystem>
+						<_hname type="a">TestVirtualDeviceStructureView</_hname>
+						<_hid type="a">GUID fc58e18e-fc48-4dca-b2a6-b1d655c466bb</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">10.22.2026::23:23:16</_modifiedTime>
+				<_lastID type="a">2</_lastID>
+				<weakCGTime type="a">12.1.2026::0:33:3</weakCGTime>
+				<strongCGTime type="a">12.1.2026::0:33:3</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 9b9be87a-9512-4655-8884-d4596caec256</value>
+					<value>GUID 3da8868a-5405-4a51-91a8-c4b45be77d6d</value>
+					<value>GUID ae6ac294-65ff-4908-9758-35a9adeb7d21</value>
+					<value>GUID 70309e35-ef12-40ac-bf33-e9408ecc935a</value>
+					<value>GUID 5e72455a-b44f-4fc7-bafd-1829f3bfaa4d</value>
+				</AggregatesList>
+			</IClass>
+			<IConstructor type="e">
+				<_id type="a">GUID 9b9be87a-9512-4655-8884-d4596caec256</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">10.22.2026::23:23:12</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.22.2026::23:23:12</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 3da8868a-5405-4a51-91a8-c4b45be77d6d</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">TestAll</_name>
+				<_modifiedTimeWeak type="a">9.14.2026::10:35:28</_modifiedTimeWeak>
+				<_modifiedTime type="a">9.14.2026::10:35:28</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">ASSERT(!TestOneMotorBy2Bridge_All());%0D
+ASSERT(!TestTwoMotorBy3Bridge_All());%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IGeneralization type="e">
+				<_id type="a">GUID ae6ac294-65ff-4908-9758-35a9adeb7d21</_id>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+								<_hname type="a">Realization</_hname>
+								<_hid type="a">GUID 122837c0-ef70-11d4-a08b-00d0b780aafd</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">10.22.2026::23:22:49</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.22.2026::23:22:49</_modifiedTime>
+				<_dependsOn type="r">
+					<INObjectHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\ACUnitPackage\TestAllPackage\TestAllPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">VECU::Driver::ACUnitPackage::TestAllPackage</_hsubsystem>
+						<_hname type="a">TestAllInterface</_hname>
+						<_hid type="a">GUID 47758d66-77a0-469b-9266-150f4110e7fd</_hid>
+					</INObjectHandle>
+				</_dependsOn>
+				<_inheritanceType type="a">iPublic</_inheritanceType>
+				<_isVirtual type="a">0</_isVirtual>
+			</IGeneralization>
+			<IAssociationEnd type="e">
+				<_id type="a">GUID 70309e35-ef12-40ac-bf33-e9408ecc935a</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">itsTestOneMotorBy2Bridge</_name>
+				<_modifiedTimeWeak type="a">8.26.2026::4:52:19</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.26.2026::4:52:19</_modifiedTime>
+				<_multiplicity type="a">1</_multiplicity>
+				<_otherClass type="r">
+					<IClassifierHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hid type="a">GUID 91b7fa9e-e739-44e7-9bf2-e840232ffd57</_hid>
+					</IClassifierHandle>
+				</_otherClass>
+				<_inverse type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_inverse>
+				<_linkType type="a">Assoc</_linkType>
+				<_navigability type="a">Navigable</_navigability>
+			</IAssociationEnd>
+			<IAssociationEnd type="e">
+				<_id type="a">GUID 5e72455a-b44f-4fc7-bafd-1829f3bfaa4d</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">itsTestTwoMotorBy3Bridge</_name>
+				<_modifiedTimeWeak type="a">9.14.2026::7:51:36</_modifiedTimeWeak>
+				<_modifiedTime type="a">9.14.2026::7:51:36</_modifiedTime>
+				<_multiplicity type="a">1</_multiplicity>
+				<_otherClass type="r">
+					<IClassifierHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hid type="a">GUID b011d61b-1562-4989-9ee5-0421d799cd19</_hid>
+					</IClassifierHandle>
+				</_otherClass>
+				<_inverse type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_inverse>
+				<_linkType type="a">Assoc</_linkType>
+				<_navigability type="a">Navigable</_navigability>
+			</IAssociationEnd>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID 701b79b5-bd52-4c86-8146-a951521ab92e</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestOneMotorBy2Bridge</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">Test</_hname>
+							<_hid type="a">GUID 479b1908-16cf-4004-90c4-403b1b335ea0</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.1.2026::0:33:3</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.27.2026::11:48:28</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 91b7fa9e-e739-44e7-9bf2-e840232ffd57</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 91b7fa9e-e739-44e7-9bf2-e840232ffd57</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TestOneMotorBy2Bridge</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:33:3</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hid type="a">GUID e7adaa77-4265-4645-9921-f4c586b6eeee</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">11.27.2026::11:48:28</_modifiedTime>
+				<_lastID type="a">5</_lastID>
+				<weakCGTime type="a">12.1.2026::0:33:3</weakCGTime>
+				<strongCGTime type="a">12.1.2026::0:33:3</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 2080c402-5afe-4899-bb08-e6f76302311f</value>
+					<value>GUID e5b55556-3e04-41f6-9bc3-b152268ee0e8</value>
+					<value>GUID f8cfdfbb-429e-4b07-ac9a-2a563cd40431</value>
+					<value>GUID 6eb7db40-f2ba-4836-9e79-0b84209d45d7</value>
+					<value>GUID 16cd8a20-9a89-42b8-b2ec-909938c356bd</value>
+					<value>GUID d5917851-3222-42d6-b31d-5de7c67c779f</value>
+				</AggregatesList>
+			</IClass>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 2080c402-5afe-4899-bb08-e6f76302311f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">All</_name>
+				<_modifiedTimeWeak type="a">8.26.2026::4:36:21</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.26.2026::4:36:21</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">ASSERT(!TestOneMotorBy2Bridge_Setup());%0D
+ASSERT(!TestOneMotorBy2Bridge_Update());%0D
+ASSERT(!TestOneMotorBy2Bridge_WriteHS());%0D
+ASSERT(!TestOneMotorBy2Bridge_WriteLS());%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID e5b55556-3e04-41f6-9bc3-b152268ee0e8</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Setup</_name>
+				<_modifiedTimeWeak type="a">11.27.2026::11:45:11</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.27.2026::11:45:11</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">const f64 refVoltCases[] = {%0D
+	0.0,%0D
+	5.0,%0D
+	1.7976931348623157e308%0D
+};%0D
+struct {%0D
+	bool hs0;%0D
+	bool hs1;%0D
+	bool ls0;%0D
+	bool ls1;%0D
+	bool expectedPinOut0;%0D
+	bool expectedPinOut1;%0D
+	bool useRefVolt0;%0D
+	bool useRefVolt1;%0D
+	} expectedTable[] = {%0D
+		/* hs0,   hs1,   ls0,   ls1,   out0,  out1,  useV0, useV1 */%0D
+		{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+		{ FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+		{ TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+		{ TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+		{ FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+		{ FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE  },%0D
+		{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+		{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+		{ FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+		{ FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+		{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE },%0D
+		{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+		{ FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+		{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+		{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+		{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE }%0D
+};%0D
+OneMotorBy2Bridge TestOneMotorBy2BridgeInstance;%0D
+f64 expectedPinVolt0;%0D
+f64 expectedPinVolt1;%0D
+u8 i;%0D
+u8 j;%0D
+%0D
+for (i = 0; i &lt; sizeof refVoltCases / sizeof refVoltCases[0]; ++i) {%0D
+%0D
+	OneMotorBy2Bridge_Init(&amp;TestOneMotorBy2BridgeInstance);%0D
+	OneMotorBy2Bridge_Setup(&amp;TestOneMotorBy2BridgeInstance, refVoltCases[i]);%0D
+%0D
+	for (j = 0; j &lt; sizeof expectedTable / sizeof expectedTable[0]; ++j) %0D
+	{%0D
+		expectedPinVolt0 = (expectedTable[j].useRefVolt0 == TRUE) ? refVoltCases[i] : 0.0;%0D
+		expectedPinVolt1 = (expectedTable[j].useRefVolt1 == TRUE) ? refVoltCases[i] : 0.0;%0D
+		%0D
+		ASSERT_EQUALS(expectedTable[j].hs0, TestOneMotorBy2BridgeInstance.truthTable[j].bridgeInput.hs[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].hs1, TestOneMotorBy2BridgeInstance.truthTable[j].bridgeInput.hs[1]);%0D
+		ASSERT_EQUALS(expectedTable[j].ls0, TestOneMotorBy2BridgeInstance.truthTable[j].bridgeInput.ls[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].ls1, TestOneMotorBy2BridgeInstance.truthTable[j].bridgeInput.ls[1]);%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut0, TestOneMotorBy2BridgeInstance.truthTable[j].pinOut[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut1, TestOneMotorBy2BridgeInstance.truthTable[j].pinOut[1]);%0D
+		ASSERT_EQUALS(expectedPinVolt0, TestOneMotorBy2BridgeInstance.truthTable[j].pinVolt[0]);%0D
+		ASSERT_EQUALS(expectedPinVolt1, TestOneMotorBy2BridgeInstance.truthTable[j].pinVolt[1]);%0D
+	}%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID f8cfdfbb-429e-4b07-ac9a-2a563cd40431</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Update</_name>
+				<_modifiedTimeWeak type="a">11.27.2026::11:47:14</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.27.2026::11:47:14</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">const f64 l_refVoltCases[] = {%0D
+	0.0,%0D
+	5.0,%0D
+	1.7976931348623157e308%0D
+};%0D
+%0D
+struct {%0D
+	bool hs0;%0D
+	bool hs1;%0D
+	bool ls0;%0D
+	bool ls1;%0D
+	bool expectedPinOut0;%0D
+	bool expectedPinOut1;%0D
+	bool useRefVolt0;%0D
+	bool useRefVolt1;%0D
+} cases[] = {%0D
+	/* hs0,   hs1,   ls0,   ls1,   out0,  out1,  useV0, useV1 */%0D
+	{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	%0D
+	{ FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE  },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	%0D
+	{ FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE }%0D
+};%0D
+%0D
+OneMotorBy2Bridge TestOneMotorBy2BridgeInstance;%0D
+f64 l_expectedPinVolt0;%0D
+f64 l_expectedPinVolt1;%0D
+u8 i;%0D
+u8 j;%0D
+%0D
+for (j = 0; j &lt; sizeof l_refVoltCases / sizeof l_refVoltCases[0]; ++j)%0D
+{%0D
+%0D
+	OneMotorBy2Bridge_Init(&amp;TestOneMotorBy2BridgeInstance);%0D
+	OneMotorBy2Bridge_Setup(&amp;TestOneMotorBy2BridgeInstance, l_refVoltCases[j]);%0D
+%0D
+	for (i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i)%0D
+	{%0D
+	%0D
+		TestOneMotorBy2BridgeInstance.bridgeInput.hs[0] = cases[i].hs0;%0D
+		TestOneMotorBy2BridgeInstance.bridgeInput.hs[1] = cases[i].hs1;%0D
+		TestOneMotorBy2BridgeInstance.bridgeInput.ls[0] = cases[i].ls0;%0D
+		TestOneMotorBy2BridgeInstance.bridgeInput.ls[1] = cases[i].ls1;%0D
+		%0D
+		OneMotorBy2Bridge_Update(&amp;TestOneMotorBy2BridgeInstance);%0D
+%0D
+		if (cases[i].useRefVolt0 == TRUE)%0D
+		{%0D
+			l_expectedPinVolt0 = l_refVoltCases[j];%0D
+		}%0D
+		else%0D
+		{%0D
+			l_expectedPinVolt0 = 0.0;%0D
+		}%0D
+		%0D
+		if (cases[i].useRefVolt1 == TRUE)%0D
+		{%0D
+			l_expectedPinVolt1 = l_refVoltCases[j];%0D
+		}%0D
+		else%0D
+		{%0D
+			l_expectedPinVolt1 = 0.0;%0D
+		}%0D
+		%0D
+		ASSERT_EQUALS(cases[i].expectedPinOut0, OneMotorBy2Bridge_GetPinOut(&amp;TestOneMotorBy2BridgeInstance, 0));%0D
+		ASSERT_EQUALS(cases[i].expectedPinOut1, OneMotorBy2Bridge_GetPinOut(&amp;TestOneMotorBy2BridgeInstance, 1));%0D
+		ASSERT_EQUALS(l_expectedPinVolt0, OneMotorBy2Bridge_GetPinVolt(&amp;TestOneMotorBy2BridgeInstance, 0));%0D
+		ASSERT_EQUALS(l_expectedPinVolt1, OneMotorBy2Bridge_GetPinVolt(&amp;TestOneMotorBy2BridgeInstance, 1));%0D
+	}%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 6eb7db40-f2ba-4836-9e79-0b84209d45d7</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">WriteHS</_name>
+				<_modifiedTimeWeak type="a">11.27.2026::11:48:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.27.2026::11:48:0</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">struct {%0D
+	u8 testChannel;%0D
+	bool testIsOn;%0D
+	bool initialHs0;%0D
+	bool initialHs1;%0D
+	bool initialLs0;%0D
+	bool initialLs1;%0D
+	bool expectedHs0;%0D
+	bool expectedHs1;%0D
+	bool expectedLs0;%0D
+	bool expectedLs1;%0D
+} cases[] = {%0D
+	/* testChannel(min:0,max:1)  testIsOn  initialHs0  initialHs1  initialLs0  initialLs1  expectedHs0  expectedHs1  expectedLs0  expectedLs1 */%0D
+	{  0,           TRUE,     FALSE,      FALSE,      FALSE,      FALSE,      TRUE,        FALSE,       FALSE,       FALSE       },%0D
+	{  1,           TRUE,     FALSE,      FALSE,      FALSE,      FALSE,      FALSE,       TRUE,        FALSE,       FALSE       },%0D
+	{  0,           FALSE,    TRUE,       FALSE,      FALSE,      FALSE,      FALSE,       FALSE,       FALSE,       FALSE       },%0D
+	{  1,           FALSE,    FALSE,      TRUE,       FALSE,      FALSE,      FALSE,       FALSE,       FALSE,       FALSE       }%0D
+};%0D
+OneMotorBy2Bridge l_oneMotorBy2Bridge;%0D
+u8 i;%0D
+%0D
+for (i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i)%0D
+{%0D
+	OneMotorBy2Bridge_Init(&amp;l_oneMotorBy2Bridge);%0D
+	l_oneMotorBy2Bridge.bridgeInput.hs[0] = cases[i].initialHs0;%0D
+	l_oneMotorBy2Bridge.bridgeInput.hs[1] = cases[i].initialHs1;%0D
+	l_oneMotorBy2Bridge.bridgeInput.ls[0] = cases[i].initialLs0;%0D
+	l_oneMotorBy2Bridge.bridgeInput.ls[1] = cases[i].initialLs1;%0D
+	OneMotorBy2Bridge_WriteHS(&amp;l_oneMotorBy2Bridge, cases[i].testChannel, cases[i].testIsOn);%0D
+	%0D
+	ASSERT_EQUALS(cases[i].expectedHs0, l_oneMotorBy2Bridge.bridgeInput.hs[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs1, l_oneMotorBy2Bridge.bridgeInput.hs[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs0, l_oneMotorBy2Bridge.bridgeInput.ls[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs1, l_oneMotorBy2Bridge.bridgeInput.ls[1]);%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 16cd8a20-9a89-42b8-b2ec-909938c356bd</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">WriteLS</_name>
+				<_modifiedTimeWeak type="a">11.27.2026::11:48:28</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.27.2026::11:48:28</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">struct {%0D
+	u8 testChannel;%0D
+	bool testIsOn;%0D
+	bool initialHs0;%0D
+	bool initialHs1;%0D
+	bool initialLs0;%0D
+	bool initialLs1;%0D
+	bool expectedHs0;%0D
+	bool expectedHs1;%0D
+	bool expectedLs0;%0D
+	bool expectedLs1;%0D
+} cases[] = {%0D
+	/* testChannel(min:0,max:1)  testIsOn  initialHs0  initialHs1  initialLs0  initialLs1  expectedHs0  expectedHs1  expectedLs0  expectedLs1 */%0D
+	{  0,           TRUE,     FALSE,      FALSE,      FALSE,      FALSE,      FALSE,       FALSE,       TRUE,        FALSE       },%0D
+	{  1,           TRUE,     FALSE,      FALSE,      FALSE,      FALSE,      FALSE,       FALSE,       FALSE,       TRUE        },%0D
+	{  0,           FALSE,    FALSE,      FALSE,      TRUE,       FALSE,      FALSE,       FALSE,       FALSE,       FALSE       },%0D
+	{  1,           FALSE,    FALSE,      FALSE,      FALSE,      TRUE,       FALSE,       FALSE,       FALSE,       FALSE       }%0D
+};%0D
+OneMotorBy2Bridge l_oneMotorBy2Bridge;%0D
+u8 i;%0D
+%0D
+for (i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i)%0D
+{%0D
+	OneMotorBy2Bridge_Init(&amp;l_oneMotorBy2Bridge);%0D
+	l_oneMotorBy2Bridge.bridgeInput.hs[0] = cases[i].initialHs0;%0D
+	l_oneMotorBy2Bridge.bridgeInput.hs[1] = cases[i].initialHs1;%0D
+	l_oneMotorBy2Bridge.bridgeInput.ls[0] = cases[i].initialLs0;%0D
+	l_oneMotorBy2Bridge.bridgeInput.ls[1] = cases[i].initialLs1;%0D
+	OneMotorBy2Bridge_WriteLS(&amp;l_oneMotorBy2Bridge, cases[i].testChannel, cases[i].testIsOn);%0D
+	%0D
+	ASSERT_EQUALS(cases[i].expectedHs0, l_oneMotorBy2Bridge.bridgeInput.hs[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs1, l_oneMotorBy2Bridge.bridgeInput.hs[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs0, l_oneMotorBy2Bridge.bridgeInput.ls[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs1, l_oneMotorBy2Bridge.bridgeInput.ls[1]);%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IAssociationEnd type="e">
+				<_id type="a">GUID d5917851-3222-42d6-b31d-5de7c67c779f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">TestOneMotorBy2BridgeInstance</_name>
+				<_modifiedTimeWeak type="a">11.27.2026::11:39:13</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.27.2026::11:39:13</_modifiedTime>
+				<_multiplicity type="a">1</_multiplicity>
+				<_otherClass type="r">
+					<IClassifierHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hfilename type="a">.\..\..\VirtualDevicePackage\ActuatorPackage\ActuatorPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">VECU::Common::VirtualDevicePackage::ActuatorPackage</_hsubsystem>
+						<_hname type="a">OneMotorBy2Bridge</_hname>
+						<_hid type="a">GUID e570167e-d98c-4d04-b31e-3ffa8ad2e284</_hid>
+					</IClassifierHandle>
+				</_otherClass>
+				<_inverse type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_inverse>
+				<_linkType type="a">Composition</_linkType>
+				<_navigability type="a">Navigable</_navigability>
+			</IAssociationEnd>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID a206997b-4821-45cf-8582-c92f655e798a</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TestTwoMotorBy3Bridge</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">Test</_hname>
+							<_hid type="a">GUID 479b1908-16cf-4004-90c4-403b1b335ea0</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">12.1.2026::1:10:35</_modifiedTimeWeak>
+			<_modifiedTime type="a">12.1.2026::1:10:35</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID b011d61b-1562-4989-9ee5-0421d799cd19</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID b011d61b-1562-4989-9ee5-0421d799cd19</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">TestTwoMotorBy3Bridge</_name>
+				<OwnedDependencies type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</OwnedDependencies>
+				<_modifiedTimeWeak type="a">12.1.2026::1:10:35</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hid type="a">GUID e7adaa77-4265-4645-9921-f4c586b6eeee</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">12.1.2026::1:10:35</_modifiedTime>
+				<_lastID type="a">8</_lastID>
+				<weakCGTime type="a">12.1.2026::1:10:35</weakCGTime>
+				<strongCGTime type="a">12.1.2026::0:33:3</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID e3a9e789-a371-4297-a102-b9340711dfc6</value>
+					<value>GUID 85ac0651-2b65-4039-81ee-3cd6b95e3b61</value>
+					<value>GUID 1273051a-8775-447e-8a73-0f4ffc867384</value>
+					<value>GUID 094f91a0-7d4a-45f7-bb44-7ffab6f930e0</value>
+					<value>GUID d30072d0-d94f-4ea5-95dd-8bd8e738cf0f</value>
+					<value>GUID a5832855-a56a-4636-828a-b6f7258bd208</value>
+				</AggregatesList>
+			</IClass>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID e3a9e789-a371-4297-a102-b9340711dfc6</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">All</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:43:52</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::0:43:52</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">ASSERT(!TestTwoMotorBy3Bridge_Setup());%0D
+ASSERT(!TestTwoMotorBy3Bridge_Update());%0D
+ASSERT(!TestTwoMotorBy3Bridge_WriteHS());%0D
+ASSERT(!TestTwoMotorBy3Bridge_WriteLS());%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 85ac0651-2b65-4039-81ee-3cd6b95e3b61</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Setup</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:51:18</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::0:51:18</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">const f64 l_refVoltCases[] = {%0D
+	0.0,%0D
+	5.0,%0D
+	1.7976931348623157e308,%0D
+	-1.7976931348623157e308%0D
+};%0D
+%0D
+struct {%0D
+	bool hs0;%0D
+	bool hs1;%0D
+	bool hs2;%0D
+	bool ls0;%0D
+	bool ls1;%0D
+	bool ls2;%0D
+	bool expectedPinOut0;%0D
+	bool expectedPinOut1;%0D
+	bool expectedPinOut2;%0D
+	f64 voltRatio0;%0D
+	f64 voltRatio1;%0D
+	f64 voltRatio2;%0D
+} expectedTable[] = {%0D
+	/* hs0,   hs1,   hs2,   ls0,   ls1,   ls2,   out0,  out1,  out2,  ratio0, ratio1, ratio2 */%0D
+	{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  0.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, 1.0,     0.0,    0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0,     0.5,    1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  0.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0,     0.0,    1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  1.0,     0.0,    1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0,     0.0,    1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0,     0.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0,     0.5,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 1.0,     0.5,    0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0,     1.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0,     1.0,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, 0.0,     1.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0,     1.0,    0.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, 1.0,     0.0,    0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 1.0,     0.5,    0.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  0.0,     1.0,    1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, 1.0,     0.0,    0.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  1.0,     1.0,    1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0,     0.0,    0.0 }%0D
+};%0D
+TwoMotorBy3Bridge TestTwoMotorBy3BridgeInstance;%0D
+f64 l_expectedPinVolt0;%0D
+f64 l_expectedPinVolt1;%0D
+f64 l_expectedPinVolt2;%0D
+u8 i;%0D
+u8 j;%0D
+%0D
+for (i = 0; i &lt; sizeof l_refVoltCases / sizeof l_refVoltCases[0]; ++i)%0D
+{%0D
+	TwoMotorBy3Bridge_Init(&amp;TestTwoMotorBy3BridgeInstance);%0D
+	TwoMotorBy3Bridge_Setup(&amp;TestTwoMotorBy3BridgeInstance, l_refVoltCases[i]);%0D
+%0D
+	for (j = 0; j &lt; sizeof expectedTable / sizeof expectedTable[0]; ++j)%0D
+	{%0D
+		l_expectedPinVolt0 = (expectedTable[j].voltRatio0 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio0);%0D
+		l_expectedPinVolt1 = (expectedTable[j].voltRatio1 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio1);%0D
+		l_expectedPinVolt2 = (expectedTable[j].voltRatio2 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio2);%0D
+%0D
+		ASSERT_EQUALS(expectedTable[j].hs0, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.hs[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].hs1, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.hs[1]);%0D
+		ASSERT_EQUALS(expectedTable[j].hs2, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.hs[2]);%0D
+		ASSERT_EQUALS(expectedTable[j].ls0, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.ls[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].ls1, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.ls[1]);%0D
+		ASSERT_EQUALS(expectedTable[j].ls2, TestTwoMotorBy3BridgeInstance.truthTable[j].bridgeInput.ls[2]);%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut0, TestTwoMotorBy3BridgeInstance.truthTable[j].pinOut[0]);%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut1, TestTwoMotorBy3BridgeInstance.truthTable[j].pinOut[1]);%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut2, TestTwoMotorBy3BridgeInstance.truthTable[j].pinOut[2]);%0D
+		ASSERT_EQUALS(l_expectedPinVolt0, TestTwoMotorBy3BridgeInstance.truthTable[j].pinVolt[0]);%0D
+		ASSERT_EQUALS(l_expectedPinVolt1, TestTwoMotorBy3BridgeInstance.truthTable[j].pinVolt[1]);%0D
+		ASSERT_EQUALS(l_expectedPinVolt2, TestTwoMotorBy3BridgeInstance.truthTable[j].pinVolt[2]);%0D
+	}%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 1273051a-8775-447e-8a73-0f4ffc867384</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Update</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:54:38</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::0:54:38</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">%0D
+const f64 l_refVoltCases[] = {%0D
+	0.0,%0D
+	5.0,%0D
+	1.7976931348623157e308,%0D
+	-1.7976931348623157e308%0D
+};%0D
+%0D
+struct {%0D
+	bool hs0;%0D
+	bool hs1;%0D
+	bool hs2;%0D
+	bool ls0;%0D
+	bool ls1;%0D
+	bool ls2;%0D
+	bool expectedPinOut0;%0D
+	bool expectedPinOut1;%0D
+	bool expectedPinOut2;%0D
+	f64 voltRatio0;%0D
+	f64 voltRatio1;%0D
+	f64 voltRatio2;%0D
+} expectedTable[] = {%0D
+	/* hs0,   hs1,   hs2,   ls0,   ls1,   ls2,   out0,  out1,  out2,  ratio0, ratio1, ratio2 */%0D
+	{ FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  0.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, 1.0, 0.0, 0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, 0.0, 0.5, 1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  0.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0, 0.0, 1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  1.0, 0.0, 1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0, 0.0, 1.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  0.0, 0.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, FALSE, 0.0, 0.5, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 1.0, 0.5, 0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0, 1.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0, 1.0, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, TRUE,  FALSE, 0.0, 1.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, 1.0, 1.0, 0.0 },%0D
+	{ FALSE, FALSE, FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, 1.0, 0.0, 0.0 },%0D
+	{ FALSE, FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 1.0, 0.5, 0.0 },%0D
+	{ FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  FALSE, TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  0.0, 1.0, 1.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, FALSE, TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  FALSE, FALSE, 1.0, 0.0, 0.0 },%0D
+	{ FALSE, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ FALSE, TRUE,  TRUE,  FALSE, TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  1.0, 1.0, 1.0 },%0D
+	{ FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 },%0D
+	{ TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, FALSE, FALSE, 0.0, 0.0, 0.0 }%0D
+};%0D
+TwoMotorBy3Bridge TestTwoMotorBy3BridgeInstance;%0D
+f64 l_expectedPinVolt0;%0D
+f64 l_expectedPinVolt1;%0D
+f64 l_expectedPinVolt2;%0D
+u8 i;%0D
+u8 j;%0D
+%0D
+for (i = 0; i &lt; sizeof l_refVoltCases / sizeof l_refVoltCases[0]; ++i)%0D
+{%0D
+	TwoMotorBy3Bridge_Init(&amp;TestTwoMotorBy3BridgeInstance);%0D
+	TwoMotorBy3Bridge_Setup(&amp;TestTwoMotorBy3BridgeInstance, l_refVoltCases[i]);%0D
+%0D
+	for (j = 0; j &lt; sizeof expectedTable / sizeof expectedTable[0]; ++j)%0D
+	{%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.hs[0] = expectedTable[j].hs0;%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.hs[1] = expectedTable[j].hs1;%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.hs[2] = expectedTable[j].hs2;%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.ls[0] = expectedTable[j].ls0;%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.ls[1] = expectedTable[j].ls1;%0D
+		TestTwoMotorBy3BridgeInstance.bridgeInput.ls[2] = expectedTable[j].ls2;%0D
+%0D
+		TwoMotorBy3Bridge_Update(&amp;TestTwoMotorBy3BridgeInstance);%0D
+%0D
+		l_expectedPinVolt0 = (expectedTable[j].voltRatio0 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio0);%0D
+		l_expectedPinVolt1 = (expectedTable[j].voltRatio1 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio1);%0D
+		l_expectedPinVolt2 = (expectedTable[j].voltRatio2 == 0.0) ? 0.0 : (l_refVoltCases[i] * expectedTable[j].voltRatio2);%0D
+%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut0, TwoMotorBy3Bridge_GetPinOut(&amp;TestTwoMotorBy3BridgeInstance, 0));%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut1, TwoMotorBy3Bridge_GetPinOut(&amp;TestTwoMotorBy3BridgeInstance, 1));%0D
+		ASSERT_EQUALS(expectedTable[j].expectedPinOut2, TwoMotorBy3Bridge_GetPinOut(&amp;TestTwoMotorBy3BridgeInstance, 2));%0D
+		ASSERT_EQUALS(l_expectedPinVolt0, TwoMotorBy3Bridge_GetPinVolt(&amp;TestTwoMotorBy3BridgeInstance, 0));%0D
+		ASSERT_EQUALS(l_expectedPinVolt1, TwoMotorBy3Bridge_GetPinVolt(&amp;TestTwoMotorBy3BridgeInstance, 1));%0D
+		ASSERT_EQUALS(l_expectedPinVolt2, TwoMotorBy3Bridge_GetPinVolt(&amp;TestTwoMotorBy3BridgeInstance, 2));%0D
+	}%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 094f91a0-7d4a-45f7-bb44-7ffab6f930e0</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">WriteHS</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:55:12</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::0:55:12</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">struct {%0D
+	u8 testChannel;%0D
+	bool testIsOn;%0D
+	bool initialHs0;%0D
+	bool initialHs1;%0D
+	bool initialHs2;%0D
+	bool initialLs0;%0D
+	bool initialLs1;%0D
+	bool initialLs2;%0D
+	bool expectedHs0;%0D
+	bool expectedHs1;%0D
+	bool expectedHs2;%0D
+	bool expectedLs0;%0D
+	bool expectedLs1;%0D
+	bool expectedLs2;%0D
+} cases[] = {%0D
+	/* ch, isOn,  iHs0,  iHs1,  iHs2,  iLs0,  iLs1,  iLs2,  eHs0,  eHs1,  eHs2,  eLs0,  eLs1,  eLs2 */%0D
+	{ 0, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 0, TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 0, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 0, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 1, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE },%0D
+	{ 1, TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 1, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 1, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 2, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE },%0D
+	{ 2, TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 2, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 2, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE  }%0D
+};%0D
+TwoMotorBy3Bridge l_twoMotorBy3Bridge;%0D
+u8 i;%0D
+%0D
+for (i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i)%0D
+{%0D
+	TwoMotorBy3Bridge_Init(&amp;l_twoMotorBy3Bridge);%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[0] = cases[i].initialHs0;%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[1] = cases[i].initialHs1;%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[2] = cases[i].initialHs2;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[0] = cases[i].initialLs0;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[1] = cases[i].initialLs1;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[2] = cases[i].initialLs2;%0D
+	TwoMotorBy3Bridge_WriteHS(&amp;l_twoMotorBy3Bridge, cases[i].testChannel, cases[i].testIsOn);%0D
+%0D
+	ASSERT_EQUALS(cases[i].expectedHs0, l_twoMotorBy3Bridge.bridgeInput.hs[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs1, l_twoMotorBy3Bridge.bridgeInput.hs[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs2, l_twoMotorBy3Bridge.bridgeInput.hs[2]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs0, l_twoMotorBy3Bridge.bridgeInput.ls[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs1, l_twoMotorBy3Bridge.bridgeInput.ls[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs2, l_twoMotorBy3Bridge.bridgeInput.ls[2]);%0D
+}%0D
+%0D
+return 0;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID d30072d0-d94f-4ea5-95dd-8bd8e738cf0f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">WriteLS</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::0:55:27</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::0:55:27</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">struct {%0D
+	u8 testChannel;%0D
+	bool testIsOn;%0D
+	bool initialHs0;%0D
+	bool initialHs1;%0D
+	bool initialHs2;%0D
+	bool initialLs0;%0D
+	bool initialLs1;%0D
+	bool initialLs2;%0D
+	bool expectedHs0;%0D
+	bool expectedHs1;%0D
+	bool expectedHs2;%0D
+	bool expectedLs0;%0D
+	bool expectedLs1;%0D
+	bool expectedLs2;%0D
+} cases[] = {%0D
+	/* ch, isOn,  iHs0,  iHs1,  iHs2,  iLs0,  iLs1,  iLs2,  eHs0,  eHs1,  eHs2,  eLs0,  eLs1,  eLs2 */%0D
+	{ 0, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE },%0D
+	{ 0, TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 0, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 0, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE  },%0D
+	{ 1, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE },%0D
+	{ 1, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 1, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 1, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE  },%0D
+	{ 2, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE  },%0D
+	{ 2, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE  },%0D
+	{ 2, FALSE, FALSE, FALSE, FALSE, FALSE, FALSE, TRUE,  FALSE, FALSE, FALSE, FALSE, FALSE, FALSE },%0D
+	{ 2, FALSE, TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  TRUE,  FALSE }%0D
+};%0D
+TwoMotorBy3Bridge l_twoMotorBy3Bridge;%0D
+u8 i;%0D
+%0D
+for (i = 0; i &lt; sizeof cases / sizeof cases[0]; ++i)%0D
+{%0D
+	TwoMotorBy3Bridge_Init(&amp;l_twoMotorBy3Bridge);%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[0] = cases[i].initialHs0;%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[1] = cases[i].initialHs1;%0D
+	l_twoMotorBy3Bridge.bridgeInput.hs[2] = cases[i].initialHs2;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[0] = cases[i].initialLs0;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[1] = cases[i].initialLs1;%0D
+	l_twoMotorBy3Bridge.bridgeInput.ls[2] = cases[i].initialLs2;%0D
+	TwoMotorBy3Bridge_WriteLS(&amp;l_twoMotorBy3Bridge, cases[i].testChannel, cases[i].testIsOn);%0D
+%0D
+	ASSERT_EQUALS(cases[i].expectedHs0, l_twoMotorBy3Bridge.bridgeInput.hs[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs1, l_twoMotorBy3Bridge.bridgeInput.hs[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedHs2, l_twoMotorBy3Bridge.bridgeInput.hs[2]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs0, l_twoMotorBy3Bridge.bridgeInput.ls[0]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs1, l_twoMotorBy3Bridge.bridgeInput.ls[1]);%0D
+	ASSERT_EQUALS(cases[i].expectedLs2, l_twoMotorBy3Bridge.bridgeInput.ls[2]);%0D
+}%0D
+%0D
+return 0;%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IAssociationEnd type="e">
+				<_id type="a">GUID a5832855-a56a-4636-828a-b6f7258bd208</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">TestTwoMotorBy3BridgeInstance</_name>
+				<_modifiedTimeWeak type="a">12.1.2026::1:10:35</_modifiedTimeWeak>
+				<_modifiedTime type="a">12.1.2026::1:10:35</_modifiedTime>
+				<_multiplicity type="a">1</_multiplicity>
+				<_otherClass type="r">
+					<IClassifierHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hfilename type="a">.\..\..\VirtualDevicePackage\ActuatorPackage\ActuatorPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">VECU::Common::VirtualDevicePackage::ActuatorPackage</_hsubsystem>
+						<_hname type="a">TwoMotorBy3Bridge</_hname>
+						<_hid type="a">GUID 76eabe1d-6f41-42c2-96d1-01b0fb34d8cb</_hid>
+					</IClassifierHandle>
+				</_otherClass>
+				<_inverse type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_inverse>
+				<_linkType type="a">Composition</_linkType>
+				<_navigability type="a">Navigable</_navigability>
+			</IAssociationEnd>
+			</_implicitClass>
+		</IModule>
+		<IType type="e">
+			<_id type="a">GUID cd9a1462-2490-4d24-88d1-9cb82690bfa9</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">TwoMotorBy3Bridge</_name>
+			<_modifiedTimeWeak type="a">12.1.2026::0:33:3</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_kind type="a">Language</_kind>
+		</IType>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

@@ -1,0 +1,311 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode")
+
+src_files("$(PROJECT)/\.\./\.\./SourceCode/Common/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/CoDriver/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/Common/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/vECU_Instance.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/VecuInstanceIT.c")
+
+define(VECU)
+define(VECU_INTEGRATION_TEST)
+define(BT1YL_DSP2_CODRIVER)
+
+a2l_base("dsp2_base.a2l")
+
+task_initial(vECU_Instance_Init)
+task_initial(vECU_Instance_Setup)
+task_initial(VECUMain_Init)
+task_initial(VECUMain_Setup)
+task_periodic(VECUMain_Main, 0.01)
+task_periodic(VECUMain_Interrupt1ms, 0.001)
+task_periodic(vECU_Instance_Task1ms, 0.001)
+task_changed(VECUMain_TaskCommanderSeqNrOnChange, sE_VsDSP2B_h_LINx.Rx_SequenceNo)
+
+task_periodic(VecuInstanceIT_Main, 0.001)
+
+// Virtual Power
+input(xP_VeLVDO_U_DSP2_Volt,                        Signal_xP_VeLVDO_U_DSP2_Volt)                   // type = Float32
+output(xA_VeDSP2O_I_Current,                        Signal_xA_VeDSP2O_I_Current)                    // type = Float32
+
+// Virtual LIN wrapper layer
+output(sE_VsDSP2B_h_LINx.Tx_SequenceNo,             Signal_TxTerminal.sequenceNumber)               // type = UInt32
+output(sE_VsDSP2B_h_LINx.Tx_OpCode,                 Signal_TxTerminal.operationCode)                // type = UInt8
+output(sE_VsDSP2B_h_LINx.Tx_PID,                    Signal_TxTerminal.PID)                          // type = UInt8
+output(sE_VsDSP2B_h_LINx.Tx_DataLower,              Signal_TxTerminal.data0_3)                      // type = UInt32
+output(sE_VsDSP2B_h_LINx.Tx_DataUpper,              Signal_TxTerminal.data4_7)                      // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_SequenceNo,              Signal_RxTerminal.sequenceNumber)               // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_OpCode,                  Signal_RxTerminal.operationCode)                // type = UInt8
+input(sE_VsDSP2B_h_LINx.Rx_PID,                     Signal_RxTerminal.PID)                          // type = UInt8
+input(sE_VsDSP2B_h_LINx.Rx_DataLower,               Signal_RxTerminal.data0_3)                      // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_DataUpper,               Signal_RxTerminal.data4_7)                      // type = UInt32
+
+// Virtual GPIO wrapper layer
+input(VeDRLCHO_R_LFLkStatSwRsp,                     Signal_VeDRLCHO_R_LFLkStatSwRsp)				// type = Boolean
+input(xX_VeDRVO_e_FrntPassWndwCmd,                  Signal_xX_VeDRVO_e_FrntPassWndwCmd)				// type = UInt8
+input(xX_VeDRVO_b_FrntPassTactPressCmd,             Signal_xX_VeDRVO_b_FrntPassTactPressCmd)		// type = Boolean
+
+output(VeDSP2O_U_ORVM_PosHighRef,                   MirrorPosRefVolt)						        // type = Float32
+
+// Virtual ADC wrapper layer
+input(xA_VeRFRI_U_FoldCurrentRgt,                   Signal_xA_VeRFRI_U_FoldCurrentRgt)				// type = Float32
+input(VeORVMO_U_HorizPosRgtFdbk,                    Signal_VeORVMO_U_HorizPosRgtFdbk)				// type = Float32
+input(VeORVMO_U_VertPosRgtFdbk,                     Signal_VeORVMO_U_VertPosRgtFdbk)				// type = Float32
+input(VeSPSO_R_RRW1_SelectSwResp,                   Signal_VeSPSO_R_RRW1_SelectSwResp)				// type = Float32
+
+// Virtual PWM wrapper layer
+output(VeDSP2O_DC_Backlight,                        Signal_VeDSP2O_DC_Backlight)                    // type = Float32
+output(VeDSP2O_U_Backlight,                         Signal_VeDSP2O_U_Backlight)                     // type = Float32
+output(xX_VeDSP2O_Pct_BacklightDrLockCmd,           Signal_xX_VeDSP2O_Pct_BacklightDrLockCmd)       // type = Float32
+output(xX_VeDSP2O_Pct_BacklightDrUnLockCmd,         Signal_xX_VeDSP2O_Pct_BacklightDrUnLockCmd)     // type = Float32
+output(xX_VeDSP2O_Pct_BacklightFrntPassWndwCmd,     Signal_xX_VeDSP2O_Pct_BacklightFrntPassWndwCmd) // type = Float32
+output(xX_VeDSP2O_Pct_DrLockCmd_Ind,                Signal_xX_VeDSP2O_Pct_DrLockCmd_Ind)            // type = Float32
+output(VeDSP2O_U_AmbientLightCntrl,                 Signal_VeDSP2O_U_AmbientLightCntrl)             // type = Float32
+
+//Virtual SPI wrapper layer
+output(VeDSP2O_U_ORVM_Defog,                        Signal_VeDSP2O_U_ORVM_Defog)				    // type = Float32
+output(VeDSP2O_U_ORVM_Fold,                         Signal_VeDSP2O_U_ORVM_Fold)					    // type = Float32
+output(VeDSP2O_U_ORVM_Unfold,                       Signal_VeDSP2O_U_ORVM_Unfold)				    // type = Float32
+output(VeDSP2O_U_ORVM_AdjustDnLeft,                 Signal_VeDSP2O_U_ORVM_AdjustDnLeft)			    // type = Float32
+output(VeDSP2O_U_ORVM_AdjustUp,                     Signal_VeDSP2O_U_ORVM_AdjustUp)				    // type = Float32
+output(VeDSP2O_U_ORVM_AdjustRight,                  Signal_VeDSP2O_U_ORVM_AdjustRight)			    // type = Float32
+output(VeDSP2O_U_ORVM_SBZA_Ind,                     Signal_VeDSP2O_U_ORVM_SBZA_Ind)				    // type = Float32
+
+// Virtual Touch wrapper layer
+input(xX_VeDRVO_b_FrntPassDrLockCmd,                Signal_xX_VeDRVO_b_FrntPassDrLockCmd)			// type = Boolean
+input(xX_VeDRVO_b_FrntPassDrUnLockCmd,              Signal_xX_VeDRVO_b_FrntPassDrUnLockCmd)			// type = Boolean
+
+//Integration Test
+output(IT_AmbientIllumination_inverted, Signal_IT_AmbientIllumination_inverted) // type = Boolean
+output(IT_AmbientIllumination_refVolt, Signal_IT_AmbientIllumination_refVolt) // type = Float32
+output(IT_AmbientIllumination_duty, Signal_IT_AmbientIllumination_duty) // type = Float32
+output(IT_AmbientIllumination_output, Signal_IT_AmbientIllumination_output) // type = UInt8
+output(IT_AmbientIllumination_pinOut, Signal_IT_AmbientIllumination_pinOut) // type = Boolean
+output(IT_AmbientIllumination_pinVolt, Signal_IT_AmbientIllumination_pinVolt) // type = Float32
+
+output(IT_DoorLockBacklight_inverted, Signal_IT_DoorLockBacklight_inverted) // type = Boolean
+output(IT_DoorLockBacklight_refVolt, Signal_IT_DoorLockBacklight_refVolt) // type = Float32
+output(IT_DoorLockBacklight_duty, Signal_IT_DoorLockBacklight_duty) // type = Float32
+output(IT_DoorLockBacklight_output, Signal_IT_DoorLockBacklight_output) // type = UInt8
+output(IT_DoorLockBacklight_pinOut, Signal_IT_DoorLockBacklight_pinOut) // type = Boolean
+output(IT_DoorLockBacklight_pinVolt, Signal_IT_DoorLockBacklight_pinVolt) // type = Float32
+
+output(IT_DoorLockIndicator_inverted, Signal_IT_DoorLockIndicator_inverted) // type = Boolean
+output(IT_DoorLockIndicator_refVolt, Signal_IT_DoorLockIndicator_refVolt) // type = Float32
+output(IT_DoorLockIndicator_duty, Signal_IT_DoorLockIndicator_duty) // type = Float32
+output(IT_DoorLockIndicator_output, Signal_IT_DoorLockIndicator_output) // type = UInt8
+output(IT_DoorLockIndicator_pinOut, Signal_IT_DoorLockIndicator_pinOut) // type = Boolean
+output(IT_DoorLockIndicator_pinVolt, Signal_IT_DoorLockIndicator_pinVolt) // type = Float32
+
+output(IT_DoorUnlockBacklight_inverted, Signal_IT_DoorUnlockBacklight_inverted) // type = Boolean
+output(IT_DoorUnlockBacklight_refVolt, Signal_IT_DoorUnlockBacklight_refVolt) // type = Float32
+output(IT_DoorUnlockBacklight_duty, Signal_IT_DoorUnlockBacklight_duty) // type = Float32
+output(IT_DoorUnlockBacklight_output, Signal_IT_DoorUnlockBacklight_output) // type = UInt8
+output(IT_DoorUnlockBacklight_pinOut, Signal_IT_DoorUnlockBacklight_pinOut) // type = Boolean
+output(IT_DoorUnlockBacklight_pinVolt, Signal_IT_DoorUnlockBacklight_pinVolt) // type = Float32
+
+output(IT_ExtBacklight_inverted, Signal_IT_ExtBacklight_inverted) // type = Boolean
+output(IT_ExtBacklight_refVolt, Signal_IT_ExtBacklight_refVolt) // type = Float32
+output(IT_ExtBacklight_duty, Signal_IT_ExtBacklight_duty) // type = Float32
+output(IT_ExtBacklight_output, Signal_IT_ExtBacklight_output) // type = UInt8
+output(IT_ExtBacklight_pinOut, Signal_IT_ExtBacklight_pinOut) // type = Boolean
+output(IT_ExtBacklight_pinVolt, Signal_IT_ExtBacklight_pinVolt) // type = Float32
+
+output(IT_FrWindowSwBacklight_inverted, Signal_IT_FrWindowSwBacklight_inverted) // type = Boolean
+output(IT_FrWindowSwBacklight_refVolt, Signal_IT_FrWindowSwBacklight_refVolt) // type = Float32
+output(IT_FrWindowSwBacklight_duty, Signal_IT_FrWindowSwBacklight_duty) // type = Float32
+output(IT_FrWindowSwBacklight_output, Signal_IT_FrWindowSwBacklight_output) // type = UInt8
+output(IT_FrWindowSwBacklight_pinOut, Signal_IT_FrWindowSwBacklight_pinOut) // type = Boolean
+output(IT_FrWindowSwBacklight_pinVolt, Signal_IT_FrWindowSwBacklight_pinVolt) // type = Float32
+
+output(IT_MirrorHeater_inverted, Signal_IT_MirrorHeater_inverted) // type = Boolean
+output(IT_MirrorHeater_refVolt, Signal_IT_MirrorHeater_refVolt) // type = Float32
+output(IT_MirrorHeater_duty, Signal_IT_MirrorHeater_duty) // type = Float32
+output(IT_MirrorHeater_output, Signal_IT_MirrorHeater_output) // type = UInt8
+output(IT_MirrorHeater_pinOut, Signal_IT_MirrorHeater_pinOut) // type = Boolean
+output(IT_MirrorHeater_pinVolt, Signal_IT_MirrorHeater_pinVolt) // type = Float32
+
+output(IT_SbzaIllumination_inverted, Signal_IT_SbzaIllumination_inverted) // type = Boolean
+output(IT_SbzaIllumination_refVolt, Signal_IT_SbzaIllumination_refVolt) // type = Float32
+output(IT_SbzaIllumination_duty, Signal_IT_SbzaIllumination_duty) // type = Float32
+output(IT_SbzaIllumination_output, Signal_IT_SbzaIllumination_output) // type = UInt8
+output(IT_SbzaIllumination_pinOut, Signal_IT_SbzaIllumination_pinOut) // type = Boolean
+output(IT_SbzaIllumination_pinVolt, Signal_IT_SbzaIllumination_pinVolt) // type = Float32
+
+output(IT_BatteryMonitor_analog, Signal_IT_BatteryMonitor_analog) // type = Boolean
+output(IT_BatteryMonitor_inverted, Signal_IT_BatteryMonitor_inverted) // type = Boolean
+output(IT_BatteryMonitor_ratio, Signal_IT_BatteryMonitor_ratio) // type = Float32
+output(IT_BatteryMonitor_threshold, Signal_IT_BatteryMonitor_threshold) // type = Float32
+output(IT_BatteryMonitor_pinIn, Signal_IT_BatteryMonitor_pinIn) // type = Boolean
+output(IT_BatteryMonitor_pinVolt, Signal_IT_BatteryMonitor_pinVolt) // type = Float32
+output(IT_BatteryMonitor_input, Signal_IT_BatteryMonitor_input) // type = Boolean
+output(IT_BatteryMonitor_voltage, Signal_IT_BatteryMonitor_voltage) // type = Float32
+
+output(IT_DoorLockSwitch_analog, Signal_IT_DoorLockSwitch_analog) // type = Boolean
+output(IT_DoorLockSwitch_inverted, Signal_IT_DoorLockSwitch_inverted) // type = Boolean
+output(IT_DoorLockSwitch_ratio, Signal_IT_DoorLockSwitch_ratio) // type = Float32
+output(IT_DoorLockSwitch_threshold, Signal_IT_DoorLockSwitch_threshold) // type = Float32
+output(IT_DoorLockSwitch_pinIn, Signal_IT_DoorLockSwitch_pinIn) // type = Boolean
+output(IT_DoorLockSwitch_pinVolt, Signal_IT_DoorLockSwitch_pinVolt) // type = Float32
+output(IT_DoorLockSwitch_input, Signal_IT_DoorLockSwitch_input) // type = Boolean
+output(IT_DoorLockSwitch_voltage, Signal_IT_DoorLockSwitch_voltage) // type = Float32
+
+output(IT_FoldMotorCurrent_analog, Signal_IT_FoldMotorCurrent_analog) // type = Boolean
+output(IT_FoldMotorCurrent_inverted, Signal_IT_FoldMotorCurrent_inverted) // type = Boolean
+output(IT_FoldMotorCurrent_ratio, Signal_IT_FoldMotorCurrent_ratio) // type = Float32
+output(IT_FoldMotorCurrent_threshold, Signal_IT_FoldMotorCurrent_threshold) // type = Float32
+output(IT_FoldMotorCurrent_pinIn, Signal_IT_FoldMotorCurrent_pinIn) // type = Boolean
+output(IT_FoldMotorCurrent_pinVolt, Signal_IT_FoldMotorCurrent_pinVolt) // type = Float32
+output(IT_FoldMotorCurrent_input, Signal_IT_FoldMotorCurrent_input) // type = Boolean
+output(IT_FoldMotorCurrent_voltage, Signal_IT_FoldMotorCurrent_voltage) // type = Float32
+
+output(IT_MirrorPositionH_analog, Signal_IT_MirrorPositionH_analog) // type = Boolean
+output(IT_MirrorPositionH_inverted, Signal_IT_MirrorPositionH_inverted) // type = Boolean
+output(IT_MirrorPositionH_ratio, Signal_IT_MirrorPositionH_ratio) // type = Float32
+output(IT_MirrorPositionH_threshold, Signal_IT_MirrorPositionH_threshold) // type = Float32
+output(IT_MirrorPositionH_pinIn, Signal_IT_MirrorPositionH_pinIn) // type = Boolean
+output(IT_MirrorPositionH_pinVolt, Signal_IT_MirrorPositionH_pinVolt) // type = Float32
+output(IT_MirrorPositionH_input, Signal_IT_MirrorPositionH_input) // type = Boolean
+output(IT_MirrorPositionH_voltage, Signal_IT_MirrorPositionH_voltage) // type = Float32
+
+output(IT_MirrorPositionV_analog, Signal_IT_MirrorPositionV_analog) // type = Boolean
+output(IT_MirrorPositionV_inverted, Signal_IT_MirrorPositionV_inverted) // type = Boolean
+output(IT_MirrorPositionV_ratio, Signal_IT_MirrorPositionV_ratio) // type = Float32
+output(IT_MirrorPositionV_threshold, Signal_IT_MirrorPositionV_threshold) // type = Float32
+output(IT_MirrorPositionV_pinIn, Signal_IT_MirrorPositionV_pinIn) // type = Boolean
+output(IT_MirrorPositionV_pinVolt, Signal_IT_MirrorPositionV_pinVolt) // type = Float32
+output(IT_MirrorPositionV_input, Signal_IT_MirrorPositionV_input) // type = Boolean
+output(IT_MirrorPositionV_voltage, Signal_IT_MirrorPositionV_voltage) // type = Float32
+
+output(IT_TouchTactSwitch_analog, Signal_IT_TouchTactSwitch_analog) // type = Boolean
+output(IT_TouchTactSwitch_inverted, Signal_IT_TouchTactSwitch_inverted) // type = Boolean
+output(IT_TouchTactSwitch_ratio, Signal_IT_TouchTactSwitch_ratio) // type = Float32
+output(IT_TouchTactSwitch_threshold, Signal_IT_TouchTactSwitch_threshold) // type = Float32
+output(IT_TouchTactSwitch_pinIn, Signal_IT_TouchTactSwitch_pinIn) // type = Boolean
+output(IT_TouchTactSwitch_pinVolt, Signal_IT_TouchTactSwitch_pinVolt) // type = Float32
+output(IT_TouchTactSwitch_input, Signal_IT_TouchTactSwitch_input) // type = Boolean
+output(IT_TouchTactSwitch_voltage, Signal_IT_TouchTactSwitch_voltage) // type = Float32
+
+output(IT_DRV8001_isHeaterOn, Signal_IT_DRV8001_isHeaterOn) // type = UInt8
+output(IT_DRV8001_pwm1Level, Signal_IT_DRV8001_pwm1Level) // type = UInt8
+output(IT_DRV8001_pwm1Duty, Signal_IT_DRV8001_pwm1Duty) // type = Float32
+output(IT_DRV8001_pwm2Level, Signal_IT_DRV8001_pwm2Level) // type = UInt8
+output(IT_DRV8001_pwm2Duty, Signal_IT_DRV8001_pwm2Duty) // type = Float32
+output(IT_DRV8001_out0_frequency, Signal_IT_DRV8001_out0_frequency) // type = UInt16
+output(IT_DRV8001_out0_duty, Signal_IT_DRV8001_out0_duty) // type = UInt8
+output(IT_DRV8001_out0_voltage, Signal_IT_DRV8001_out0_voltage) // type = Float32
+output(IT_DRV8001_out0_hiSide, Signal_IT_DRV8001_out0_hiSide) // type = Boolean
+output(IT_DRV8001_out0_loSide, Signal_IT_DRV8001_out0_loSide) // type = Boolean
+output(IT_DRV8001_out1_frequency, Signal_IT_DRV8001_out1_frequency) // type = UInt16
+output(IT_DRV8001_out1_duty, Signal_IT_DRV8001_out1_duty) // type = UInt8
+output(IT_DRV8001_out1_voltage, Signal_IT_DRV8001_out1_voltage) // type = Float32
+output(IT_DRV8001_out1_hiSide, Signal_IT_DRV8001_out1_hiSide) // type = Boolean
+output(IT_DRV8001_out1_loSide, Signal_IT_DRV8001_out1_loSide) // type = Boolean
+output(IT_DRV8001_out2_frequency, Signal_IT_DRV8001_out2_frequency) // type = UInt16
+output(IT_DRV8001_out2_duty, Signal_IT_DRV8001_out2_duty) // type = UInt8
+output(IT_DRV8001_out2_voltage, Signal_IT_DRV8001_out2_voltage) // type = Float32
+output(IT_DRV8001_out2_hiSide, Signal_IT_DRV8001_out2_hiSide) // type = Boolean
+output(IT_DRV8001_out2_loSide, Signal_IT_DRV8001_out2_loSide) // type = Boolean
+output(IT_DRV8001_out3_frequency, Signal_IT_DRV8001_out3_frequency) // type = UInt16
+output(IT_DRV8001_out3_duty, Signal_IT_DRV8001_out3_duty) // type = UInt8
+output(IT_DRV8001_out3_voltage, Signal_IT_DRV8001_out3_voltage) // type = Float32
+output(IT_DRV8001_out3_hiSide, Signal_IT_DRV8001_out3_hiSide) // type = Boolean
+output(IT_DRV8001_out3_loSide, Signal_IT_DRV8001_out3_loSide) // type = Boolean
+output(IT_DRV8001_out4_frequency, Signal_IT_DRV8001_out4_frequency) // type = UInt16
+output(IT_DRV8001_out4_duty, Signal_IT_DRV8001_out4_duty) // type = UInt8
+output(IT_DRV8001_out4_voltage, Signal_IT_DRV8001_out4_voltage) // type = Float32
+output(IT_DRV8001_out4_hiSide, Signal_IT_DRV8001_out4_hiSide) // type = Boolean
+output(IT_DRV8001_out4_loSide, Signal_IT_DRV8001_out4_loSide) // type = Boolean
+output(IT_DRV8001_out5_frequency, Signal_IT_DRV8001_out5_frequency) // type = UInt16
+output(IT_DRV8001_out5_duty, Signal_IT_DRV8001_out5_duty) // type = UInt8
+output(IT_DRV8001_out5_voltage, Signal_IT_DRV8001_out5_voltage) // type = Float32
+output(IT_DRV8001_out5_hiSide, Signal_IT_DRV8001_out5_hiSide) // type = Boolean
+output(IT_DRV8001_out5_loSide, Signal_IT_DRV8001_out5_loSide) // type = Boolean
+output(IT_DRV8001_out6_frequency, Signal_IT_DRV8001_out6_frequency) // type = UInt16
+output(IT_DRV8001_out6_duty, Signal_IT_DRV8001_out6_duty) // type = UInt8
+output(IT_DRV8001_out6_voltage, Signal_IT_DRV8001_out6_voltage) // type = Float32
+output(IT_DRV8001_out6_hiSide, Signal_IT_DRV8001_out6_hiSide) // type = Boolean
+output(IT_DRV8001_out6_loSide, Signal_IT_DRV8001_out6_loSide) // type = Boolean
+output(IT_DRV8001_out7_frequency, Signal_IT_DRV8001_out7_frequency) // type = UInt16
+output(IT_DRV8001_out7_duty, Signal_IT_DRV8001_out7_duty) // type = UInt8
+output(IT_DRV8001_out7_voltage, Signal_IT_DRV8001_out7_voltage) // type = Float32
+output(IT_DRV8001_out7_hiSide, Signal_IT_DRV8001_out7_hiSide) // type = Boolean
+output(IT_DRV8001_out7_loSide, Signal_IT_DRV8001_out7_loSide) // type = Boolean
+output(IT_DRV8001_out8_frequency, Signal_IT_DRV8001_out8_frequency) // type = UInt16
+output(IT_DRV8001_out8_duty, Signal_IT_DRV8001_out8_duty) // type = UInt8
+output(IT_DRV8001_out8_voltage, Signal_IT_DRV8001_out8_voltage) // type = Float32
+output(IT_DRV8001_out8_hiSide, Signal_IT_DRV8001_out8_hiSide) // type = Boolean
+output(IT_DRV8001_out8_loSide, Signal_IT_DRV8001_out8_loSide) // type = Boolean
+output(IT_DRV8001_out9_frequency, Signal_IT_DRV8001_out9_frequency) // type = UInt16
+output(IT_DRV8001_out9_duty, Signal_IT_DRV8001_out9_duty) // type = UInt8
+output(IT_DRV8001_out9_voltage, Signal_IT_DRV8001_out9_voltage) // type = Float32
+output(IT_DRV8001_out9_hiSide, Signal_IT_DRV8001_out9_hiSide) // type = Boolean
+output(IT_DRV8001_out9_loSide, Signal_IT_DRV8001_out9_loSide) // type = Boolean
+output(IT_DRV8001_out10_frequency, Signal_IT_DRV8001_out10_frequency) // type = UInt16
+output(IT_DRV8001_out10_duty, Signal_IT_DRV8001_out10_duty) // type = UInt8
+output(IT_DRV8001_out10_voltage, Signal_IT_DRV8001_out10_voltage) // type = Float32
+output(IT_DRV8001_out10_hiSide, Signal_IT_DRV8001_out10_hiSide) // type = Boolean
+output(IT_DRV8001_out10_loSide, Signal_IT_DRV8001_out10_loSide) // type = Boolean
+output(IT_DRV8001_out11_frequency, Signal_IT_DRV8001_out11_frequency) // type = UInt16
+output(IT_DRV8001_out11_duty, Signal_IT_DRV8001_out11_duty) // type = UInt8
+output(IT_DRV8001_out11_voltage, Signal_IT_DRV8001_out11_voltage) // type = Float32
+output(IT_DRV8001_out11_hiSide, Signal_IT_DRV8001_out11_hiSide) // type = Boolean
+output(IT_DRV8001_out11_loSide, Signal_IT_DRV8001_out11_loSide) // type = Boolean
+output(IT_DRV8001_out12_frequency, Signal_IT_DRV8001_out12_frequency) // type = UInt16
+output(IT_DRV8001_out12_duty, Signal_IT_DRV8001_out12_duty) // type = UInt8
+output(IT_DRV8001_out12_voltage, Signal_IT_DRV8001_out12_voltage) // type = Float32
+output(IT_DRV8001_out12_hiSide, Signal_IT_DRV8001_out12_hiSide) // type = Boolean
+output(IT_DRV8001_out12_loSide, Signal_IT_DRV8001_out12_loSide) // type = Boolean
+output(IT_DRV8001_out13_frequency, Signal_IT_DRV8001_out13_frequency) // type = UInt16
+output(IT_DRV8001_out13_duty, Signal_IT_DRV8001_out13_duty) // type = UInt8
+output(IT_DRV8001_out13_voltage, Signal_IT_DRV8001_out13_voltage) // type = Float32
+output(IT_DRV8001_out13_hiSide, Signal_IT_DRV8001_out13_hiSide) // type = Boolean
+output(IT_DRV8001_out13_loSide, Signal_IT_DRV8001_out13_loSide) // type = Boolean
+output(IT_DRV8001_out14_frequency, Signal_IT_DRV8001_out14_frequency) // type = UInt16
+output(IT_DRV8001_out14_duty, Signal_IT_DRV8001_out14_duty) // type = UInt8
+output(IT_DRV8001_out14_voltage, Signal_IT_DRV8001_out14_voltage) // type = Float32
+output(IT_DRV8001_out14_hiSide, Signal_IT_DRV8001_out14_hiSide) // type = Boolean
+output(IT_DRV8001_out14_loSide, Signal_IT_DRV8001_out14_loSide) // type = Boolean
+output(IT_DRV8001_out15_frequency, Signal_IT_DRV8001_out15_frequency) // type = UInt16
+output(IT_DRV8001_out15_duty, Signal_IT_DRV8001_out15_duty) // type = UInt8
+output(IT_DRV8001_out15_voltage, Signal_IT_DRV8001_out15_voltage) // type = Float32
+output(IT_DRV8001_out15_hiSide, Signal_IT_DRV8001_out15_hiSide) // type = Boolean
+output(IT_DRV8001_out15_loSide, Signal_IT_DRV8001_out15_loSide) // type = Boolean
+
+output(IT_FoldMotor_bridgeInput_hs0, Signal_IT_FoldMotor_bridgeInput_hs0) // type = Boolean
+output(IT_FoldMotor_bridgeInput_hs1, Signal_IT_FoldMotor_bridgeInput_hs1) // type = Boolean
+output(IT_FoldMotor_bridgeInput_ls0, Signal_IT_FoldMotor_bridgeInput_ls0) // type = Boolean
+output(IT_FoldMotor_bridgeInput_ls1, Signal_IT_FoldMotor_bridgeInput_ls1) // type = Boolean
+output(IT_FoldMotor_pinOut0, Signal_IT_FoldMotor_pinOut0) // type = Boolean
+output(IT_FoldMotor_pinOut1, Signal_IT_FoldMotor_pinOut1) // type = Boolean
+output(IT_FoldMotor_pinVolt0, Signal_IT_FoldMotor_pinVolt0) // type = Float32
+output(IT_FoldMotor_pinVolt1, Signal_IT_FoldMotor_pinVolt1) // type = Float32
+
+output(IT_Mirror4wayMotor_bridgeInput_hs0, Signal_IT_Mirror4wayMotor_bridgeInput_hs0) // type = Boolean
+output(IT_Mirror4wayMotor_bridgeInput_hs1, Signal_IT_Mirror4wayMotor_bridgeInput_hs1) // type = Boolean
+output(IT_Mirror4wayMotor_bridgeInput_hs2, Signal_IT_Mirror4wayMotor_bridgeInput_hs2) // type = Boolean
+output(IT_Mirror4wayMotor_bridgeInput_ls0, Signal_IT_Mirror4wayMotor_bridgeInput_ls0) // type = Boolean
+output(IT_Mirror4wayMotor_bridgeInput_ls1, Signal_IT_Mirror4wayMotor_bridgeInput_ls1) // type = Boolean
+output(IT_Mirror4wayMotor_bridgeInput_ls2, Signal_IT_Mirror4wayMotor_bridgeInput_ls2) // type = Boolean
+output(IT_Mirror4wayMotor_pinOut0, Signal_IT_Mirror4wayMotor_pinOut0) // type = Boolean
+output(IT_Mirror4wayMotor_pinOut1, Signal_IT_Mirror4wayMotor_pinOut1) // type = Boolean
+output(IT_Mirror4wayMotor_pinOut2, Signal_IT_Mirror4wayMotor_pinOut2) // type = Boolean
+output(IT_Mirror4wayMotor_pinVolt0, Signal_IT_Mirror4wayMotor_pinVolt0) // type = Float32
+output(IT_Mirror4wayMotor_pinVolt1, Signal_IT_Mirror4wayMotor_pinVolt1) // type = Float32
+output(IT_Mirror4wayMotor_pinVolt2, Signal_IT_Mirror4wayMotor_pinVolt2) // type = Float32
+
+output(IT_PassengerWindowSwitch_upDownSwitchState, Signal_IT_PassengerWindowSwitch_upDownSwitchState) // type = UInt8
+
+output(IT_MemSeatAd_refVolt, Signal_IT_MemSeatAd_refVolt) // type = Float32
+output(IT_MemSeatAd_biasResistor, Signal_IT_MemSeatAd_biasResistor) // type = Float32
+output(IT_MemSeatAd_pinResistor, Signal_IT_MemSeatAd_pinResistor) // type = Float32
+output(IT_MemSeatAd_voltage, Signal_IT_MemSeatAd_voltage) // type = Float32
+
+output(IT_TouchSensor_doorLockSwitch, Signal_IT_TouchSensor_doorLockSwitch) // type = UInt8
+output(IT_TouchSensor_doorUnlockSwitch, Signal_IT_TouchSensor_doorUnlockSwitch) // type = UInt8
+output(IT_TouchSensor_foldSwitch, Signal_IT_TouchSensor_foldSwitch) // type = UInt8
+output(IT_TouchSensor_leftMirrorSelectSwitch, Signal_IT_TouchSensor_leftMirrorSelectSwitch) // type = UInt8
+output(IT_TouchSensor_rightMirrorSelectSwitch, Signal_IT_TouchSensor_rightMirrorSelectSwitch) // type = UInt8
+output(IT_TouchSensor_mirrorPosition, Signal_IT_TouchSensor_mirrorPosition) // type = UInt8
+output(IT_TouchSensor_hotKeySwitch, Signal_IT_TouchSensor_hotKeySwitch) // type = UInt8

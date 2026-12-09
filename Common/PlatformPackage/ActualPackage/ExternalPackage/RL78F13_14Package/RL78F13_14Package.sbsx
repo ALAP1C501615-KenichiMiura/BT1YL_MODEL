@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID b93abf0e-646d-4442-8503-871f0ff2df1a</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">RL78F13_14Package</_name>
+			<_modifiedTimeWeak type="a">10.20.2026::6:46:5</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\..\HalPackage\HalPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">Common::PlatformPackage::ActualPackage::HalPackage</_hsubsystem>
+					<_hname type="a">HalPackageView</_hname>
+					<_hid type="a">GUID 74a296eb-fc46-4282-9c0a-9ec90e528bb7</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">10.20.2026::6:46:13</_modifiedTime>
+			<weakCGTime type="a">10.20.2026::6:46:5</weakCGTime>
+			<strongCGTime type="a">6.30.2026::4:22:26</strongCGTime>
+			<_defaultComposite type="s">GUID 4785d1e3-cde3-4f01-b09c-04d710cb21e5</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">4.29.2026::3:51:38</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID c7cbbad4-d5ab-442d-943a-903133a2cfc7</value>
+				<value>GUID 4785d1e3-cde3-4f01-b09c-04d710cb21e5</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IEmbededFile type="e">
+			<_id type="a">GUID c7cbbad4-d5ab-442d-943a-903133a2cfc7</_id>
+			<_name type="a">mcu_sfr.h</_name>
+			<_modifiedTimeWeak type="a">4.29.2026::3:57:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">4.29.2026::3:57:38</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_MayNeedToRelocate type="a">0</_MayNeedToRelocate>
+			<_LastKnownFullPath type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\10_Model\10_RL78\UG_BT1YL_RL78_rpy\Common\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\mcu_sfr.h</_LastKnownFullPath>
+			<AggregatesList type="e">
+				<value>GUID 50a6ca2c-f2ba-4957-b015-a15664436155</value>
+			</AggregatesList>
+		</IEmbededFile>
+		<IDependency type="e">
+			<_id type="a">GUID 50a6ca2c-f2ba-4957-b015-a15664436155</_id>
+			<_myState type="a">2048</_myState>
+			<_name type="a">pf_hal_reg_h</_name>
+			<_modifiedTimeWeak type="a">4.29.2026::3:57:38</_modifiedTimeWeak>
+			<_modifiedTime type="a">4.29.2026::3:57:38</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IEmbededFile</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\CoDriver\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\RL78F13_14Package.sbsx</_hfilename>
+					<_hsubsystem type="a">CoDriver::PlatformPackage::ActualPackage::ExternalPackage::RL78F13_14Package</_hsubsystem>
+					<_hname type="a">pf_hal_reg.h</_hname>
+					<_hid type="a">GUID 3a23cf46-0394-47bd-8db6-3e0b18e252ce</_hid>
+				</INObjectHandle>
+			</_dependsOn>
+			<_dependent type="r">
+				<INObjectHandle type="e">
+					<_hm2Class type="a">IEmbededFile</_hm2Class>
+					<_hid type="a">GUID c7cbbad4-d5ab-442d-943a-903133a2cfc7</_hid>
+				</INObjectHandle>
+			</_dependent>
+		</IDependency>
+		<IClass type="e">
+			<_id type="a">GUID 4785d1e3-cde3-4f01-b09c-04d710cb21e5</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">10.20.2026::6:46:5</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.20.2026::6:46:5</_modifiedTime>
+			<weakCGTime type="a">10.20.2026::6:46:5</weakCGTime>
+			<strongCGTime type="a">1.2.1990::0:0:0</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 96a125c3-b3b6-4bfe-a416-7cbf16737e3b</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID 96a125c3-b3b6-4bfe-a416-7cbf16737e3b</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">mcu_sfr</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">External</_hname>
+							<_hid type="a">GUID 9e77c32a-6461-438a-9bd8-a88d89bf3a35</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">5.12.2026::5:41:39</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.12.2026::5:41:39</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 468581ab-6046-4d5d-80d4-9d3af224f5f2</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 468581ab-6046-4d5d-80d4-9d3af224f5f2</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">mcu_sfr</_name>
+				<_modifiedTimeWeak type="a">5.12.2026::5:41:39</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\HalPackage\HalPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Common::PlatformPackage::ActualPackage::HalPackage</_hsubsystem>
+						<_hname type="a">HalPackageView</_hname>
+						<_hid type="a">GUID 74a296eb-fc46-4282-9c0a-9ec90e528bb7</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">5.12.2026::5:41:39</_modifiedTime>
+				<_lastID type="a">1</_lastID>
+				<weakCGTime type="a">5.12.2026::5:41:39</weakCGTime>
+				<strongCGTime type="a">4.29.2026::3:52:9</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 0bdb9317-c606-4d1c-b554-fe0e3bdb77e6</value>
+				</AggregatesList>
+			</IClass>
+			<IDependency type="e">
+				<_id type="a">GUID 0bdb9317-c606-4d1c-b554-fe0e3bdb77e6</_id>
+				<_myState type="a">2048</_myState>
+				<_name type="a">pf_hal_reg_h</_name>
+				<_modifiedTimeWeak type="a">5.12.2026::5:41:39</_modifiedTimeWeak>
+				<_modifiedTime type="a">5.12.2026::5:41:39</_modifiedTime>
+				<_dependsOn type="r">
+					<INObjectHandle type="e">
+						<_hm2Class type="a">IEmbededFile</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\Driver\PlatformPackage\ActualPackage\ExternalPackage\RL78F13_14Package\RL78F13_14Package.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::ActualPackage::ExternalPackage::RL78F13_14Package</_hsubsystem>
+						<_hname type="a">pf_hal_reg.h</_hname>
+						<_hid type="a">GUID 104b5c2c-7b7e-46db-ba34-7b0c75553da8</_hid>
+					</INObjectHandle>
+				</_dependsOn>
+				<_dependent type="r">
+					<INObjectHandle type="e">
+						<_hm2Class type="a">IClass</_hm2Class>
+						<_hid type="a">GUID 468581ab-6046-4d5d-80d4-9d3af224f5f2</_hid>
+					</INObjectHandle>
+				</_dependent>
+			</IDependency>
+			</_implicitClass>
+		</IModule>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 32d801f1-7ac9-4bb1-bd82-eb84fe7c3732</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">RL78F12Package</_name>
+			<_modifiedTimeWeak type="a">3.18.2026::0:5:15</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\..\LibraryPackage\FlashPackage\FlashPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::LibraryPackage::FlashPackage</_hsubsystem>
+					<_hname type="a">DataFlashView</_hname>
+					<_hid type="a">GUID 29483051-9622-4651-944e-47bcb5e3458b</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">3.18.2026::0:5:15</_modifiedTime>
+			<weakCGTime type="a">3.18.2026::0:5:15</weakCGTime>
+			<strongCGTime type="a">3.18.2026::0:5:15</strongCGTime>
+			<_defaultComposite type="s">GUID 8b97c92d-0c84-4848-aa03-7c66e8621a43</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">3.17.2026::8:3:45</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 8b97c92d-0c84-4848-aa03-7c66e8621a43</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 8b97c92d-0c84-4848-aa03-7c66e8621a43</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">3.18.2026::0:3:7</_modifiedTimeWeak>
+			<_modifiedTime type="a">3.17.2026::8:5:47</_modifiedTime>
+			<weakCGTime type="a">3.18.2026::0:3:7</weakCGTime>
+			<strongCGTime type="a">3.18.2026::0:3:7</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID e8fc69f6-106e-46d3-bf72-bc343adf759e</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID e8fc69f6-106e-46d3-bf72-bc343adf759e</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">mcu_sfr</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">External</_hname>
+							<_hid type="a">GUID 9e77c32a-6461-438a-9bd8-a88d89bf3a35</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">3.18.2026::0:3:7</_modifiedTimeWeak>
+			<_modifiedTime type="a">3.17.2026::8:5:47</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 1b5359a0-43df-4206-aa65-a93dfc98b188</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 1b5359a0-43df-4206-aa65-a93dfc98b188</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">mcu_sfr</_name>
+				<_modifiedTimeWeak type="a">3.18.2026::0:3:7</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\LibraryPackage\FlashPackage\FlashPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::LibraryPackage::FlashPackage</_hsubsystem>
+						<_hname type="a">DataFlashView</_hname>
+						<_hid type="a">GUID 29483051-9622-4651-944e-47bcb5e3458b</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">3.17.2026::8:4:1</_modifiedTime>
+				<weakCGTime type="a">3.18.2026::0:3:7</weakCGTime>
+				<strongCGTime type="a">3.18.2026::0:3:7</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+			</IClass>
+			</_implicitClass>
+		</IModule>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

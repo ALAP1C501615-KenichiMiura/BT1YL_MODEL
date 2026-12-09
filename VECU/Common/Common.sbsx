@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 954150f8-88e5-47ca-9a06-1e4c79e17355</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">Common</_name>
+			<_modifiedTimeWeak type="a">8.26.2026::8:51:25</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.26.2026::8:51:25</_modifiedTime>
+			<_lastID type="a">4</_lastID>
+			<weakCGTime type="a">8.26.2026::8:51:25</weakCGTime>
+			<strongCGTime type="a">8.26.2026::8:51:20</strongCGTime>
+			<_defaultComposite type="s">GUID 66ae6755-b871-456b-828a-4135bc28421d</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">8.20.2026::23:28:59</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 0f93797b-60da-46c6-9205-96f5376af692</value>
+				<value>GUID 32e6240c-69ca-445d-a992-29370c858555</value>
+				<value>GUID 35f3547e-9a38-4535-9b1c-2a43cf20e8c7</value>
+				<value>GUID 90918206-a00d-4569-9f3c-6f0ca35b77c3</value>
+				<value>GUID a2113ba6-d370-4310-9747-f9886045f895</value>
+				<value>GUID 26526ed5-ed96-4bb8-bd08-c3f62a475e97</value>
+				<value>GUID 7f7953b5-d9ed-4524-9b3f-9161d8c0d456</value>
+				<value>GUID 66ae6755-b871-456b-828a-4135bc28421d</value>
+			</AggregatesList>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">FMUBuilderPackage</fileName>
+			<_persistAs type="a">FMUBuilderPackage</_persistAs>
+			<_id type="a">GUID 0f93797b-60da-46c6-9205-96f5376af692</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">VirtualDriverPackage</fileName>
+			<_persistAs type="a">VirtualDriverPackage</_persistAs>
+			<_id type="a">GUID 32e6240c-69ca-445d-a992-29370c858555</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">VirtualDevicePackage</fileName>
+			<_persistAs type="a">VirtualDevicePackage</_persistAs>
+			<_id type="a">GUID 35f3547e-9a38-4535-9b1c-2a43cf20e8c7</_id>
+		</ISubsystem>
+		<IStereotype type="e">
+			<_id type="a">GUID 90918206-a00d-4569-9f3c-6f0ca35b77c3</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">C_CG</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Attribute</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ImplementationProlog</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Dependency</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">DescriptionTemplate</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">ImplementationProlog</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">File</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">ImplementationProlog</_Name>
+													<_Value type="a">#include &lt;setjmp.h&gt;%0D
+%0D
+</_Value>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+												<IProperty type="e">
+													<_Name type="a">SpecificationProlog</_Name>
+													<_Type type="a">MultiLine</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">Setjmp</_name>
+			<_modifiedTimeWeak type="a">8.26.2026::8:51:20</_modifiedTimeWeak>
+			<_modifiedTime type="a">6.8.2026::4:16:19</_modifiedTime>
+			<_m2Classes type="c">
+				<IRPYRawContainer type="e">
+					<value>Class</value>
+					<value>Module</value>
+				</IRPYRawContainer>
+			</_m2Classes>
+		</IStereotype>
+		<ISubsystem type="e">
+			<fileName type="a">TestVirtualDriverPackage</fileName>
+			<_persistAs type="a">TestVirtualDriverPackage</_persistAs>
+			<_id type="a">GUID a2113ba6-d370-4310-9747-f9886045f895</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">TestVirtualDevicePackage</fileName>
+			<_persistAs type="a">TestVirtualDevicePackage</_persistAs>
+			<_id type="a">GUID 26526ed5-ed96-4bb8-bd08-c3f62a475e97</_id>
+		</ISubsystem>
+		<ISubsystem type="e">
+			<fileName type="a">TestAllPackage</fileName>
+			<_persistAs type="a">TestAllPackage</_persistAs>
+			<_id type="a">GUID 7f7953b5-d9ed-4524-9b3f-9161d8c0d456</_id>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 66ae6755-b871-456b-828a-4135bc28421d</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">8.26.2026::8:51:20</_modifiedTimeWeak>
+			<_modifiedTime type="a">6.8.2026::3:43:2</_modifiedTime>
+			<weakCGTime type="a">8.26.2026::8:51:20</weakCGTime>
+			<strongCGTime type="a">8.26.2026::8:51:20</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

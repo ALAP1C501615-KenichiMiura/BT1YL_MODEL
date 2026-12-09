@@ -1,0 +1,57 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode")
+
+src_files("$(PROJECT)/\.\./\.\./SourceCode/Common/.+\.c")
+exc_files("$(PROJECT)/\.\./\.\./SourceCode/Common/PlatformPackage/CorePackage/TaskPackage/Task10msPackage/SbcCommunicatorPackage/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/Rear/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/Common/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/Rear/vECU_Instance.c")
+
+define(VECU)
+define(VECU_DSP4)
+define(BT1YL_DSP34_REAR)
+
+a2l_base("dsp4_base.a2l")
+
+task_initial(vECU_Instance_Init)
+task_initial(vECU_Instance_Setup)
+task_initial(VECUMain_Init)
+task_initial(VECUMain_Setup)
+task_periodic(VECUMain_Main, 0.01)
+task_periodic(VECUMain_Interrupt1ms, 0.001)
+task_periodic(vECU_Instance_Task1ms, 0.001)
+task_changed(VECUMain_TaskCommanderSeqNrOnChange, sE_VsDSP4B_h_LINx.Rx_SequenceNo)
+
+// Virtual Power
+input(xP_VeLVDO_U_DSP4_Volt,                   Signal_xP_VeLVDO_U_DSP4_Volt)                  // type = Float32
+output(xA_VeDSP4_I_Current,                    Signal_xA_VeDSP4_I_Current)                    // type = Float32
+
+// Virtual LIN wrapper layer
+
+output(sE_VsDSP4B_h_LINx.Tx_SequenceNo,        Signal_TxTerminal.sequenceNumber)              // type = UInt32
+output(sE_VsDSP4B_h_LINx.Tx_OpCode,            Signal_TxTerminal.operationCode)               // type = UInt8
+output(sE_VsDSP4B_h_LINx.Tx_PID,               Signal_TxTerminal.PID)                         // type = UInt8
+output(sE_VsDSP4B_h_LINx.Tx_DataLower,         Signal_TxTerminal.data0_3)                     // type = UInt32
+output(sE_VsDSP4B_h_LINx.Tx_DataUpper,         Signal_TxTerminal.data4_7)                     // type = UInt32
+input(sE_VsDSP4B_h_LINx.Rx_SequenceNo,         Signal_RxTerminal.sequenceNumber)              // type = UInt32
+input(sE_VsDSP4B_h_LINx.Rx_OpCode,             Signal_RxTerminal.operationCode)               // type = UInt8
+input(sE_VsDSP4B_h_LINx.Rx_PID,                Signal_RxTerminal.PID)                         // type = UInt8
+input(sE_VsDSP4B_h_LINx.Rx_DataLower,          Signal_RxTerminal.data0_3)                     // type = UInt32
+input(sE_VsDSP4B_h_LINx.Rx_DataUpper,          Signal_RxTerminal.data4_7)                     // type = UInt32
+
+// Virtual GPIO wrapper layer
+input(xX_VeDRVO_e_RearPassWndwCmd,             Signal_xX_VeDRVO_e_RearPassWndwCmd)            // type = UInt8
+input(VeDRLCHO_R_RRLkStatSwRsp,                Signal_VeDRLCHO_R_RRLkStatSwRsp)               // type = Boolean
+input(xA_VeLRRI_b_GNDIDInt,                    Signal_xA_VeLRRI_b_GNDIDInt)                   // type = Boolean
+input(xX_VeDRVO_b_RearPassTactPressCmd,        Signal_xX_VeDRVO_b_RearPassTactPressCmd)       // type = Boolean
+input(xX_VeDRVO_b_RearPassDrLockCmd,           Signal_xX_VeDRVO_b_RearPassDrLockCmd)          // type = Boolean
+input(xX_VeDRVO_b_RearPassDrUnLockCmd,         Signal_xX_VeDRVO_b_RearPassDrUnLockCmd)        // type = Boolean
+
+// Virtual PWM wrapper layer
+output(VeDSP4O_U_AmbientLightContrl,           Signal_VeDSP4O_U_AmbientLightContrl)           // type = Float32
+output(VeDSP4O_Pct_BackLight,                  Signal_VeDSP4O_Pct_BackLight)                  // type = Float32
+output(VeDSP4O_U_Backlight,                    Signal_VeDSP4O_U_Backlight)                    // type = Float32
+output(xA_VeDSP4O_Pct_LockIndicationLight,     Signal_xA_VeDSP4O_Pct_LockIndicationLight)     // type = Float32
+output(xA_VeDSP4O_Pct_BckLghtDrLkSw,           Signal_xA_VeDSP4O_Pct_BckLghtDrLkSw)           // type = Float32
+output(xA_VeDSP4O_Pct_BckLghtDrUnLkSw,         Signal_xA_VeDSP4O_Pct_BckLghtDrUnLkSw)         // type = Float32

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fmiModelDescription fmiVersion="3.0" modelName="$(XML_MODEL_NAME)" instantiationToken="$(XML_UUID)" description="$(XML_DESCRIPTION)" generationTool="$(GENERATION_TOOL)" generationDateAndTime="$(GENERATION_DATE)" variableNamingConvention="structured">
+    <CoSimulation modelIdentifier="$(XML_MODEL_IDENTIFIER)" canBeInstantiatedOnlyOncePerProcess="true" canHandleVariableCommunicationStepSize="true">
+    </CoSimulation>
+    <LogCategories>
+        <Category name="logFatal"/>
+        <Category name="logError"/>
+        <Category name="logWarning"/>
+        <Category name="logInfo"/>
+        <Category name="logDebug"/>
+    </LogCategories>
+    <ModelVariables>
+        <Float64 name="internalTime" valueReference="0" description="independent variable time" causality="independent" variability="continuous"/>
+$(XML_MODEL_VARIABLES)
+    </ModelVariables>
+    <ModelStructure>
+$(XML_MODEL_STRUCTURE)
+    </ModelStructure>
+</fmiModelDescription>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<IComponent type="e">
+			<_id type="a">GUID bf3693f2-d383-4c5d-92be-dfa82870795d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">CoDriverVECUComponent</_name>
+			<_modifiedTimeWeak type="a">9.24.2026::3:45:33</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.24.2026::3:45:33</_modifiedTime>
+			<m_buildType type="a">Library</m_buildType>
+			<m_configActive type="r">
+				<ICodeGenConfigInfoHandle type="e">
+					<_hm2Class type="a">ICodeGenConfigInfo</_hm2Class>
+					<_hid type="a">GUID 5f556d41-0854-47ee-9c45-2c72791af126</_hid>
+				</ICodeGenConfigInfoHandle>
+			</m_configActive>
+			<VariationPoints type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</VariationPoints>
+			<SelectedVariants type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</SelectedVariants>
+			<weakCGTime type="a">9.24.2026::3:45:33</weakCGTime>
+			<strongCGTime type="a">9.24.2026::3:45:33</strongCGTime>
+			<AggregatesList type="e">
+				<value>GUID 97f8d62c-49cb-4a72-970b-30ec466207c2</value>
+				<value>GUID 5f556d41-0854-47ee-9c45-2c72791af126</value>
+			</AggregatesList>
+		</IComponent>
+		<IFolder type="e">
+			<_id type="a">GUID 97f8d62c-49cb-4a72-970b-30ec466207c2</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">Files</_name>
+			<_modifiedTimeWeak type="a">9.24.2026::3:45:33</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.24.2026::3:45:33</_modifiedTime>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\CoDriver\ApplicationPackage\TopPackage\TopPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">CoDriver::ApplicationPackage</_hsubsystem>
+							<_hname type="a">TopPackage</_hname>
+							<_hid type="a">GUID 32077fd7-a432-4719-9694-b8d5ffe7a51b</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\CoDriver\InterfacePackage\InterfacePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">CoDriver</_hsubsystem>
+							<_hname type="a">InterfacePackage</_hname>
+							<_hid type="a">GUID 930f3781-ec68-405a-b6b1-a02d2bfd7ddb</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\CoDriver\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">CoDriver::PlatformPackage</_hsubsystem>
+							<_hname type="a">CorePackage</_hname>
+							<_hid type="a">GUID c86f30bb-56f5-4bf7-a4bc-fef8d49a45d3</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage</_hsubsystem>
+							<_hname type="a">CorePackage</_hname>
+							<_hid type="a">GUID 32adcced-d92e-4b3e-b2c7-55adbaf77d93</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\VECU\CoDriver\CoDriver.sbsx</_hfilename>
+							<_hsubsystem type="a">VECU</_hsubsystem>
+							<_hname type="a">CoDriver</_hname>
+							<_hid type="a">GUID b832db48-f139-444d-a867-635c381933e6</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\CoDriver\PlatformPackage\VECUPackage\VECUPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">CoDriver::PlatformPackage</_hsubsystem>
+							<_hname type="a">VECUPackage</_hname>
+							<_hid type="a">GUID 0f9aa197-de4d-4707-a774-2293248dfbb5</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\VECU\Common\VirtualDevicePackage\VirtualDevicePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">VECU::Common</_hsubsystem>
+							<_hname type="a">VirtualDevicePackage</_hname>
+							<_hid type="a">GUID 35f3547e-9a38-4535-9b1c-2a43cf20e8c7</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\VECU\Common\VirtualDriverPackage\VirtualDriverPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">VECU::Common</_hsubsystem>
+							<_hname type="a">VirtualDriverPackage</_hname>
+							<_hid type="a">GUID 32e6240c-69ca-445d-a992-29370c858555</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\ApplicationPackage\ApplicationPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::ApplicationPackage</_hsubsystem>
+							<_hname type="a">IsSwOnClass</_hname>
+							<_hid type="a">GUID e06c932a-d2aa-4836-a871-0f3108a4a40a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\ApplicationPackage\TopPackage\TopPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::ApplicationPackage</_hsubsystem>
+							<_hname type="a">TopPackage</_hname>
+							<_hid type="a">GUID f5c565b7-30cf-4ce6-b6fa-e06f559427ca</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		<ICodeGenConfigInfo type="e">
+			<_id type="a">GUID 5f556d41-0854-47ee-9c45-2c72791af126</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">DefaultConfig</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::4:35:31</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::4:35:31</_modifiedTime>
+			<_scopeType type="a">Explicit</_scopeType>
+			<_instrumentation type="a">None</_instrumentation>
+			<_timeModel type="a">RealTime</_timeModel>
+			<m_generateActors type="a">1</m_generateActors>
+			<_statechartImplementation type="a">Flat</_statechartImplementation>
+			<_checksList type="a">0 ,</_checksList>
+			<_checksList_Default type="a">1</_checksList_Default>
+			<ScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</ScopeElements>
+			<InitialInstances type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</InitialInstances>
+			<weakCGTime type="a">5.15.2026::4:35:31</weakCGTime>
+			<strongCGTime type="a">5.15.2026::4:35:31</strongCGTime>
+			<AnimScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</AnimScopeElements>
+			<m_allInAnimScope type="a">1</m_allInAnimScope>
+			<m_generateUsecases type="a">0</m_generateUsecases>
+			<AggregatesList type="e">
+				<value>GUID 74cb7b20-79c4-42b8-ae1f-41eeee4da028</value>
+				<value>GUID 93105ebf-d253-45ed-9814-abae3f548b0d</value>
+			</AggregatesList>
+		</ICodeGenConfigInfo>
+		<IMHyperLink type="e">
+			<_id type="a">GUID 74cb7b20-79c4-42b8-ae1f-41eeee4da028</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::3:53:22</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+				</INObjectHandle>
+			</_dependsOn>
+			<_linkDispName type="a">Edit Makefile</_linkDispName>
+			<_linkType type="a">FREE</_linkType>
+			<_linkTarget type="a">CoDriverVECUComponent.mak</_linkTarget>
+			<isConfigurationFileHyperLink type="a">1</isConfigurationFileHyperLink>
+		</IMHyperLink>
+		<IFolder type="e">
+			<_id type="a">GUID 93105ebf-d253-45ed-9814-abae3f548b0d</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">DefaultConfig</_name>
+			<_modifiedTimeWeak type="a">5.15.2026::4:35:31</_modifiedTimeWeak>
+			<_modifiedTime type="a">5.15.2026::4:35:31</_modifiedTime>
+			<m_path type="a">..\..\..\70_VECU\SourceCode</m_path>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

@@ -1,0 +1,3063 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 32e6240c-69ca-445d-a992-29370c858555</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualDriverPackage</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::8:56:5</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\..\Driver\PlatformPackage\VECUPackage\HALPackage\HALPackage.sbsx</_hfilename>
+					<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage</_hsubsystem>
+					<_hname type="a">HalArchitectureView</_hname>
+					<_hid type="a">GUID e3fff178-06ec-4d25-8eec-e0ae2dd3dc4a</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">11.25.2026::8:56:5</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<weakCGTime type="a">11.25.2026::8:56:46</weakCGTime>
+			<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+			<_defaultComposite type="s">GUID 7c019a6d-d6f2-4741-9498-48afbbc3d2cd</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 7c019a6d-d6f2-4741-9498-48afbbc3d2cd</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 7c019a6d-d6f2-4741-9498-48afbbc3d2cd</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::8:56:46</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::8:56:46</_modifiedTime>
+			<weakCGTime type="a">11.25.2026::8:56:46</weakCGTime>
+			<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 21257104-942f-4172-91af-a833a3922f0b</value>
+				<value>GUID 20b70df5-f3f6-462e-98df-594cf956d381</value>
+				<value>GUID dccdaf76-e4e7-4535-82d1-0455aefa9c2c</value>
+				<value>GUID 98e83416-dc52-4f50-9c5c-5381e4a40c83</value>
+				<value>GUID ee530a3d-997d-41f8-b8ce-56157626ef95</value>
+				<value>GUID ecee8773-f67d-4cac-a541-99f6b9bac355</value>
+			</AggregatesList>
+		</IClass>
+		<IModule type="e">
+			<_id type="a">GUID 21257104-942f-4172-91af-a833a3922f0b</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualPwmDriver</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">String</_hname>
+							<_hid type="a">GUID 26ab33ab-1391-4b56-9fd7-6699a9392318</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.5.2026::22:52:51</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 4b94969f-5e82-4042-ac39-e6db253eb7f0</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 4b94969f-5e82-4042-ac39-e6db253eb7f0</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualPwmDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\PlatformPackage\VECUPackage\HalPackage\HalPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::HalPackage</_hsubsystem>
+						<_hname type="a">HalPackageView</_hname>
+						<_hid type="a">GUID 4fddd4bc-c340-415d-857b-329c4f0e6095</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">10.5.2026::22:52:51</_modifiedTime>
+				<_lastID type="a">16</_lastID>
+				<weakCGTime type="a">11.25.2026::8:54:37</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 2904f184-fafd-4b0c-9b98-edbb8c4f7ee1</value>
+					<value>GUID b23c7268-ef4b-41c9-826c-bd033cdcbd44</value>
+					<value>GUID 874f3787-6f76-4a78-be34-5686eafc9c42</value>
+					<value>GUID f5630bc9-8251-4457-9ebe-fe18a36fbe91</value>
+					<value>GUID c1cbae8b-cfdd-47c6-ab58-af0bf6bffb26</value>
+					<value>GUID f25dc6d7-d4d3-4574-ad6b-340de6191bb7</value>
+					<value>GUID e3c95dbb-6197-4ee1-9dcb-4576e7deee4f</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID 2904f184-fafd-4b0c-9b98-edbb8c4f7ee1</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">vPWMDriverType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::7:26:58</_modifiedTime>
+				<_declaration type="a">typedef void (*PWMDriver_WriteFunc_t)(void *i_context, ...);%0D
+</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID b23c7268-ef4b-41c9-826c-bd033cdcbd44</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">DFN</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:22:28</_modifiedTime>
+				<_declaration type="a">#define VDRIVER_CH_NUM (64)%0D
+#define VDRIVER_PWM_FUNC_NUM_PER_CH (2)%0D
+#define VDRIVER_PWM_FUNC_TABLE_SIZE (VDRIVER_CH_NUM * VDRIVER_PWM_FUNC_NUM_PER_CH)</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IConstructor type="e">
+				<_id type="a">GUID 874f3787-6f76-4a78-be34-5686eafc9c42</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">4.27.2026::10:39:46</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::10:39:46</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">(void)memset(writeFuncTable,    0, sizeof(writeFuncTable));%0D
+(void)memset(writeContextTable, 0, sizeof(writeContextTable));%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID f5630bc9-8251-4457-9ebe-fe18a36fbe91</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Write</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:16:11</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:16:11</_modifiedTime>
+				<_lastID type="a">4</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp;%0D
+   (writeFuncTable[i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH] != NULL) &amp;&amp;%0D
+   (writeFuncTable[(i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH) + 1] != NULL))%0D
+{%0D
+	writeFuncTable[i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH](writeContextTable[i_channel], i_isOn);%0D
+	writeFuncTable[(i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH) + 1](writeContextTable[i_channel], (f64)i_duty1per);%0D
+}</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID b62e6f72-4e85-4a9b-9715-7fefdb55d580</value>
+					<value>GUID b778bb65-a02b-446d-a873-deb43f2ac872</value>
+					<value>GUID 58905e2f-aaf4-4923-b562-38e6427bb27e</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID b62e6f72-4e85-4a9b-9715-7fefdb55d580</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:54</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:54</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID b778bb65-a02b-446d-a873-deb43f2ac872</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_isOn</_name>
+				<_modifiedTimeWeak type="a">4.26.2026::9:17:22</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.26.2026::9:17:22</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">bool</_hname>
+						<_hid type="a">GUID 09037ae8-32b2-40d6-8ccc-602075d4e64b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 58905e2f-aaf4-4923-b562-38e6427bb27e</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_duty1per</_name>
+				<_modifiedTimeWeak type="a">4.26.2026::9:17:36</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.26.2026::9:17:36</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID c1cbae8b-cfdd-47c6-ab58-af0bf6bffb26</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceWriteFunc</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:16:52</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:16:52</_modifiedTime>
+				<_lastID type="a">4</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	writeFuncTable[i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH] = i_func0;%0D
+	writeFuncTable[(i_channel * VDRIVER_PWM_FUNC_NUM_PER_CH) + 1] = i_func1;%0D
+	writeContextTable[i_channel] = i_context;%0D
+}</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID c0e01e53-2d0f-4a4c-9583-b7e93ebb56ff</value>
+					<value>GUID 98e822a2-e9ec-4317-b131-7a6def2174ed</value>
+					<value>GUID ab4c7ec1-608c-4117-ae40-83f341c3301d</value>
+					<value>GUID 17459f05-68ac-46b8-987e-d43154033501</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID c0e01e53-2d0f-4a4c-9583-b7e93ebb56ff</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:59</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:59</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 98e822a2-e9ec-4317-b131-7a6def2174ed</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func0</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::7:24:57</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::7:24:57</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 596a336d-3aff-4aac-9370-e770792111c6</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 596a336d-3aff-4aac-9370-e770792111c6</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">PWMDriver_WriteFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID ab4c7ec1-608c-4117-ae40-83f341c3301d</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func1</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::7:25:16</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::7:25:16</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID f8c673a7-182d-4a5e-9395-ce8d89078396</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID f8c673a7-182d-4a5e-9395-ce8d89078396</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">PWMDriver_WriteFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 17459f05-68ac-46b8-987e-d43154033501</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:57:27</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:57:27</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 79e3fe6f-7953-406f-843a-4ff454c13d50</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 79e3fe6f-7953-406f-843a-4ff454c13d50</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.26.2026::9:15:13</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID f25dc6d7-d4d3-4574-ad6b-340de6191bb7</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">writeFuncTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:18:25</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:18:25</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID c779d0bf-5027-470c-b9ef-8c9f6460a528</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID c779d0bf-5027-470c-b9ef-8c9f6460a528</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">PWMDriver_WriteFunc_t %25s[VDRIVER_PWM_FUNC_TABLE_SIZE]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID e3c95dbb-6197-4ee1-9dcb-4576e7deee4f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">writeContextTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:17:38</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:17:38</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 5c401f14-9e0b-4c81-becb-7a3ef751c4ca</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 5c401f14-9e0b-4c81-becb-7a3ef751c4ca</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID 20b70df5-f3f6-462e-98df-594cf956d381</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualAdcDriver</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">String</_hname>
+							<_hid type="a">GUID 26ab33ab-1391-4b56-9fd7-6699a9392318</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.19.2026::2:35:32</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 341f0c90-f985-462d-85e2-2a1a96179141</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 341f0c90-f985-462d-85e2-2a1a96179141</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualAdcDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\PlatformPackage\VECUPackage\HalPackage\HalPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::HalPackage</_hsubsystem>
+						<_hname type="a">HalPackageView</_hname>
+						<_hid type="a">GUID 4fddd4bc-c340-415d-857b-329c4f0e6095</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">11.19.2026::2:35:32</_modifiedTime>
+				<_lastID type="a">12</_lastID>
+				<weakCGTime type="a">11.25.2026::8:54:37</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID a1e13a47-f5ad-4c71-9a57-4b3c1681889c</value>
+					<value>GUID 822a714b-8048-45c8-bf0b-8d02a3ef1611</value>
+					<value>GUID 4191266c-8f35-433e-a4d2-2abd9f2edafe</value>
+					<value>GUID d92e2597-5531-484d-853b-629fb2d3271b</value>
+					<value>GUID 3842b00a-b2d1-4315-80b2-13e3bbf4807d</value>
+					<value>GUID 8ae6165c-d6ee-4242-8172-14bdf5629a47</value>
+					<value>GUID efa33ef2-cc91-4529-b8ee-7a3c19918914</value>
+					<value>GUID d83de4f1-29fc-4a4e-909c-780c9bfa58cf</value>
+					<value>GUID 6f999bc0-0fd0-451d-badd-81325c71c3e3</value>
+					<value>GUID a1d6db7f-cfc0-48f6-a438-a0f0933d7427</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID a1e13a47-f5ad-4c71-9a57-4b3c1681889c</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">vADCDriverType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::7:23:24</_modifiedTime>
+				<_declaration type="a">typedef void   (*ADCDriver_ReadFunc_t)(void *i_context, f64* o_voltage);%0D
+</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 822a714b-8048-45c8-bf0b-8d02a3ef1611</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">DFN</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:22:22</_modifiedTime>
+				<_declaration type="a">#define VDRIVER_CH_NUM (64)</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IConstructor type="e">
+				<_id type="a">GUID 4191266c-8f35-433e-a4d2-2abd9f2edafe</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">8.7.2026::6:30:9</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:30:9</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">(void)memset(readFuncTable,     0, sizeof(readFuncTable));%0D
+(void)memset(readContextTable,  0, sizeof(readContextTable));%0D
+(void)memset(refVolt,  0, sizeof(refVolt));%0D
+(void)memset(resolution,  0, sizeof(resolution));%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID d92e2597-5531-484d-853b-629fb2d3271b</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Setup</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:30:55</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:30:55</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">resolution[i_channel] = i_resolution;%0D
+refVolt[i_channel] = i_refVolt;%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID a2b55df9-887a-440e-b1e4-9df80c13f523</value>
+					<value>GUID 7731d68b-6d12-440e-9afc-359a89190c56</value>
+					<value>GUID 2d96bc81-d239-4d1f-8df8-b7a00c57d2ae</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID a2b55df9-887a-440e-b1e4-9df80c13f523</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:30:30</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:30:30</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 7731d68b-6d12-440e-9afc-359a89190c56</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_resolution</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:30:33</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:30:33</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 2d96bc81-d239-4d1f-8df8-b7a00c57d2ae</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_refVolt</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:30:38</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:30:38</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">f64</_hname>
+						<_hid type="a">GUID 4c3e00e9-dbf7-493c-bcf6-1f223268be1a</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 3842b00a-b2d1-4315-80b2-13e3bbf4807d</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Read</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::2:47:42</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::2:47:42</_modifiedTime>
+				<_lastID type="a">1</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u16</_hname>
+						<_hid type="a">GUID 0acfa20e-23cf-4d1e-b955-ac5f1a617cbd</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">f64 l_voltage;%0D
+u16 l_adValue = 0;%0D
+%0D
+if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp; (readFuncTable[i_channel] != NULL))%0D
+{%0D
+	readFuncTable[i_channel](readContextTable[i_channel], &amp;l_voltage);%0D
+	l_adValue = (u16)(l_voltage / refVolt[i_channel] * ((1 &lt;&lt; resolution[i_channel]) - 1));%0D
+}%0D
+%0D
+return l_adValue;%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 7abe9c7d-ae4c-41fc-bbd2-dd2a0f37bd89</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 7abe9c7d-ae4c-41fc-bbd2-dd2a0f37bd89</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:41</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:41</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 8ae6165c-d6ee-4242-8172-14bdf5629a47</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceReadFunc</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::2:47:49</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::2:47:49</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	readFuncTable[i_channel]    = i_func;%0D
+	readContextTable[i_channel] = i_context;%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID ed8ff004-d4eb-43f8-95d3-8d9c16c46cd9</value>
+					<value>GUID 62a94b96-51eb-4cd0-aacd-de7e3d288d09</value>
+					<value>GUID 743a79f6-1fcc-431c-86be-0d1b36d4efff</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID ed8ff004-d4eb-43f8-95d3-8d9c16c46cd9</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:10</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 62a94b96-51eb-4cd0-aacd-de7e3d288d09</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func</_name>
+				<_modifiedTimeWeak type="a">4.27.2026::4:38:13</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::4:38:13</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 44cafe07-51eb-409a-beab-d11d7aafb883</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 44cafe07-51eb-409a-beab-d11d7aafb883</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">ADCDriver_ReadFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 743a79f6-1fcc-431c-86be-0d1b36d4efff</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:54:7</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:54:7</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID db6500ac-ccde-4639-a318-00b18636990c</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID db6500ac-ccde-4639-a318-00b18636990c</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::4:8:48</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID efa33ef2-cc91-4529-b8ee-7a3c19918914</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readFuncTable</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">11.19.2026::2:35:25</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.19.2026::2:35:25</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 777f7a3f-77dc-40bf-aa6f-35c1716c5d46</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 777f7a3f-77dc-40bf-aa6f-35c1716c5d46</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">ADCDriver_ReadFunc_t %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID d83de4f1-29fc-4a4e-909c-780c9bfa58cf</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readContextTable</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">11.19.2026::2:35:32</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.19.2026::2:35:32</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID f38f2177-7a05-4cb9-8470-3dba6dcb3e51</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID f38f2177-7a05-4cb9-8470-3dba6dcb3e51</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 6f999bc0-0fd0-451d-badd-81325c71c3e3</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">refVolt</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">10.21.2026::6:31:42</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.21.2026::6:31:42</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID a356152a-7b37-409e-b125-123e4372fe61</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID a356152a-7b37-409e-b125-123e4372fe61</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">f64 %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID a1d6db7f-cfc0-48f6-a438-a0f0933d7427</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">resolution</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">10.21.2026::6:31:54</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.21.2026::6:31:54</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 6296edd1-d691-409c-9a14-03f5da046c62</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 6296edd1-d691-409c-9a14-03f5da046c62</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">u8 %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID dccdaf76-e4e7-4535-82d1-0455aefa9c2c</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualSpiDriver</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">String</_hname>
+							<_hid type="a">GUID 26ab33ab-1391-4b56-9fd7-6699a9392318</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.6.2026::7:58:57</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 5d4816a4-1399-4be8-b97a-99de4a212092</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 5d4816a4-1399-4be8-b97a-99de4a212092</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualSpiDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\PlatformPackage\VECUPackage\LibraryPackage\SpiPackage\SpiPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::LibraryPackage::SpiPackage</_hsubsystem>
+						<_hname type="a">SPIPackageView</_hname>
+						<_hid type="a">GUID defc5bf5-79ce-40ce-914e-5813d611eb76</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">11.6.2026::7:58:57</_modifiedTime>
+				<_lastID type="a">6</_lastID>
+				<weakCGTime type="a">11.25.2026::8:54:37</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID 44d0e45f-884a-443e-ad2c-2458e69a51dd</value>
+					<value>GUID 9fd62069-a57e-4d1a-a967-a19241ca1ee5</value>
+					<value>GUID 8cf63117-7dee-49e2-8fa9-90b5e1c3f15b</value>
+					<value>GUID 15bb04e9-a519-4e49-9a57-1b06a3679c6f</value>
+					<value>GUID 92981bcf-ee5b-4f3b-952c-0ae2d96447af</value>
+					<value>GUID 686ca68b-ded7-4b96-b2b0-0c06f06f0b67</value>
+					<value>GUID b952637b-3ff1-435a-893e-27e1381c3f5c</value>
+					<value>GUID c96fd50b-3a22-4f83-b209-99960de710a3</value>
+					<value>GUID 550742e1-0023-45e2-9a64-7a6fbf91545b</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID 44d0e45f-884a-443e-ad2c-2458e69a51dd</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">vSPIDriverType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:50:25</_modifiedTime>
+				<_declaration type="a">typedef void (*SPIDriver_ExchangeFunc_t)(void *i_context, u8 i_data[], u8 o_data[], u16 i_size);%0D
+</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 9fd62069-a57e-4d1a-a967-a19241ca1ee5</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">DFN</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:22:34</_modifiedTime>
+				<_declaration type="a">#define VDRIVER_CH_NUM (64)</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 8cf63117-7dee-49e2-8fa9-90b5e1c3f15b</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">VirtualSpiDriverArgsType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:47:45</_modifiedTime>
+				<_lastID type="a">5</_lastID>
+				<_kind type="a">Structure</_kind>
+				<AggregatesList type="e">
+					<value>GUID 6652c301-55af-4cf9-8940-a3deec09470e</value>
+					<value>GUID be70d025-2131-44f6-90ff-02119520d468</value>
+					<value>GUID 91de11c6-4f43-40f6-b6f1-dcbdf016582f</value>
+					<value>GUID 89221918-34ce-479c-8bef-afe035409ec9</value>
+					<value>GUID e4a96ebc-34de-4964-9389-d1c166a22489</value>
+				</AggregatesList>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 6652c301-55af-4cf9-8940-a3deec09470e</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">funcCallCount</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:46:20</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:46:20</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID be70d025-2131-44f6-90ff-02119520d468</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">channel</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:45:47</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:45:47</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID 91de11c6-4f43-40f6-b6f1-dcbdf016582f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">txData</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:47:34</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:47:34</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID e903cf44-5d12-4732-94e0-fc44ff023cd0</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID e903cf44-5d12-4732-94e0-fc44ff023cd0</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">const u8*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 89221918-34ce-479c-8bef-afe035409ec9</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">rxData</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:47:26</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:47:26</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID ef896a2b-b89c-4ece-a355-ef721a2d7f0f</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID ef896a2b-b89c-4ece-a355-ef721a2d7f0f</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">u8*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID e4a96ebc-34de-4964-9389-d1c166a22489</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">size</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:47:45</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:47:45</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u16</_hname>
+						<_hid type="a">GUID 0acfa20e-23cf-4d1e-b955-ac5f1a617cbd</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IConstructor type="e">
+				<_id type="a">GUID 15bb04e9-a519-4e49-9a57-1b06a3679c6f</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">8.7.2026::6:51:35</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:51:35</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">(void)memset(exchangeFuncTable,    0, sizeof(exchangeFuncTable));%0D
+(void)memset(exchangeContextTable, 0, sizeof(exchangeContextTable));%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 92981bcf-ee5b-4f3b-952c-0ae2d96447af</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Exchange</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:58:57</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:58:57</_modifiedTime>
+				<_lastID type="a">4</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">#ifdef VECU_UNIT_TEST%0D
+++VirtualSpiDriver.VirtualSpiDriverArgsTypeInstance.funcCallCount;%0D
+VirtualSpiDriver.VirtualSpiDriverArgsTypeInstance.channel = i_channel;%0D
+VirtualSpiDriver.VirtualSpiDriverArgsTypeInstance.txData = i_data;%0D
+VirtualSpiDriver.VirtualSpiDriverArgsTypeInstance.size = i_size;%0D
+#endif%0D
+%0D
+u8 l_pinLevel = 0;%0D
+%0D
+if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp; (exchangeFuncTable[i_channel] != NULL))%0D
+{%0D
+	exchangeFuncTable[i_channel](exchangeContextTable[i_channel], i_data, o_data, i_size);%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID df34ebb9-8437-4723-bc37-7e9d1d6b0c32</value>
+					<value>GUID 176844bc-508b-48e1-b4ba-4aa386aae9bb</value>
+					<value>GUID ea310b7e-3241-4be7-b82b-1b830430b9e1</value>
+					<value>GUID 81b81115-e34f-4d5d-a757-bbbe0b7a5864</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID df34ebb9-8437-4723-bc37-7e9d1d6b0c32</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:41</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:41</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 176844bc-508b-48e1-b4ba-4aa386aae9bb</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_data</_name>
+				<_modifiedTimeWeak type="a">4.28.2026::8:8:27</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.28.2026::8:8:27</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID a1ba91eb-3ba9-415f-9387-290964b98648</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID a1ba91eb-3ba9-415f-9387-290964b98648</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">const u8 %25s[]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID ea310b7e-3241-4be7-b82b-1b830430b9e1</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">o_data</_name>
+				<_modifiedTimeWeak type="a">4.28.2026::2:2:57</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.28.2026::2:2:57</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">Out</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID c66ee19c-f125-4fda-a352-fdeb522dbcb3</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID c66ee19c-f125-4fda-a352-fdeb522dbcb3</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">u8 %25s[]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 81b81115-e34f-4d5d-a757-bbbe0b7a5864</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_size</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:52:16</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:52:16</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u16</_hname>
+						<_hid type="a">GUID 0acfa20e-23cf-4d1e-b955-ac5f1a617cbd</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 686ca68b-ded7-4b96-b2b0-0c06f06f0b67</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceExchangeFunc</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:11:16</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:11:16</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	exchangeFuncTable[i_channel]    = i_func;%0D
+	exchangeContextTable[i_channel] = i_context;%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 0d5a4b49-8b43-487a-9439-b1fd45bf9fc1</value>
+					<value>GUID f94db0aa-09c2-4c3e-a5ab-57ab396aa890</value>
+					<value>GUID 1abc560b-1783-4f4b-8ba7-b46f39237aa9</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 0d5a4b49-8b43-487a-9439-b1fd45bf9fc1</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:10</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID f94db0aa-09c2-4c3e-a5ab-57ab396aa890</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func</_name>
+				<_modifiedTimeWeak type="a">8.7.2026::6:53:33</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::6:53:33</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 94a38022-d17e-4c30-91f5-71ba3a6a1dd9</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 94a38022-d17e-4c30-91f5-71ba3a6a1dd9</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">SPIDriver_ExchangeFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 1abc560b-1783-4f4b-8ba7-b46f39237aa9</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:54:7</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:54:7</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID da55d043-58b9-46a0-8b59-604f58715cd5</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID da55d043-58b9-46a0-8b59-604f58715cd5</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.28.2026::1:51:16</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID b952637b-3ff1-435a-893e-27e1381c3f5c</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">exchangeFuncTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:25:56</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:25:56</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 3d10c711-791d-4afd-b307-1d0b607e36a8</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 3d10c711-791d-4afd-b307-1d0b607e36a8</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">SPIDriver_ExchangeFunc_t %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID c96fd50b-3a22-4f83-b209-99960de710a3</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">exchangeContextTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:26:2</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:26:2</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID e98ab9e3-9022-4de0-a240-9df09410b61b</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID e98ab9e3-9022-4de0-a240-9df09410b61b</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 550742e1-0023-45e2-9a64-7a6fbf91545b</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">VirtualSpiDriverArgsTypeInstance</_name>
+				<_modifiedTimeWeak type="a">11.6.2026::7:48:46</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.6.2026::7:48:46</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hid type="a">GUID 8cf63117-7dee-49e2-8fa9-90b5e1c3f15b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID 98e83416-dc52-4f50-9c5c-5381e4a40c83</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualTouchDriver</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">String</_hname>
+							<_hid type="a">GUID 26ab33ab-1391-4b56-9fd7-6699a9392318</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.25.2026::8:56:46</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.25.2026::8:56:46</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 78c56418-2a31-4c42-be3b-d7e9ffbf8301</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 78c56418-2a31-4c42-be3b-d7e9ffbf8301</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualTouchDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:56:46</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\PlatformPackage\VECUPackage\LibraryPackage\SpiPackage\SpiPackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::LibraryPackage::SpiPackage</_hsubsystem>
+						<_hname type="a">SPIPackageView</_hname>
+						<_hid type="a">GUID defc5bf5-79ce-40ce-914e-5813d611eb76</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">11.25.2026::8:56:46</_modifiedTime>
+				<_lastID type="a">16</_lastID>
+				<weakCGTime type="a">11.25.2026::8:56:46</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID af1dff23-2ccb-469b-9dcc-0a6451ba61b0</value>
+					<value>GUID c44211f3-2e23-41f4-8486-4663b5ecc4bc</value>
+					<value>GUID 2c350b24-2b81-4632-ab40-c7618b9b2e40</value>
+					<value>GUID 09fddd28-d5f3-43d5-a2a6-dfb679042879</value>
+					<value>GUID 58bfeda8-244c-4533-b626-60814d9482bd</value>
+					<value>GUID 0e8555d6-260c-4040-aef9-3ff2c79f6f3d</value>
+					<value>GUID b6fcef7c-b37f-47b3-84ea-49d74cdd3997</value>
+					<value>GUID 4d24d909-ea68-4429-91ec-90b14b3a9306</value>
+					<value>GUID 9834615c-87fc-42e2-9113-f17ed501a951</value>
+					<value>GUID db1e4f62-ad9a-4735-ac2e-576beb5e2021</value>
+					<value>GUID 4ebf8982-be0e-494b-9565-e0537df30fba</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID af1dff23-2ccb-469b-9dcc-0a6451ba61b0</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">vTouchDriverType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::7:52:57</_modifiedTime>
+				<_declaration type="a">typedef u8   (*TouchDriver_ReadFunc_t)(void *i_context);%0D
+</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID c44211f3-2e23-41f4-8486-4663b5ecc4bc</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">DFN</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:22:41</_modifiedTime>
+				<_declaration type="a">#define VDRIVER_CH_NUM (64)</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 2c350b24-2b81-4632-ab40-c7618b9b2e40</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">VirtualTouchDriverArg</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.22.2026::8:28:1</_modifiedTime>
+				<_declaration type="a">#ifdef VECU_UNIT_TEST%0D
+u8 VirtualTouchDriverAddDeviceReadFuncCallCount;%0D
+TouchDriver_ReadFunc_t VirtualTouchDriverAddDeviceReadFuncTable[64];%0D
+void* VirtualTouchDriverAddDeviceReadFuncContext[64];%0D
+u8 VirtualTouchDriverAddDeviceReadFuncChannel;%0D
+#endif</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 09fddd28-d5f3-43d5-a2a6-dfb679042879</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">VirtualTouchDriverArgExtern</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.22.2026::8:30:17</_modifiedTime>
+				<_declaration type="a">#ifdef VECU_UNIT_TEST%0D
+extern u8 VirtualTouchDriverAddDeviceReadFuncCallCount;%0D
+extern TouchDriver_ReadFunc_t VirtualTouchDriverAddDeviceReadFuncTable[64];%0D
+extern void* VirtualTouchDriverAddDeviceReadFuncContext[64];%0D
+extern u8 VirtualTouchDriverAddDeviceReadFuncChannel;%0D
+#endif</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IConstructor type="e">
+				<_id type="a">GUID 58bfeda8-244c-4533-b626-60814d9482bd</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">4.27.2026::8:5:45</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::8:5:45</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">(void)memset(readFuncTable,     0, sizeof(readFuncTable));%0D
+(void)memset(readContextTable,  0, sizeof(readContextTable));%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 0e8555d6-260c-4040-aef9-3ff2c79f6f3d</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Read</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:11:30</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:11:30</_modifiedTime>
+				<_lastID type="a">1</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">u8 l_touchInput = 0;%0D
+%0D
+if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp; (readFuncTable[i_channel] != NULL))%0D
+{%0D
+	l_touchInput = readFuncTable[i_channel](readContextTable[i_channel]);%0D
+}%0D
+%0D
+return l_touchInput;%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 6f7f70a8-406b-4d71-94c3-a95326d4543a</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 6f7f70a8-406b-4d71-94c3-a95326d4543a</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:41</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:41</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID b6fcef7c-b37f-47b3-84ea-49d74cdd3997</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceReadFunc</_name>
+				<_modifiedTimeWeak type="a">10.26.2026::1:23:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.26.2026::1:23:10</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">#ifdef VECU_UNIT_TEST%0D
+VirtualTouchDriverAddDeviceReadFuncChannel = i_channel;%0D
+VirtualTouchDriverAddDeviceReadFuncTable[i_channel] = i_func;%0D
+VirtualTouchDriverAddDeviceReadFuncContext[i_channel] = i_context;%0D
+VirtualTouchDriverAddDeviceReadFuncCallCount++;%0D
+#endif%0D
+%0D
+if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	readFuncTable[i_channel]    = i_func;%0D
+	readContextTable[i_channel] = i_context;%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 0aac7bd2-1acb-41ac-85fa-1c1fb41846e7</value>
+					<value>GUID 2825e199-42b0-4dd6-84f0-3581d0ad64fc</value>
+					<value>GUID 25eaec09-c203-4424-a220-3dc909ca85fb</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 0aac7bd2-1acb-41ac-85fa-1c1fb41846e7</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:10</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 2825e199-42b0-4dd6-84f0-3581d0ad64fc</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func</_name>
+				<_modifiedTimeWeak type="a">4.27.2026::8:18:54</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::8:18:54</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 3d779259-e365-4c9d-9a2c-b44318a29bb4</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 3d779259-e365-4c9d-9a2c-b44318a29bb4</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">TouchDriver_ReadFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 25eaec09-c203-4424-a220-3dc909ca85fb</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:54:7</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:54:7</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 5c5224fd-dd7a-4ba9-80e4-86105c3c99af</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 5c5224fd-dd7a-4ba9-80e4-86105c3c99af</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::8:18:37</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 4d24d909-ea68-4429-91ec-90b14b3a9306</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">GetAddDeviceReadFuncCallCount</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:56:5</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.25.2026::8:56:5</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">return VirtualTouchDriverAddDeviceReadFuncCallCount;</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IPrimitiveOperation>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 9834615c-87fc-42e2-9113-f17ed501a951</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">SetAddDeviceReadFuncCallCount</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:56:46</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.25.2026::8:56:46</_modifiedTime>
+				<_lastID type="a">1</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">VirtualTouchDriverAddDeviceReadFuncCallCount = i_count;</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID ccf46f24-710a-4a33-a819-1ea5a5278ab8</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID ccf46f24-710a-4a33-a819-1ea5a5278ab8</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_count</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:56:46</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.25.2026::8:56:46</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IAttribute type="e">
+				<_id type="a">GUID db1e4f62-ad9a-4735-ac2e-576beb5e2021</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readFuncTable</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">11.12.2026::7:35:1</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.12.2026::7:35:1</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID a450bf30-bc71-45dd-94c3-5331b4158fb1</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID a450bf30-bc71-45dd-94c3-5331b4158fb1</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">TouchDriver_ReadFunc_t %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 4ebf8982-be0e-494b-9565-e0537df30fba</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readContextTable</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">11.12.2026::7:35:14</_modifiedTimeWeak>
+				<_modifiedTime type="a">11.12.2026::7:35:14</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 8ec03627-db9e-4c37-ac86-06842a2beba2</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 8ec03627-db9e-4c37-ac86-06842a2beba2</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID ee530a3d-997d-41f8-b8ce-56157626ef95</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualLinDriver</_name>
+			<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.5.2026::22:25:27</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID a6e8ec7f-7396-425e-b07a-d798605c19ab</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID a6e8ec7f-7396-425e-b07a-d798605c19ab</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualLinDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\..\Driver\PlatformPackage\VECUPackage\LibraryPackage\LinSlavePackage\LinSlavePackage.sbsx</_hfilename>
+						<_hsubsystem type="a">Driver::PlatformPackage::VECUPackage::LibraryPackage::LinSlavePackage</_hsubsystem>
+						<_hname type="a">LinSlaveHalRealizationView</_hname>
+						<_hid type="a">GUID ce08ddf6-2fdf-4b93-a266-8a6e731ea1c8</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">10.5.2026::22:25:27</_modifiedTime>
+				<_lastID type="a">17</_lastID>
+				<weakCGTime type="a">11.25.2026::8:54:37</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID f72f4707-2218-42cd-9152-061ce59012e4</value>
+					<value>GUID a6bfae42-92df-4296-b569-a3c0ac70a716</value>
+					<value>GUID 7e8b009a-ce17-47cd-8b5c-44e4b2e94e87</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID f72f4707-2218-42cd-9152-061ce59012e4</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">vLinGm_TerminalType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::8:58:43</_modifiedTime>
+				<_lastID type="a">5</_lastID>
+				<_kind type="a">Structure</_kind>
+				<AggregatesList type="e">
+					<value>GUID aeab2bf0-6e91-4fa3-bae9-b989ee7e57b8</value>
+					<value>GUID 6f71ee81-1209-488d-89aa-2f3b2732eeef</value>
+					<value>GUID cba18cec-a220-4e47-b071-d6c57f2e61d0</value>
+					<value>GUID c074e5bf-cebd-4bca-8d40-ca48fe3cd640</value>
+					<value>GUID ed03c47d-64cc-4cd2-a3ba-07f033d9b9fd</value>
+				</AggregatesList>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID aeab2bf0-6e91-4fa3-bae9-b989ee7e57b8</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">sequenceNumber</_name>
+				<_modifiedTimeWeak type="a">3.25.2026::4:49:33</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.25.2026::4:49:33</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u32</_hname>
+						<_hid type="a">GUID 1fbb9e66-f5b5-47fc-a9e6-bb3345aa97b4</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID 6f71ee81-1209-488d-89aa-2f3b2732eeef</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">operationCode</_name>
+				<_modifiedTimeWeak type="a">3.25.2026::4:49:16</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.25.2026::4:49:16</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID cba18cec-a220-4e47-b071-d6c57f2e61d0</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">PID</_name>
+				<_modifiedTimeWeak type="a">3.25.2026::4:49:20</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.25.2026::4:49:20</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID c074e5bf-cebd-4bca-8d40-ca48fe3cd640</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">data0_3</_name>
+				<_modifiedTimeWeak type="a">3.25.2026::4:49:40</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.25.2026::4:49:40</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u32</_hname>
+						<_hid type="a">GUID 1fbb9e66-f5b5-47fc-a9e6-bb3345aa97b4</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID ed03c47d-64cc-4cd2-a3ba-07f033d9b9fd</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">data4_7</_name>
+				<_modifiedTimeWeak type="a">3.25.2026::4:49:47</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.25.2026::4:49:47</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u32</_hname>
+						<_hid type="a">GUID 1fbb9e66-f5b5-47fc-a9e6-bb3345aa97b4</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+			</IAttribute>
+			<IAttribute type="e">
+				<_id type="a">GUID a6bfae42-92df-4296-b569-a3c0ac70a716</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">TxTerminal</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Set</_hname>
+								<_hid type="a">GUID 45dcd4fc-9509-481c-9bbf-e267f4c9082a</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.26.2026::8:55:10</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hid type="a">GUID f72f4707-2218-42cd-9152-061ce59012e4</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 21f8e922-d84e-4623-83fe-49ece2e22cd5</value>
+				</AggregatesList>
+			</IAttribute>
+			<ILiteralSpecification type="e">
+				<_id type="a">GUID 21f8e922-d84e-4623-83fe-49ece2e22cd5</_id>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.26.2026::8:55:10</_modifiedTime>
+				<_value type="a">{0}</_value>
+			</ILiteralSpecification>
+			<IAttribute type="e">
+				<_id type="a">GUID 7e8b009a-ce17-47cd-8b5c-44e4b2e94e87</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">RxTerminal</_name>
+				<Stereotypes type="c">
+					<IRPYRawContainer type="e">
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Get</_hname>
+								<_hid type="a">GUID fe8eee2c-cce4-408c-ace7-5918f87e41d8</_hid>
+							</IHandle>
+						
+						
+							<IHandle type="e">
+								<_hm2Class type="a">IStereotype</_hm2Class>
+								<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+								<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+								<_hname type="a">Set</_hname>
+								<_hid type="a">GUID 45dcd4fc-9509-481c-9bbf-e267f4c9082a</_hid>
+							</IHandle>
+						
+					</IRPYRawContainer>
+				</Stereotypes>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.26.2026::8:55:15</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hid type="a">GUID f72f4707-2218-42cd-9152-061ce59012e4</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID c35e5c60-b412-430b-920b-fd1905c6a6ff</value>
+				</AggregatesList>
+			</IAttribute>
+			<ILiteralSpecification type="e">
+				<_id type="a">GUID c35e5c60-b412-430b-920b-fd1905c6a6ff</_id>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">3.26.2026::8:55:15</_modifiedTime>
+				<_value type="a">{0}</_value>
+			</ILiteralSpecification>
+			</_implicitClass>
+		</IModule>
+		<IModule type="e">
+			<_id type="a">GUID ecee8773-f67d-4cac-a541-99f6b9bac355</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">VirtualGpioDriver</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">String</_hname>
+							<_hid type="a">GUID 26ab33ab-1391-4b56-9fd7-6699a9392318</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.5.2026::22:25:38</_modifiedTime>
+			<_multiplicity type="a">1</_multiplicity>
+			<_otherClass type="r">
+				<IClassifierHandle type="e">
+					<_hm2Class type="a">IClass</_hm2Class>
+					<_hid type="a">GUID 26393ebe-d423-4742-baa0-6c0365879bd4</_hid>
+				</IClassifierHandle>
+			</_otherClass>
+			<_inverse type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_inverse>
+			<_implicitClass type="p"><IClass type="e">
+				<_id type="a">GUID 26393ebe-d423-4742-baa0-6c0365879bd4</_id>
+				<_myState type="a">10240</_myState>
+				<_name type="a">VirtualGpioDriver</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_theMainDiagram type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IDiagram</_hm2Class>
+						<_hfilename type="a">.\..\..\Driver\Driver.sbsx</_hfilename>
+						<_hsubsystem type="a">VECU::Driver</_hsubsystem>
+						<_hname type="a">VecuStructureView</_hname>
+						<_hid type="a">GUID fd4f1a31-3a62-4018-bf16-88ccfc6675b5</_hid>
+					</IHandle>
+				</_theMainDiagram>
+				<_modifiedTime type="a">10.5.2026::22:25:38</_modifiedTime>
+				<_lastID type="a">14</_lastID>
+				<weakCGTime type="a">11.25.2026::8:54:37</weakCGTime>
+				<strongCGTime type="a">11.25.2026::8:54:37</strongCGTime>
+				<_itsStateChart type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_itsStateChart>
+				<_classModifier type="a">Unspecified</_classModifier>
+				<AggregatesList type="e">
+					<value>GUID df11087e-7fe9-4725-863a-01e6915e6d2f</value>
+					<value>GUID 99f4fc89-cbf2-48ee-8042-987915e02c92</value>
+					<value>GUID 123bc414-6e4c-4a69-94fc-f19e0ccde6ab</value>
+					<value>GUID 47b8936b-0c90-4db4-9dd2-d22cf5c46ecf</value>
+					<value>GUID 3bb47b01-1239-49dd-b88d-e89e2afba7ba</value>
+					<value>GUID fccf18d8-332f-4443-9a4a-7c832fe34e47</value>
+					<value>GUID daf9b62c-3aa6-4ba1-a047-50b3c33fada6</value>
+					<value>GUID f1fa8067-71de-48ff-98f0-272aa05782aa</value>
+					<value>GUID a34e3edb-1e58-47a6-be13-19183aa8cdaa</value>
+					<value>GUID 6a0b5377-1897-4e89-8dc2-14b52a6e900c</value>
+					<value>GUID 3a3dcd95-d3dc-4ced-b62a-94240891fe6f</value>
+				</AggregatesList>
+			</IClass>
+			<IType type="e">
+				<_id type="a">GUID df11087e-7fe9-4725-863a-01e6915e6d2f</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Public</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">vGPIODriverType</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">8.7.2026::7:22:28</_modifiedTime>
+				<_declaration type="a">typedef void (*GPIODriver_ReadFunc_t)(void *i_context, u8* o_pinLevel);%0D
+typedef void (*GPIODriver_WriteFunc_t)(void *i_context, u8 i_pinLevel);%0D
+</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IType type="e">
+				<_id type="a">GUID 99f4fc89-cbf2-48ee-8042-987915e02c92</_id>
+				<_myState type="a">8192</_myState>
+				<_properties type="p"><IPropertyContainer type="e">
+					<Subjects type="c">
+						<IRPYRawContainer type="e">
+							<IPropertySubject type="e">
+								<_Name type="a">C_CG</_Name>
+								<Metaclasses type="c">
+									<IRPYRawContainer type="e">
+										<IPropertyMetaclass type="e">
+											<_Name type="a">Type</_Name>
+											<Properties type="c">
+												<IRPYRawContainer type="e">
+													<IProperty type="e">
+														<_Name type="a">Visibility</_Name>
+														<_Value type="a">Private</_Value>
+														<_Type type="a">Enum</_Type>
+														<_ExtraTypeInfo type="a">Private, Public</_ExtraTypeInfo>
+													</IProperty>
+													
+												</IRPYRawContainer>
+											</Properties>
+										</IPropertyMetaclass>
+										
+									</IRPYRawContainer>
+								</Metaclasses>
+							</IPropertySubject>
+							
+						</IRPYRawContainer>
+					</Subjects>
+				</IPropertyContainer>
+				</_properties>
+				<_name type="a">DFN</_name>
+				<_modifiedTimeWeak type="a">11.25.2026::8:54:37</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:22:57</_modifiedTime>
+				<_declaration type="a">#define VDRIVER_CH_NUM (64)</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IConstructor type="e">
+				<_id type="a">GUID 123bc414-6e4c-4a69-94fc-f19e0ccde6ab</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">4.27.2026::10:37:48</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.27.2026::10:37:48</_modifiedTime>
+				<_virtual type="a">0</_virtual>
+				<Args type="c">
+					<IRPYRawContainer type="e">
+					</IRPYRawContainer>
+				</Args>
+				<_returnType type="r">
+					<IHandle type="e">
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">(void)memset(readFuncTable,     0, sizeof(readFuncTable));%0D
+(void)memset(writeFuncTable,    0, sizeof(writeFuncTable));%0D
+(void)memset(readContextTable,  0, sizeof(readContextTable));%0D
+(void)memset(writeContextTable, 0, sizeof(writeContextTable));%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+			</IConstructor>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 47b8936b-0c90-4db4-9dd2-d22cf5c46ecf</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Read</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:11:54</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:11:54</_modifiedTime>
+				<_lastID type="a">1</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">u8 l_pinLevel = 0;%0D
+%0D
+if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp; (readFuncTable[i_channel] != NULL))%0D
+{%0D
+	readFuncTable[i_channel](readContextTable[i_channel], &amp;l_pinLevel);%0D
+}%0D
+%0D
+return l_pinLevel;%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 296545e4-aee5-4ad5-81c0-82bb32d9e2d9</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 296545e4-aee5-4ad5-81c0-82bb32d9e2d9</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:41</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:41</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID 3bb47b01-1239-49dd-b88d-e89e2afba7ba</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">Write</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:11:59</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:11:59</_modifiedTime>
+				<_lastID type="a">2</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if((i_channel &lt; VDRIVER_CH_NUM) &amp;&amp; (writeFuncTable[i_channel] != NULL))%0D
+{%0D
+	writeFuncTable[i_channel](writeContextTable[i_channel], i_pinLevel);%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 83ddb435-ea16-4ef3-8d42-f74f0937d3a1</value>
+					<value>GUID e9953cfa-cf55-42f9-bc66-9af4bc9c7bfa</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 83ddb435-ea16-4ef3-8d42-f74f0937d3a1</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::7:27:54</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::7:27:54</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID e9953cfa-cf55-42f9-bc66-9af4bc9c7bfa</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_pinLevel</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::4:4:50</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::4:4:50</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID fccf18d8-332f-4443-9a4a-7c832fe34e47</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceReadFunc</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:12:5</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:12:5</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	readFuncTable[i_channel]    = i_func;%0D
+	readContextTable[i_channel] = i_context;%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 9b8bdebe-0d64-45bd-ba8e-ee0f567e73c2</value>
+					<value>GUID 80a18468-73fe-47d4-889c-389dcfb2aa97</value>
+					<value>GUID f6de0c9a-551e-4f22-a115-e3f094868746</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 9b8bdebe-0d64-45bd-ba8e-ee0f567e73c2</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:10</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID 80a18468-73fe-47d4-889c-389dcfb2aa97</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:55:7</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:55:7</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 82da9038-e065-48e5-bd80-7293e1ec58fb</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 82da9038-e065-48e5-bd80-7293e1ec58fb</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">GPIODriver_ReadFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID f6de0c9a-551e-4f22-a115-e3f094868746</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:54:7</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:54:7</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 4f97a462-a86c-4648-b341-a5d754e37dc2</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 4f97a462-a86c-4648-b341-a5d754e37dc2</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IPrimitiveOperation type="e">
+				<_id type="a">GUID daf9b62c-3aa6-4ba1-a047-50b3c33fada6</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">AddDeviceWriteFunc</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:12:12</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:12:12</_modifiedTime>
+				<_lastID type="a">3</_lastID>
+				<_virtual type="a">0</_virtual>
+				<_returnType type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+						<_hname type="a">void</_hname>
+						<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+					</IHandle>
+				</_returnType>
+				<_abstract type="a">0</_abstract>
+				<_final type="a">0</_final>
+				<_concurrency type="a">Sequential</_concurrency>
+				<_protection type="a">iPublic</_protection>
+				<_static type="a">0</_static>
+				<_constant type="a">0</_constant>
+				<_itsBody type="p"><IBody type="e">
+					<_bodyData type="a">if (i_channel &lt; VDRIVER_CH_NUM)%0D
+{%0D
+	writeFuncTable[i_channel]    = i_func;%0D
+	writeContextTable[i_channel] = i_context;%0D
+}%0D
+</_bodyData>
+				</IBody>
+				</_itsBody>
+				<AggregatesList type="e">
+					<value>GUID 89049988-d9c5-48ef-91e2-fb8f7ccb8231</value>
+					<value>GUID ea4cc331-3d27-4464-9988-12dbbc348b05</value>
+					<value>GUID 4e368cd5-79f6-4abd-a13a-4819c3391c8d</value>
+				</AggregatesList>
+			</IPrimitiveOperation>
+			<IArgument type="e">
+				<_id type="a">GUID 89049988-d9c5-48ef-91e2-fb8f7ccb8231</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_channel</_name>
+				<_modifiedTimeWeak type="a">4.24.2026::10:21:59</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.24.2026::10:21:59</_modifiedTime>
+				<_typeOf type="r">
+					<IHandle type="e">
+						<_hm2Class type="a">IType</_hm2Class>
+						<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+						<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+						<_hname type="a">u8</_hname>
+						<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+					</IHandle>
+				</_typeOf>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+			</IArgument>
+			<IArgument type="e">
+				<_id type="a">GUID ea4cc331-3d27-4464-9988-12dbbc348b05</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_func</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:57:10</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:57:10</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID 755b6ed2-5fba-44f2-9b8e-f0e3c132e289</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID 755b6ed2-5fba-44f2-9b8e-f0e3c132e289</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">GPIODriver_WriteFunc_t</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IArgument type="e">
+				<_id type="a">GUID 4e368cd5-79f6-4abd-a13a-4819c3391c8d</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">i_context</_name>
+				<_modifiedTimeWeak type="a">4.25.2026::3:57:27</_modifiedTimeWeak>
+				<_modifiedTime type="a">4.25.2026::3:57:27</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_argumentDirection type="a">In</_argumentDirection>
+				<AggregatesList type="e">
+					<value>GUID e307b383-bdf0-4bfa-9def-f8df1f23a917</value>
+				</AggregatesList>
+			</IArgument>
+			<IType type="e">
+				<_id type="a">GUID e307b383-bdf0-4bfa-9def-f8df1f23a917</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void*</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID f1fa8067-71de-48ff-98f0-272aa05782aa</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readFuncTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:38:38</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:38:38</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID f54810d7-0de4-49ec-9100-323257f1e7c6</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID f54810d7-0de4-49ec-9100-323257f1e7c6</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">GPIODriver_ReadFunc_t %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID a34e3edb-1e58-47a6-be13-19183aa8cdaa</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">writeFuncTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:38:46</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:38:46</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID b064e6cf-7652-4451-9e58-4bf273680efe</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID b064e6cf-7652-4451-9e58-4bf273680efe</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">GPIODriver_WriteFunc_t %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 6a0b5377-1897-4e89-8dc2-14b52a6e900c</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">readContextTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:38:58</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:38:58</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID 7965b4f0-4025-468e-894f-9a768a191908</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID 7965b4f0-4025-468e-894f-9a768a191908</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			<IAttribute type="e">
+				<_id type="a">GUID 3a3dcd95-d3dc-4ced-b62a-94240891fe6f</_id>
+				<_myState type="a">8192</_myState>
+				<_name type="a">writeContextTable</_name>
+				<_modifiedTimeWeak type="a">10.1.2026::3:39:2</_modifiedTimeWeak>
+				<_modifiedTime type="a">10.1.2026::3:39:2</_modifiedTime>
+				<_isOrdered type="a">0</_isOrdered>
+				<_protection type="a">iPrivate</_protection>
+				<_static type="a">0</_static>
+				<_isReferenceAttr type="a">0</_isReferenceAttr>
+				<_isConstant type="a">0</_isConstant>
+				<AggregatesList type="e">
+					<value>GUID ab95d876-abbc-4954-a05e-211d73e69a43</value>
+				</AggregatesList>
+			</IAttribute>
+			<IType type="e">
+				<_id type="a">GUID ab95d876-abbc-4954-a05e-211d73e69a43</_id>
+				<_myState type="a">8192</_myState>
+				<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+				<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+				<_declaration type="a">void* %25s[VDRIVER_CH_NUM]</_declaration>
+				<_kind type="a">Language</_kind>
+			</IType>
+			</_implicitClass>
+		</IModule>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

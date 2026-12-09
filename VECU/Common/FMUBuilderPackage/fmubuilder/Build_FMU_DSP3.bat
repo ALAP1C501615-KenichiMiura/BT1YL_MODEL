@@ -1,0 +1,1 @@
+python fmubuild.py -f fmubuild_DSP3.ini all

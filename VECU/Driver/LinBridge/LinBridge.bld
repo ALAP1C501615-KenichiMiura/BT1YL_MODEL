@@ -1,0 +1,242 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/VECU/Driver/LinBridge")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/Driver/LinBridge/.+\.c")
+
+a2l_base("LinBridge_base.a2l")
+
+task_initial(TaskInit)
+task_periodic(Task1ms, 0.001)
+
+
+// LIN signals
+
+// SignalWrapper_SetAGG_LIN10_DSP_LFR_ConfigCmd_MSG
+output(CommanderTxLinSignal_OutsdMirDimLvlDyCfg_DSP1 , LinBridge_OutsdMirDimLvlDyCfg_DSP1)                    // type = UInt8
+output(CommanderTxLinSignal_OutsdMirDimLvlNtCfg_DSP1 , LinBridge_OutsdMirDimLvlNtCfg_DSP1)                    // type = UInt8
+
+// SignalWrapper_SetAGG_LIN10_DSP_LFR_NormalCmd_MSG
+output(CommanderTxLinSignal_WndAndSnrfOpEnbld_DSP1_21 , LinBridge_WndAndSnrfOpEnbld_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_AutostpAtv_DSP1_21 , LinBridge_AutostpAtv_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_WndSuprUpMtnConfLF_DSP1_21 , LinBridge_WndSuprUpMtnConfLF_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_PsngrWndLckoutLF_DSP1_21 , LinBridge_PsngrWndLckoutLF_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_MirRvrsGrTltCmdLt_21 , LinBridge_MirRvrsGrTltCmdLt_21)                    // type = UInt8
+output(CommanderTxLinSignal_MirFldUnfldCmd_DSP1_21 , LinBridge_MirFldUnfldCmd_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_VehCmndWndMtnCtlLF_DSP1_21 , LinBridge_VehCmndWndMtnCtlLF_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_DrvrCmndWndMtnCtlLF_21 , LinBridge_DrvrCmndWndMtnCtlLF_21)                    // type = UInt8
+output(CommanderTxLinSignal_SBZALCAVisIndStatLt_21 , LinBridge_SBZALCAVisIndStatLt_21)                    // type = UInt8
+output(CommanderTxLinSignal_MirMtnCmdLt_DSP1_21 , LinBridge_MirMtnCmdLt_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_MemCmd_DSP1_21 , LinBridge_MemCmd_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_HtdOutsdMirCmdOn_DSP1_21 , LinBridge_HtdOutsdMirCmdOn_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_DrSwBklgtLvl_DSP1_21 , LinBridge_DrSwBklgtLvl_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_ChldSecurLckStsInd_DSP1_21 , LinBridge_ChldSecurLckStsInd_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_DrSwIndLvl_DSP1_21 , LinBridge_DrSwIndLvl_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_DrLckStatIndLF_DSP1_21 , LinBridge_DrLckStatIndLF_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_DrAmbtLgtLvl_DSP1_21 , LinBridge_DrAmbtLgtLvl_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_WndLckoutIndOn_DSP1_21 , LinBridge_WndLckoutIndOn_DSP1_21)                    // type = Boolean
+output(CommanderTxLinSignal_OutsdAmbtLgtLvlSts_DSP1_21 , LinBridge_OutsdAmbtLgtLvlSts_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_MirExtRtrctMovCmdLt_21 , LinBridge_MirExtRtrctMovCmdLt_21)                    // type = UInt8
+output(CommanderTxLinSignal_MirMemUpDnPosCmd_DSP1_21 , LinBridge_MirMemUpDnPosCmd_DSP1_21)                    // type = UInt8
+output(CommanderTxLinSignal_MirMemLtRtPosCmd_DSP1_21 , LinBridge_MirMemLtRtPosCmd_DSP1_21)                    // type = UInt8
+
+// SignalWrapper_SetMasterReq
+output(CommanderTxLinSignal_MasterReqB0 , LinBridge_MasterReqB0)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB1 , LinBridge_MasterReqB1)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB2 , LinBridge_MasterReqB2)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB3 , LinBridge_MasterReqB3)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB4 , LinBridge_MasterReqB4)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB5 , LinBridge_MasterReqB5)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB6 , LinBridge_MasterReqB6)                    // type = UInt8
+output(CommanderTxLinSignal_MasterReqB7 , LinBridge_MasterReqB7)                    // type = UInt8
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_DiagRsp_MSG
+input(CommanderRxLinSignal_DSP01APINFO2_05 , LinBridge_DSP01APINFO2_05)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO3_05 , LinBridge_DSP01APINFO3_05)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO4_05 , LinBridge_DSP01APINFO4_05)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01J2602Error_05 , LinBridge_DSP01J2602Error_05)                    // type = UInt8
+input(CommanderRxLinSignal_WndSwArbdMtnCtlLF_DSP1 , LinBridge_WndSwArbdMtnCtlLF_DSP1)                    // type = UInt8
+input(CommanderRxLinSignal_WndUpCmdLF_DSP1 , LinBridge_WndUpCmdLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_WndDnCmdLF_DSP1 , LinBridge_WndDnCmdLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_MtrUpLF_DSP1 , LinBridge_MtrUpLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_MtrDnLF_DSP1 , LinBridge_MtrDnLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_WndMtrThrmlPrtctnActvLF_DSP1 , LinBridge_WndMtrThrmlPrtctnActvLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_WndUndrVltgActvLF_DSP1 , LinBridge_WndUndrVltgActvLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_WndHiEffrtActvLF_DSP1 , LinBridge_WndHiEffrtActvLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_WndMtrRlyFltActvLF_DSP1 , LinBridge_WndMtrRlyFltActvLF_DSP1)                    // type = Boolean
+input(CommanderRxLinSignal_SnsSysFltActvLF_DSP1 , LinBridge_SnsSysFltActvLF_DSP1)                    // type = Boolean
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_DrvRsp_MSG
+input(CommanderRxLinSignal_MirSelSwStsLt_DSP1_22 , LinBridge_MirSelSwStsLt_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_DSP01APINFO2_22 , LinBridge_DSP01APINFO2_22)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO3_22 , LinBridge_DSP01APINFO3_22)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO4_22 , LinBridge_DSP01APINFO4_22)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01J2602Error_22 , LinBridge_DSP01J2602Error_22)                    // type = UInt8
+input(CommanderRxLinSignal_LoclCmndWndCtlLF_DSP1_22 , LinBridge_LoclCmndWndCtlLF_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_DrvrCmndWndMtnCtlRF_22 , LinBridge_DrvrCmndWndMtnCtlRF_22)                    // type = UInt8
+input(CommanderRxLinSignal_DrPhysLckStsLF_22 , LinBridge_DrPhysLckStsLF_22)                    // type = Boolean
+input(CommanderRxLinSignal_ChldSecurLckReq_DSP1_22 , LinBridge_ChldSecurLckReq_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_DrvrCmndWndMtnCtlLR_22 , LinBridge_DrvrCmndWndMtnCtlLR_22)                    // type = UInt8
+input(CommanderRxLinSignal_DrvrCmndWndMtnCtlRR_22 , LinBridge_DrvrCmndWndMtnCtlRR_22)                    // type = UInt8
+input(CommanderRxLinSignal_CrtsyDrLckReqLF_22 , LinBridge_CrtsyDrLckReqLF_22)                    // type = Boolean
+input(CommanderRxLinSignal_CrtsyDrUnlckReqLF_22 , LinBridge_CrtsyDrUnlckReqLF_22)                    // type = Boolean
+input(CommanderRxLinSignal_MirFldUnfldReqd_DSP1_22 , LinBridge_MirFldUnfldReqd_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_SBZVisIndExtrnCktFltPrLt_22 , LinBridge_SBZVisIndExtrnCktFltPrLt_22)                    // type = Boolean
+input(CommanderRxLinSignal_MirRclCmpltLt_22 , LinBridge_MirRclCmpltLt_22)                    // type = UInt8
+input(CommanderRxLinSignal_DrAjrSigLF_DSP1_22 , LinBridge_DrAjrSigLF_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_IntRrClsrRelReq_DSP1_22 , LinBridge_IntRrClsrRelReq_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_MirMtnSwStsLt_DSP1_22 , LinBridge_MirMtnSwStsLt_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_WndLckoutCustSeltn_DSP1_22 , LinBridge_WndLckoutCustSeltn_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_MirExtRtrctReqLt_22 , LinBridge_MirExtRtrctReqLt_22)                    // type = Boolean
+input(CommanderRxLinSignal_WndPstnStsLF_DSP1_22 , LinBridge_WndPstnStsLF_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_WndSuprUpMtnConfRF_DSP1_22 , LinBridge_WndSuprUpMtnConfRF_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_WndSuprUpMtnConfLR_DSP1_22 , LinBridge_WndSuprUpMtnConfLR_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_WndSuprUpMtnConfRR_DSP1_22 , LinBridge_WndSuprUpMtnConfRR_DSP1_22)                    // type = Boolean
+input(CommanderRxLinSignal_MirMemUpDnPosFdbk_DSP1_22 , LinBridge_MirMemUpDnPosFdbk_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_MirMemLtRtPosFdbk_DSP1_22 , LinBridge_MirMemLtRtPosFdbk_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_MemSetSwStsLt_DSP1_22 , LinBridge_MemSetSwStsLt_DSP1_22)                    // type = UInt8
+input(CommanderRxLinSignal_MemSelSwStsLt_DSP1_22 , LinBridge_MemSelSwStsLt_DSP1_22)                    // type = UInt8
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_PassRsp_MSG
+input(CommanderRxLinSignal_DSP01APINFO2_20 , LinBridge_DSP01APINFO2_20)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO3_20 , LinBridge_DSP01APINFO3_20)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01APINFO4_20 , LinBridge_DSP01APINFO4_20)                    // type = Boolean
+input(CommanderRxLinSignal_DSP01J2602Error_20 , LinBridge_DSP01J2602Error_20)                    // type = UInt8
+input(CommanderRxLinSignal_LoclCmndWndCtlLF_DSP1_20 , LinBridge_LoclCmndWndCtlLF_DSP1_20)                    // type = UInt8
+input(CommanderRxLinSignal_DrPhysLckStsLF_20 , LinBridge_DrPhysLckStsLF_20)                    // type = Boolean
+input(CommanderRxLinSignal_CrtsyDrLckReqLF_20 , LinBridge_CrtsyDrLckReqLF_20)                    // type = Boolean
+input(CommanderRxLinSignal_CrtsyDrUnlckReqLF_20 , LinBridge_CrtsyDrUnlckReqLF_20)                    // type = Boolean
+input(CommanderRxLinSignal_MirRclCmpltLt_20 , LinBridge_MirRclCmpltLt_20)                    // type = UInt8
+input(CommanderRxLinSignal_WndPstnStsLF_DSP1_20 , LinBridge_WndPstnStsLF_DSP1_20)                    // type = UInt8
+input(CommanderRxLinSignal_DrAjrSigLF_DSP1_20 , LinBridge_DrAjrSigLF_DSP1_20)                    // type = Boolean
+input(CommanderRxLinSignal_SBZVisIndExtrnCktFltPrLt_20 , LinBridge_SBZVisIndExtrnCktFltPrLt_20)                    // type = Boolean
+input(CommanderRxLinSignal_MirMemUpDnPosFdbk_DSP1_20 , LinBridge_MirMemUpDnPosFdbk_DSP1_20)                    // type = UInt8
+input(CommanderRxLinSignal_MirMemLtRtPosFdbk_DSP1_20 , LinBridge_MirMemLtRtPosFdbk_DSP1_20)                    // type = UInt8
+input(CommanderRxLinSignal_MemSetSwStsLt_DSP1_20 , LinBridge_MemSetSwStsLt_DSP1_20)                    // type = UInt8
+input(CommanderRxLinSignal_MemSelSwStsLt_DSP1_20 , LinBridge_MemSelSwStsLt_DSP1_20)                    // type = UInt8
+
+// SignalWrapper_GetSlaveResp
+input(CommanderRxLinSignal_SlaveRespB0 , LinBridge_SlaveRespB0)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB1 , LinBridge_SlaveRespB1)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB2 , LinBridge_SlaveRespB2)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB3 , LinBridge_SlaveRespB3)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB4 , LinBridge_SlaveRespB4)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB5 , LinBridge_SlaveRespB5)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB6 , LinBridge_SlaveRespB6)                    // type = UInt8
+input(CommanderRxLinSignal_SlaveRespB7 , LinBridge_SlaveRespB7)                    // type = UInt8
+
+
+
+// CANalyzer
+
+// SignalWrapper_SetAGG_LIN10_DSP_LFR_ConfigCmd_MSG
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_ConfigCmd_MSG::OutsdMirDimLvlDyCfg_DSP1 , LinBridge_OutsdMirDimLvlDyCfg_DSP1)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_ConfigCmd_MSG::OutsdMirDimLvlNtCfg_DSP1 , LinBridge_OutsdMirDimLvlNtCfg_DSP1)                    // type = UInt8
+
+// SignalWrapper_SetAGG_LIN10_DSP_LFR_NormalCmd_MSG
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::WndAndSnrfOpEnbld_DSP1_21 , LinBridge_WndAndSnrfOpEnbld_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::AutostpAtv_DSP1_21 , LinBridge_AutostpAtv_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::WndSuprUpMtnConfLF_DSP1_21 , LinBridge_WndSuprUpMtnConfLF_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::PsngrWndLckoutLF_DSP1_21 , LinBridge_PsngrWndLckoutLF_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirRvrsGrTltCmdLt_21 , LinBridge_MirRvrsGrTltCmdLt_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirFldUnfldCmd_DSP1_21 , LinBridge_MirFldUnfldCmd_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::VehCmndWndMtnCtlLF_DSP1_21 , LinBridge_VehCmndWndMtnCtlLF_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::DrvrCmndWndMtnCtlLF_21 , LinBridge_DrvrCmndWndMtnCtlLF_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::SBZALCAVisIndStatLt_21 , LinBridge_SBZALCAVisIndStatLt_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirMtnCmdLt_DSP1_21 , LinBridge_MirMtnCmdLt_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MemCmd_DSP1_21 , LinBridge_MemCmd_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::HtdOutsdMirCmdOn_DSP1_21 , LinBridge_HtdOutsdMirCmdOn_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::DrSwBklgtLvl_DSP1_21 , LinBridge_DrSwBklgtLvl_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::ChldSecurLckStsInd_DSP1_21 , LinBridge_ChldSecurLckStsInd_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::DrSwIndLvl_DSP1_21 , LinBridge_DrSwIndLvl_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::DrLckStatIndLF_DSP1_21 , LinBridge_DrLckStatIndLF_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::DrAmbtLgtLvl_DSP1_21 , LinBridge_DrAmbtLgtLvl_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::WndLckoutIndOn_DSP1_21 , LinBridge_WndLckoutIndOn_DSP1_21)                    // type = Boolean
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::OutsdAmbtLgtLvlSts_DSP1_21 , LinBridge_OutsdAmbtLgtLvlSts_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirExtRtrctMovCmdLt_21 , LinBridge_MirExtRtrctMovCmdLt_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirMemUpDnPosCmd_DSP1_21 , Temp_MirMemUpDnPosCmd_DSP1_21)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_NormalCmd_MSG::MirMemLtRtPosCmd_DSP1_21 , Temp_MirMemLtRtPosCmd_DSP1_21)                    // type = UInt8
+
+// SignalWrapper_SetMasterReq
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB0 , LinBridge_MasterReqB0)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB1 , LinBridge_MasterReqB1)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB2 , LinBridge_MasterReqB2)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB3 , LinBridge_MasterReqB3)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB4 , LinBridge_MasterReqB4)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB5 , LinBridge_MasterReqB5)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB6 , LinBridge_MasterReqB6)                    // type = UInt8
+input(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::MasterReq::MasterReqB7 , LinBridge_MasterReqB7)                    // type = UInt8
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_DiagRsp_MSG
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::DSP01APINFO2_05 , LinBridge_DSP01APINFO2_05)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::DSP01APINFO3_05 , LinBridge_DSP01APINFO3_05)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::DSP01APINFO4_05 , LinBridge_DSP01APINFO4_05)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::DSP01J2602Error_05 , LinBridge_DSP01J2602Error_05)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndSwArbdMtnCtlLF_DSP1 , LinBridge_WndSwArbdMtnCtlLF_DSP1)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndUpCmdLF_DSP1 , LinBridge_WndUpCmdLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndDnCmdLF_DSP1 , LinBridge_WndDnCmdLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::MtrUpLF_DSP1 , LinBridge_MtrUpLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::MtrDnLF_DSP1 , LinBridge_MtrDnLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndMtrThrmlPrtctnActvLF_DSP1 , LinBridge_WndMtrThrmlPrtctnActvLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndUndrVltgActvLF_DSP1 , LinBridge_WndUndrVltgActvLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndHiEffrtActvLF_DSP1 , LinBridge_WndHiEffrtActvLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::WndMtrRlyFltActvLF_DSP1 , LinBridge_WndMtrRlyFltActvLF_DSP1)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DiagRsp_MSG::SnsSysFltActvLF_DSP1 , LinBridge_SnsSysFltActvLF_DSP1)                    // type = Boolean
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_DrvRsp_MSG
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirSelSwStsLt_DSP1_22 , LinBridge_MirSelSwStsLt_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DSP01APINFO2_22 , LinBridge_DSP01APINFO2_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DSP01APINFO3_22 , LinBridge_DSP01APINFO3_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DSP01APINFO4_22 , LinBridge_DSP01APINFO4_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DSP01J2602Error_22 , LinBridge_DSP01J2602Error_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::LoclCmndWndCtlLF_DSP1_22 , LinBridge_LoclCmndWndCtlLF_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DrvrCmndWndMtnCtlRF_22 , LinBridge_DrvrCmndWndMtnCtlRF_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DrPhysLckStsLF_22 , LinBridge_DrPhysLckStsLF_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::ChldSecurLckReq_DSP1_22 , LinBridge_ChldSecurLckReq_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DrvrCmndWndMtnCtlLR_22 , LinBridge_DrvrCmndWndMtnCtlLR_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DrvrCmndWndMtnCtlRR_22 , LinBridge_DrvrCmndWndMtnCtlRR_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::CrtsyDrLckReqLF_22 , LinBridge_CrtsyDrLckReqLF_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::CrtsyDrUnlckReqLF_22 , LinBridge_CrtsyDrUnlckReqLF_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirFldUnfldReqd_DSP1_22 , LinBridge_MirFldUnfldReqd_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::SBZVisIndExtrnCktFltPrLt_22 , LinBridge_SBZVisIndExtrnCktFltPrLt_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirRclCmpltLt_22 , LinBridge_MirRclCmpltLt_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::DrAjrSigLF_DSP1_22 , LinBridge_DrAjrSigLF_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::IntRrClsrRelReq_DSP1_22 , LinBridge_IntRrClsrRelReq_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirMtnSwStsLt_DSP1_22 , LinBridge_MirMtnSwStsLt_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::WndLckoutCustSeltn_DSP1_22 , LinBridge_WndLckoutCustSeltn_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirExtRtrctReqLt_22 , LinBridge_MirExtRtrctReqLt_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::WndPstnStsLF_DSP1_22 , LinBridge_WndPstnStsLF_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::WndSuprUpMtnConfRF_DSP1_22 , LinBridge_WndSuprUpMtnConfRF_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::WndSuprUpMtnConfLR_DSP1_22 , LinBridge_WndSuprUpMtnConfLR_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::WndSuprUpMtnConfRR_DSP1_22 , LinBridge_WndSuprUpMtnConfRR_DSP1_22)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirMemUpDnPosFdbk_DSP1_22 , Temp_MirMemUpDnPosFdbk_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MirMemLtRtPosFdbk_DSP1_22 , Temp_MirMemLtRtPosFdbk_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MemSetSwStsLt_DSP1_22 , LinBridge_MemSetSwStsLt_DSP1_22)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_DrvRsp_MSG::MemSelSwStsLt_DSP1_22 , LinBridge_MemSelSwStsLt_DSP1_22)                    // type = UInt8
+
+// SignalWrapper_GetAGG_LIN10_DSP_LFR_PassRsp_MSG
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DSP01APINFO2_20 , LinBridge_DSP01APINFO2_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DSP01APINFO3_20 , LinBridge_DSP01APINFO3_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DSP01APINFO4_20 , LinBridge_DSP01APINFO4_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DSP01J2602Error_20 , LinBridge_DSP01J2602Error_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::LoclCmndWndCtlLF_DSP1_20 , LinBridge_LoclCmndWndCtlLF_DSP1_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DrPhysLckStsLF_20 , LinBridge_DrPhysLckStsLF_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::CrtsyDrLckReqLF_20 , LinBridge_CrtsyDrLckReqLF_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::CrtsyDrUnlckReqLF_20 , LinBridge_CrtsyDrUnlckReqLF_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::MirRclCmpltLt_20 , LinBridge_MirRclCmpltLt_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::WndPstnStsLF_DSP1_20 , LinBridge_WndPstnStsLF_DSP1_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::DrAjrSigLF_DSP1_20 , LinBridge_DrAjrSigLF_DSP1_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::SBZVisIndExtrnCktFltPrLt_20 , LinBridge_SBZVisIndExtrnCktFltPrLt_20)                    // type = Boolean
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::MirMemUpDnPosFdbk_DSP1_20 , Temp_MirMemUpDnPosFdbk_DSP1_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::MirMemLtRtPosFdbk_DSP1_20 , Temp_MirMemLtRtPosFdbk_DSP1_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::MemSetSwStsLt_DSP1_20 , LinBridge_MemSetSwStsLt_DSP1_20)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::AGG_LIN10_DSP_LFR_PassRsp_MSG::MemSelSwStsLt_DSP1_20 , LinBridge_MemSelSwStsLt_DSP1_20)                    // type = UInt8
+
+// SignalWrapper_GetSlaveResp
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB0 , LinBridge_SlaveRespB0)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB1 , LinBridge_SlaveRespB1)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB2 , LinBridge_SlaveRespB2)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB3 , LinBridge_SlaveRespB3)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB4 , LinBridge_SlaveRespB4)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB5 , LinBridge_SlaveRespB5)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB6 , LinBridge_SlaveRespB6)                    // type = UInt8
+output(SDV2_27_27_200_NCF_DSP_LFR_AGG_LIN10_connector_::SlaveResp::SlaveRespB7 , LinBridge_SlaveRespB7)                    // type = UInt8

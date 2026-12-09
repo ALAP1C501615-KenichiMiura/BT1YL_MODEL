@@ -1,0 +1,76 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode")
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/Common")
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/CoDriver")
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/VECU")
+
+src_files("$(PROJECT)/\.\./\.\./SourceCode/Common/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/CoDriver/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/Common/.+\.c")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/vECU_Instance.c")
+
+define(VECU)
+define(BT1YL_DSP2_CODRIVER)
+
+a2l_base("dsp2_base.a2l")
+
+task_initial(vECU_Instance_Init)
+task_initial(vECU_Instance_Setup)
+task_initial(VECUMain_Init)
+task_initial(VECUMain_Setup)
+task_periodic(VECUMain_Main, 0.01)
+task_periodic(VECUMain_Interrupt1ms, 0.001)
+task_periodic(vECU_Instance_Task1ms, 0.001)
+task_changed(VECUMain_TaskCommanderSeqNrOnChange, sE_VsDSP2B_h_LINx.Rx_SequenceNo)
+
+// Virtual Power
+input(xP_VeLVDO_U_DSP2_Volt,                       Signal_xP_VeLVDO_U_DSP2_Volt)                       // type = Float32
+output(xA_VeDSP2O_I_Current,                       Signal_xA_VeDSP2O_I_Current)                        // type = Float32
+
+// Virtual LIN wrapper layer
+output(sE_VsDSP2B_h_LINx.Tx_SequenceNo,            Signal_TxTerminal.sequenceNumber)                   // type = UInt32
+output(sE_VsDSP2B_h_LINx.Tx_OpCode,                Signal_TxTerminal.operationCode)                    // type = UInt8
+output(sE_VsDSP2B_h_LINx.Tx_PID,                   Signal_TxTerminal.PID)                              // type = UInt8
+output(sE_VsDSP2B_h_LINx.Tx_DataLower,             Signal_TxTerminal.data0_3)                          // type = UInt32
+output(sE_VsDSP2B_h_LINx.Tx_DataUpper,             Signal_TxTerminal.data4_7)                          // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_SequenceNo,             Signal_RxTerminal.sequenceNumber)                   // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_OpCode,                 Signal_RxTerminal.operationCode)                    // type = UInt8
+input(sE_VsDSP2B_h_LINx.Rx_PID,                    Signal_RxTerminal.PID)                              // type = UInt8
+input(sE_VsDSP2B_h_LINx.Rx_DataLower,              Signal_RxTerminal.data0_3)                          // type = UInt32
+input(sE_VsDSP2B_h_LINx.Rx_DataUpper,              Signal_RxTerminal.data4_7)                          // type = UInt32
+
+// Virtual GPIO wrapper layer
+input(VeDRLCHO_R_LFLkStatSwRsp,                    Signal_VeDRLCHO_R_LFLkStatSwRsp)                    // type = Boolean
+input(xX_VeDRVO_e_FrntPassWndwCmd,                 Signal_xX_VeDRVO_e_FrntPassWndwCmd)                 // type = UInt8
+input(xX_VeDRVO_b_FrntPassTactPressCmd,            Signal_xX_VeDRVO_b_FrntPassTactPressCmd)            // type = Boolean
+
+output(VeDSP2O_U_ORVM_PosHighRef,                  MirrorPosRefVolt)                                   // type = Float32
+
+// Virtual ADC wrapper layer
+input(xA_VeRFRI_U_FoldCurrentRgt,                  Signal_xA_VeRFRI_U_FoldCurrentRgt)                  // type = Float32
+input(VeORVMO_U_HorizPosRgtFdbk,                   Signal_VeORVMO_U_HorizPosRgtFdbk)                   // type = Float32
+input(VeORVMO_U_VertPosRgtFdbk,                    Signal_VeORVMO_U_VertPosRgtFdbk)                    // type = Float32
+input(VeSPSO_R_RRW1_SelectSwResp,                  Signal_VeSPSO_R_RRW1_SelectSwResp)                  // type = Float32
+
+// Virtual PWM wrapper layer
+output(VeDSP2O_DC_Backlight,                       Signal_VeDSP2O_DC_Backlight)                        // type = Float32
+output(VeDSP2O_U_Backlight,                        Signal_VeDSP2O_U_Backlight)                         // type = Float32
+output(xX_VeDSP2O_Pct_BacklightDrLockCmd,          Signal_xX_VeDSP2O_Pct_BacklightDrLockCmd)           // type = Float32
+output(xX_VeDSP2O_Pct_BacklightDrUnLockCmd,        Signal_xX_VeDSP2O_Pct_BacklightDrUnLockCmd)         // type = Float32
+output(xX_VeDSP2O_Pct_BacklightFrntPassWndwCmd,    Signal_xX_VeDSP2O_Pct_BacklightFrntPassWndwCmd)     // type = Float32
+output(xX_VeDSP2O_Pct_DrLockCmd_Ind,               Signal_xX_VeDSP2O_Pct_DrLockCmd_Ind)                // type = Float32
+output(VeDSP2O_U_AmbientLightCntrl,                Signal_VeDSP2O_U_AmbientLightCntrl)                 // type = Float32
+
+//Virtual SPI wrapper layer
+output(VeDSP2O_U_ORVM_Defog,                       Signal_VeDSP2O_U_ORVM_Defog)                        // type = Float32
+output(VeDSP2O_U_ORVM_Fold,                        Signal_VeDSP2O_U_ORVM_Fold)                         // type = Float32
+output(VeDSP2O_U_ORVM_Unfold,                      Signal_VeDSP2O_U_ORVM_Unfold)                       // type = Float32
+output(VeDSP2O_U_ORVM_AdjustDnLeft,                Signal_VeDSP2O_U_ORVM_AdjustDnLeft)                 // type = Float32
+output(VeDSP2O_U_ORVM_AdjustUp,                    Signal_VeDSP2O_U_ORVM_AdjustUp)                     // type = Float32
+output(VeDSP2O_U_ORVM_AdjustRight,                 Signal_VeDSP2O_U_ORVM_AdjustRight)                  // type = Float32
+output(VeDSP2O_U_ORVM_SBZA_Ind,                    Signal_VeDSP2O_U_ORVM_SBZA_Ind)                     // type = Float32
+
+// Virtual Touch wrapper layer
+input(xX_VeDRVO_b_FrntPassDrLockCmd,               Signal_xX_VeDRVO_b_FrntPassDrLockCmd)               // type = Boolean
+input(xX_VeDRVO_b_FrntPassDrUnLockCmd,             Signal_xX_VeDRVO_b_FrntPassDrUnLockCmd)             // type = Boolean

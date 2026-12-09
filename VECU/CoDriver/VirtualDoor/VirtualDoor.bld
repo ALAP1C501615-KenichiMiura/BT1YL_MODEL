@@ -1,0 +1,17 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/VirtualDoor")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/VirtualDoor/.+\.c")
+
+a2l_base("VirtualDoor_base.a2l")
+
+task_initial(TaskInit)
+task_periodic(Task1ms, 0.001)
+
+
+//Input
+input(CommanderRxLinSignal_CrtsyDrLckReqRF_24, VirtualDoor_LockRequest)  // type = Boolean
+input(CommanderRxLinSignal_CrtsyDrUnlckReqRF_24, VirtualDoor_UnlockRequest)  // type = Boolean
+
+//Output
+output(VeDRLCHO_R_LFLkStatSwRsp, VirtualDoor_LockStatus)  // type = Boolean

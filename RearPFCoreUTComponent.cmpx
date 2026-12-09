@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<IComponent type="e">
+			<_id type="a">GUID f8d7b861-18a5-491b-96fe-e61f532cf53b</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">RearPFCoreUTComponent</_name>
+			<_modifiedTimeWeak type="a">11.24.2026::8:43:46</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.24.2026::8:43:46</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<m_buildType type="a">Library</m_buildType>
+			<m_configActive type="r">
+				<ICodeGenConfigInfoHandle type="e">
+					<_hm2Class type="a">ICodeGenConfigInfo</_hm2Class>
+					<_hid type="a">GUID 52bb2803-f95e-4050-a86a-2954baebafb4</_hid>
+				</ICodeGenConfigInfoHandle>
+			</m_configActive>
+			<VariationPoints type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</VariationPoints>
+			<SelectedVariants type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</SelectedVariants>
+			<weakCGTime type="a">11.24.2026::8:43:46</weakCGTime>
+			<strongCGTime type="a">11.24.2026::8:43:46</strongCGTime>
+			<AggregatesList type="e">
+				<value>GUID cfdb4b67-3cb4-4e53-a42e-6eabc83cd23d</value>
+				<value>GUID 52bb2803-f95e-4050-a86a-2954baebafb4</value>
+			</AggregatesList>
+		</IComponent>
+		<IFolder type="e">
+			<_id type="a">GUID cfdb4b67-3cb4-4e53-a42e-6eabc83cd23d</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">Files</_name>
+			<_modifiedTimeWeak type="a">11.24.2026::8:43:46</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.24.2026::8:43:46</_modifiedTime>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\LibraryPackage\LibraryPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage</_hsubsystem>
+							<_hname type="a">LibraryPackage</_hname>
+							<_hid type="a">GUID fb56febb-fce5-42b4-8f46-a47d1abd3711</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Rear\InterfacePackage\InterfacePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Rear</_hsubsystem>
+							<_hname type="a">InterfacePackage</_hname>
+							<_hid type="a">GUID 9a416395-58b6-406b-9296-97a46a93d94b</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Rear\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Rear::PlatformPackage</_hsubsystem>
+							<_hname type="a">CorePackage</_hname>
+							<_hid type="a">GUID cf5f36ba-df9d-4f64-aa9a-a9ce80356d40</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\HalPackage\HalPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage</_hsubsystem>
+							<_hname type="a">HalPackage</_hname>
+							<_hid type="a">GUID c3208a24-0d78-4ab8-9ed8-3648ffb9ff38</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">SleepController</_hname>
+							<_hid type="a">GUID bc4ce085-2910-4ff7-b32b-082d1d89db38</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\TaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">LinUserCallbackToTask10ms</_hname>
+							<_hid type="a">GUID 855eccdc-2522-4240-8a39-ebbe7f099f12</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task10msPackage\Task10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage::Task10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">SequenceChecker10ms</_hname>
+							<_hid type="a">GUID 70b59944-9fae-436b-9f2a-7cf9f2552533</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task10msPackage\Task10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage::Task10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">SwController</_hname>
+							<_hid type="a">GUID 0d4b1da5-e5f0-4091-b8c3-1394ed7c6c68</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task10msPackage\SystemPackage\SystemPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage::Task10msPackage</_hsubsystem>
+							<_hname type="a">SystemPackage</_hname>
+							<_hid type="a">GUID 5bdcfc48-0305-4537-85de-407f76d2fb1a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task10msPackage\Task10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage::Task10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TouchIcCommunicator</_hname>
+							<_hid type="a">GUID a0b57fc2-d63d-4e87-a9d4-e110355def68</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\TaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">Task10msToLinUserCallback</_hname>
+							<_hid type="a">GUID 6e1ceb50-7559-44ea-8027-19a5ea501abd</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task1msPackage\Task1msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage</_hsubsystem>
+							<_hname type="a">Task1msPackage</_hname>
+							<_hid type="a">GUID a4818a78-97dd-4e3d-bf7f-8352b363be87</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\TaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">Task1msToTask10ms</_hname>
+							<_hid type="a">GUID 0eed00d7-7509-48f5-ad8d-085e746d16c1</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestHalStubPackage\TestHalStubPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage</_hsubsystem>
+							<_hname type="a">TestHalStubPackage</_hname>
+							<_hid type="a">GUID 5bbed93f-7bf1-4ddf-aaae-01d054809171</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestLibraryPackage\TestLibraryPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage</_hsubsystem>
+							<_hname type="a">TestLibraryPackage</_hname>
+							<_hid type="a">GUID 0be0a8f0-d6a1-4d84-83b5-ec732e873f24</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestCorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestSleepController</_hname>
+							<_hid type="a">GUID a67ba086-23ee-4345-bbda-ea19ec12e341</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestLinUserCallbackToTask10ms</_hname>
+							<_hid type="a">GUID bc6d743d-40ea-454c-ad6d-a1420035b770</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask10msPackage\TestTask10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage::TestTask10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestSwController</_hname>
+							<_hid type="a">GUID 54203b63-5931-498e-bc00-a9e235b1a03a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask10msPackage\TestSystemPackage\TestSystemPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage::TestTask10msPackage</_hsubsystem>
+							<_hname type="a">TestSystemPackage</_hname>
+							<_hid type="a">GUID 0417fbba-bba2-489f-88a7-55db20819cfc</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask10msPackage\TestTask10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage::TestTask10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestTouchIcCommunicator</_hname>
+							<_hid type="a">GUID 980d5f42-29f1-4a6e-bd38-13613936cb1a</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestTask10msToLinUserCallback</_hname>
+							<_hid type="a">GUID 84b17524-6202-428f-b37c-a9a7e3c5168e</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask1msPackage\TestTask1msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage</_hsubsystem>
+							<_hname type="a">TestTask1msPackage</_hname>
+							<_hid type="a">GUID d7fab365-8522-4152-a990-c97778b4e7b2</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTaskPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestTask1msToTask10ms</_hname>
+							<_hid type="a">GUID b4f6aee0-ff26-4048-805b-d8122dcdd30b</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Rear\PlatformPackage\TestCorePackage\TestCorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Rear::PlatformPackage</_hsubsystem>
+							<_hname type="a">TestCorePackage</_hname>
+							<_hid type="a">GUID 61c00f5b-d7db-46f1-b323-cd7dd53fcd67</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\TaskPackage\Task10msPackage\AluFaultCheckerPackage\AluFaultCheckerPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::CorePackage::TaskPackage::Task10msPackage</_hsubsystem>
+							<_hname type="a">AluFaultCheckerPackage</_hname>
+							<_hid type="a">GUID 3fcef1b2-3012-468f-b221-16b1e96f47f0</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask10msPackage\TestAluFaultCheckerPackage\TestAluFaultCheckerPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage::TestTask10msPackage</_hsubsystem>
+							<_hname type="a">TestAluFaultCheckerPackage</_hname>
+							<_hid type="a">GUID 31185e63-61d7-4d96-b537-8c5ef80e0bda</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IClass</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestTaskPackage\TestTask10msPackage\TestTask10msPackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage::TestCorePackage::TestTaskPackage::TestTask10msPackage</_hsubsystem>
+							<_hclass type="a">TopLevel</_hclass>
+							<_hname type="a">TestSequenceChecker10ms</_hname>
+							<_hid type="a">GUID 2cd188b2-b1bd-41a6-836c-77df21a5743c</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		<ICodeGenConfigInfo type="e">
+			<_id type="a">GUID 52bb2803-f95e-4050-a86a-2954baebafb4</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">C_CG</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Configuration</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Environment</_Name>
+													<_Value type="a">MSVC</_Value>
+													<_Type type="a">Enum</_Type>
+													<_ExtraTypeInfo type="a">NXP,NXT,EV3,RCX,Cygwin,MSVC</_ExtraTypeInfo>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">MSVC</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">BuildInIDE</_Name>
+													<_Value type="a">True</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">VSConfig</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+							<_hname type="a">VisualStudioConfiguration</_hname>
+							<_hid type="a">GUID 2004e697-4929-41b2-bbde-89f53ed5d048</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.12.2026::2:34:10</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.12.2026::2:34:10</_modifiedTime>
+			<_scopeType type="a">Explicit</_scopeType>
+			<_instrumentation type="a">None</_instrumentation>
+			<_timeModel type="a">RealTime</_timeModel>
+			<m_generateActors type="a">1</m_generateActors>
+			<_statechartImplementation type="a">Flat</_statechartImplementation>
+			<_checksList type="a">0 ,</_checksList>
+			<_checksList_Default type="a">1</_checksList_Default>
+			<ScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</ScopeElements>
+			<InitialInstances type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</InitialInstances>
+			<weakCGTime type="a">11.12.2026::2:34:10</weakCGTime>
+			<strongCGTime type="a">11.12.2026::2:34:10</strongCGTime>
+			<AnimScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</AnimScopeElements>
+			<m_allInAnimScope type="a">1</m_allInAnimScope>
+			<m_generateUsecases type="a">0</m_generateUsecases>
+			<AggregatesList type="e">
+				<value>GUID c1ef3286-3c1d-4e41-b873-491093cc8606</value>
+				<value>GUID 378ff58a-0435-40de-8f39-29c19d424276</value>
+				<value>GUID 7224d052-4d81-4154-bdbd-26e0eda579b5</value>
+				<value>GUID fb99a6d1-9c99-4155-b31e-76c7e0078bd6</value>
+				<value>GUID aef6fbda-9749-40c7-b915-53276d5da0a0</value>
+				<value>GUID 79531275-fe06-44c6-aeaf-155b1525b8cf</value>
+			</AggregatesList>
+		</ICodeGenConfigInfo>
+		<IMHyperLink type="e">
+			<_id type="a">GUID c1ef3286-3c1d-4e41-b873-491093cc8606</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">10.20.2026::0:36:41</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+				</INObjectHandle>
+			</_dependsOn>
+			<_linkDispName type="a">Edit Makefile</_linkDispName>
+			<_linkType type="a">FREE</_linkType>
+			<_linkTarget type="a">RearPFCoreUTComponent.mak</_linkTarget>
+			<isConfigurationFileHyperLink type="a">1</isConfigurationFileHyperLink>
+		</IMHyperLink>
+		<ITag type="e">
+			<_id type="a">GUID 378ff58a-0435-40de-8f39-29c19d424276</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDESolution</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID e5ca17c7-11bd-452b-9b7f-7a48cdac54fa</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID e5ca17c7-11bd-452b-9b7f-7a48cdac54fa</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_value type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\50_PF_UTR\01_2wk\RL78\03_Rear\CoreUT\VSConfig\VSConfig.sln</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID 7224d052-4d81-4154-bdbd-26e0eda579b5</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEName</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID 9d3d22a0-402d-4735-8851-96b6ea180035</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID 9d3d22a0-402d-4735-8851-96b6ea180035</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_value type="a">VisualStudio</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID fb99a6d1-9c99-4155-b31e-76c7e0078bd6</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEProject</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID bd49b0c6-a08e-40f5-9ccb-044cbe41eb4f</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID bd49b0c6-a08e-40f5-9ccb-044cbe41eb4f</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_value type="a">VSConfig</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID aef6fbda-9749-40c7-b915-53276d5da0a0</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEWorkspace</_name>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID d7894b1b-8a69-4abc-a925-f6279ed3e4cb</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID d7894b1b-8a69-4abc-a925-f6279ed3e4cb</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<_value type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\50_PF_UTR\01_2wk\RL78\03_Rear\CoreUT\VSConfig</_value>
+		</ILiteralSpecification>
+		<IFolder type="e">
+			<_id type="a">GUID 79531275-fe06-44c6-aeaf-155b1525b8cf</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">VSConfig</_name>
+			<_modifiedTimeWeak type="a">11.12.2026::2:34:10</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.12.2026::2:34:10</_modifiedTime>
+			<m_path type="a">..\..\..\50_PF_UTR\01_2wk\RL78\03_Rear\CoreUT\VSConfig</m_path>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

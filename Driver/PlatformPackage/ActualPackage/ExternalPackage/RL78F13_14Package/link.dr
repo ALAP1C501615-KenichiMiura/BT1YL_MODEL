@@ -1,0 +1,115 @@
+;/*
+;******************************************************************************
+;* Copyright(C) 2010 Renesas Electronics Corporation
+;* RENESAS ELECTRONICS CONFIDENTIAL AND PROPRIETARY
+;* This program must be used solely for the purpose for which
+;* it was furnished by Renesas Electronics Corporation. No part of this
+;* program may be reproduced or disclosed to others, in any
+;* form, without the prior written permission of Renesas Electronics
+;* Corporation.
+;*
+;* This device driver was created by CodeGenerator for RL78/F13
+;* 16-Bit Single-Chip Microcontrollers
+;* Filename:	    link.dr
+;* Abstract:	    This is the link file.
+;* APIlib:
+;* Device:	        R5F10BGG
+;* Compiler:	    CA78K0R
+;* Creation date:	2026/06/11
+;******************************************************************************
+;*/
+; [Sample of Link Directive File]
+; *************************************************************
+; Link Directive File is created by users when memory or segment
+; location needs to be changed from the default as the following
+; cases, for instance:
+;    1. In case the stack area should be in fixed area
+;    2. In case the external memory should be used
+;
+; Please change the start address, the size of memory, 
+; and the name of memory or segment according to your system,
+; and link this file with -D linker option if necessary.
+;
+;   MEMORY directive : Declares an address in installed memory.
+;                      Devides memory into two or more areas and
+;                      specifies a memory area
+;   MERGE directive  : Specifies location of a segment
+; *************************************************************
+
+; <Example on how to specify the stack area>
+;  Please specify the linker option -SSTK.
+;  The stack area should be in the internal RAM area.
+;
+;      START ADDRESS, STACK SIZE
+;memory STK : ( 0FB000H, 100H )
+; <Example of locating data in external memory>
+; The section name output by C compiler can be changed with
+; #pragma section function.
+;
+; If the name of ROMization-related section which has global
+; variables with initial values is changed, the modification of
+; C start-up routine will be required. 
+; Please refer the CC78K0R C Compiler Language User's Manual 
+; Language Chap.11 in detail.
+;
+; ex. This is the example of renaming the @@DATAL segment.
+;   #pragma section @@DATAL EXTDATA
+;
+;   By the following directives, "EXTDATA" segment is located in EXMEM area.
+;
+;        START ADDRESS, MEMORY SIZE
+
+MEMORY ROM0		: (000000H , 000C4H)	; 割り込みベクタ、CALLT、オプションバイト
+MEMORY ROMD		: (0000C4H , 0001CH)	; デバッガ領域（ROMチェック対象外）
+MEMORY ROM	    : (0000E0H , 0FD20H)	; near領域
+MEMORY OCROM	: (00FE00H , 00200H)	; for onchip debug working area( set same value as "device option in CA78K0R property")
+
+MEMORY BU_RAM	: (0FEF00H , 00020H)	;/* Backup RAM area */
+MEMORY STACK	: (0FEF20H , 00578H)
+MEMORY RAM		: (0FF498H , 00988H)
+MEMORY SRAM		: (0FFE20H , 000E0H)
+
+MEMORY DFLS0	: (0F1000H , 00400H)
+MEMORY DFLS1	: (0F1400H , 00400H)
+MEMORY DFLS2	: (0F1800H , 00400H)
+
+;-----------------------------------
+; near領域配置 (00000H-0FFFFH）
+;-----------------------------------
+MERGE @@CALT	:= ROM0				    ; callt関数のテーブル用セグメント
+MERGE @@BASE	:= ROM				    ; callt関数・割り込み関数用セグメント
+MERGE @@CODE	:= ROM				    ; コード部用セグメント
+;MERGE @@LBASE	:= ROM				    ; ライブラリ・callt関数用セグメント
+MERGE @@LCODE	:= ROM				    ; ライブラリ・コード用セグメント
+MERGE @@SWVER	: AT( 2FF0H ) = ROM     ; ソフトバージョン
+
+;-----------------------------------
+; far領域配置
+;-----------------------------------
+MERGE @@CODEL	:= ROM				; コード部用セグメント
+MERGE @@LCODEL	:= ROM				; ライブラリ・コード用セグメント
+MERGE @@R_INIT	:= ROM				; near初期化データ用セグメント（初期値あり）
+MERGE @@RLINIT	:= ROM				; far初期化データ用セグメント（初期値あり）
+MERGE @@R_INIS	:= ROM				; 初期化データ用セグメント（初期値ありsreg変数）
+;MERGE @@CNSTL	:= ROMC				; far領域用に追加
+
+;-----------------------------------
+; near領域配置 (FEF00H-FFFFFH）
+;-----------------------------------
+MERGE @@INIT	:= RAM				; データ領域用セグメント（初期値あり）
+MERGE @@DATA	:= RAM				; データ領域用セグメント（初期値なし）
+MERGE @@BITS	:= SRAM				; boolean型変数，bit型変数用セグメント
+MERGE @@INIS	:= SRAM				; データ領域用セグメント（初期値ありsreg変数）
+MERGE @@DATS	:= SRAM				; データ領域用セグメント（初期値なしsreg変数）
+
+;-----------------------------------
+; far領域配置
+;-----------------------------------
+MERGE @@INITL	:= RAM				; データ領域用セグメント（初期値あり）
+MERGE @@DATAL	:= RAM				; データ領域用セグメント（初期値なし）
+
+; user定義配置
+MERGE @@BACKUP	:= BU_RAM	;
+MERGE DFLSEOL	:= DFLS0	;
+MERGE DFLSRUN1	:= DFLS1	;
+MERGE DFLSRUN2	:= DFLS2	;

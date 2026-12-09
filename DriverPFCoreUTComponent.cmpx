@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<IComponent type="e">
+			<_id type="a">GUID cb01ed4e-b826-4b16-82db-1cc225ce431d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">DriverPFCoreUTComponent</_name>
+			<_modifiedTimeWeak type="a">11.17.2026::5:12:12</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.17.2026::5:12:12</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<m_buildType type="a">Library</m_buildType>
+			<m_configActive type="r">
+				<ICodeGenConfigInfoHandle type="e">
+					<_hm2Class type="a">ICodeGenConfigInfo</_hm2Class>
+					<_hid type="a">GUID 1b785de2-0728-48eb-b8ee-630230ab4c38</_hid>
+				</ICodeGenConfigInfoHandle>
+			</m_configActive>
+			<VariationPoints type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</VariationPoints>
+			<SelectedVariants type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</SelectedVariants>
+			<weakCGTime type="a">11.17.2026::5:12:12</weakCGTime>
+			<strongCGTime type="a">11.17.2026::5:12:12</strongCGTime>
+			<AggregatesList type="e">
+				<value>GUID 760dbc16-1f53-4a8b-9cbf-45134f22dfa7</value>
+				<value>GUID 1b785de2-0728-48eb-b8ee-630230ab4c38</value>
+			</AggregatesList>
+		</IComponent>
+		<IFolder type="e">
+			<_id type="a">GUID 760dbc16-1f53-4a8b-9cbf-45134f22dfa7</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">Files</_name>
+			<_modifiedTimeWeak type="a">11.17.2026::5:12:12</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.17.2026::5:12:12</_modifiedTime>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Driver\InterfacePackage\InterfacePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Driver</_hsubsystem>
+							<_hname type="a">InterfacePackage</_hname>
+							<_hid type="a">GUID 0d66965d-5e93-4786-b983-b9014dc3aa90</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Driver\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Driver::PlatformPackage</_hsubsystem>
+							<_hname type="a">CorePackage</_hname>
+							<_hid type="a">GUID 770206f8-cdf9-4bf1-b782-4cf9bd2132f2</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Driver\PlatformPackage\TestCorePackage\TestCorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Driver::PlatformPackage</_hsubsystem>
+							<_hname type="a">TestCorePackage</_hname>
+							<_hid type="a">GUID e53462be-114b-466e-a5ac-b32b48cbbe4d</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\CorePackage\CorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage</_hsubsystem>
+							<_hname type="a">CorePackage</_hname>
+							<_hid type="a">GUID 32adcced-d92e-4b3e-b2c7-55adbaf77d93</_hid>
+						</IHandle>
+					
+					
+						<IHandle type="e">
+							<_hm2Class type="a">ISubsystem</_hm2Class>
+							<_hfilename type="a">.\Common\PlatformPackage\TestCorePackage\TestCorePackage.sbsx</_hfilename>
+							<_hsubsystem type="a">Common::PlatformPackage</_hsubsystem>
+							<_hname type="a">TestCorePackage</_hname>
+							<_hid type="a">GUID abe106fc-f536-4c09-990a-63c853946eb5</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		<ICodeGenConfigInfo type="e">
+			<_id type="a">GUID 1b785de2-0728-48eb-b8ee-630230ab4c38</_id>
+			<_myState type="a">8192</_myState>
+			<_properties type="p"><IPropertyContainer type="e">
+				<Subjects type="c">
+					<IRPYRawContainer type="e">
+						<IPropertySubject type="e">
+							<_Name type="a">CG</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Configuration</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">MainGenerationScheme</_Name>
+													<_Value type="a">None</_Value>
+													<_Type type="a">Enum</_Type>
+													<_ExtraTypeInfo type="a">Full,UserInitializationOnly,None</_ExtraTypeInfo>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+						<IPropertySubject type="e">
+							<_Name type="a">C_CG</_Name>
+							<Metaclasses type="c">
+								<IRPYRawContainer type="e">
+									<IPropertyMetaclass type="e">
+										<_Name type="a">Configuration</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">Environment</_Name>
+													<_Value type="a">MSVC</_Value>
+													<_Type type="a">Enum</_Type>
+													<_ExtraTypeInfo type="a">NXP,NXT,EV3,RCX,Cygwin,MSVC</_ExtraTypeInfo>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+									<IPropertyMetaclass type="e">
+										<_Name type="a">MSVC</_Name>
+										<Properties type="c">
+											<IRPYRawContainer type="e">
+												<IProperty type="e">
+													<_Name type="a">BuildInIDE</_Name>
+													<_Value type="a">True</_Value>
+													<_Type type="a">Bool</_Type>
+												</IProperty>
+												
+											</IRPYRawContainer>
+										</Properties>
+									</IPropertyMetaclass>
+									
+								</IRPYRawContainer>
+							</Metaclasses>
+						</IPropertySubject>
+						
+					</IRPYRawContainer>
+				</Subjects>
+			</IPropertyContainer>
+			</_properties>
+			<_name type="a">VSConfig</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+							<_hname type="a">VisualStudioConfiguration</_hname>
+							<_hid type="a">GUID 2004e697-4929-41b2-bbde-89f53ed5d048</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">11.12.2026::2:31:39</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.12.2026::2:31:39</_modifiedTime>
+			<_scopeType type="a">Explicit</_scopeType>
+			<_instrumentation type="a">None</_instrumentation>
+			<_timeModel type="a">RealTime</_timeModel>
+			<m_generateActors type="a">1</m_generateActors>
+			<_statechartImplementation type="a">Flat</_statechartImplementation>
+			<_checksList type="a">0 ,</_checksList>
+			<_checksList_Default type="a">1</_checksList_Default>
+			<ScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</ScopeElements>
+			<InitialInstances type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</InitialInstances>
+			<weakCGTime type="a">11.12.2026::2:31:39</weakCGTime>
+			<strongCGTime type="a">11.12.2026::2:31:39</strongCGTime>
+			<AnimScopeElements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</AnimScopeElements>
+			<m_allInAnimScope type="a">1</m_allInAnimScope>
+			<m_generateUsecases type="a">0</m_generateUsecases>
+			<AggregatesList type="e">
+				<value>GUID ca1bd827-e84d-43b3-89bd-d66d3628e4f0</value>
+				<value>GUID e4dc387e-fb6b-4f7d-aaf8-69763d26ece3</value>
+				<value>GUID 14117014-1b2f-4c84-b192-8fea8cda166f</value>
+				<value>GUID c7d57c21-2681-4864-8ead-612a12d769c5</value>
+				<value>GUID dae29713-db3d-4f21-832b-1c856a85f262</value>
+				<value>GUID 5be80aec-f8dd-41ae-8f6b-d65ef4549f4e</value>
+			</AggregatesList>
+		</ICodeGenConfigInfo>
+		<IMHyperLink type="e">
+			<_id type="a">GUID ca1bd827-e84d-43b3-89bd-d66d3628e4f0</_id>
+			<_modifiedTimeWeak type="a">1.2.1990::0:0:0</_modifiedTimeWeak>
+			<_modifiedTime type="a">2.10.2026::0:33:44</_modifiedTime>
+			<_dependsOn type="r">
+				<INObjectHandle type="e">
+				</INObjectHandle>
+			</_dependsOn>
+			<_linkDispName type="a">Edit Makefile</_linkDispName>
+			<_linkType type="a">FREE</_linkType>
+			<_linkTarget type="a">DriverPFCoreUTComponent.mak</_linkTarget>
+			<isConfigurationFileHyperLink type="a">1</isConfigurationFileHyperLink>
+		</IMHyperLink>
+		<ITag type="e">
+			<_id type="a">GUID e4dc387e-fb6b-4f7d-aaf8-69763d26ece3</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEName</_name>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID 20b0edba-fa4f-4730-9b6a-4f05eed5abcc</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID 20b0edba-fa4f-4730-9b6a-4f05eed5abcc</_id>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_value type="a">VisualStudio</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID 14117014-1b2f-4c84-b192-8fea8cda166f</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEProject</_name>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID 6ec17078-df15-4c7b-b20a-67c466ab3f46</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID 6ec17078-df15-4c7b-b20a-67c466ab3f46</_id>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_value type="a">VSConfig</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID c7d57c21-2681-4864-8ead-612a12d769c5</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDEWorkspace</_name>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID 3786a6c5-b110-493b-bb17-b32131a2937a</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID 3786a6c5-b110-493b-bb17-b32131a2937a</_id>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_value type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\50_PF_UTR\01_2wk\RL78\01_Driver\CoreUT\VSConfig</_value>
+		</ILiteralSpecification>
+		<ITag type="e">
+			<_id type="a">GUID dae29713-db3d-4f21-832b-1c856a85f262</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">IDESolution</_name>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypes</_hsubsystem>
+					<_hname type="a">RhpString</_hname>
+					<_hid type="a">GUID ae5e3720-4e3e-40f1-9346-9a8b4e501f35</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<AggregatesList type="e">
+				<value>GUID 7048c251-878d-4aee-bd5e-176e13a5ec62</value>
+			</AggregatesList>
+		</ITag>
+		<ILiteralSpecification type="e">
+			<_id type="a">GUID 7048c251-878d-4aee-bd5e-176e13a5ec62</_id>
+			<_modifiedTimeWeak type="a">9.16.2026::9:33:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.16.2026::9:33:57</_modifiedTime>
+			<_value type="a">C:\svn\BT1YL\06_Software\120_SW-DD_UT\50_PF_UTR\01_2wk\RL78\01_Driver\CoreUT\VSConfig\VSConfig.sln</_value>
+		</ILiteralSpecification>
+		<IFolder type="e">
+			<_id type="a">GUID 5be80aec-f8dd-41ae-8f6b-d65ef4549f4e</_id>
+			<_myState type="a">73728</_myState>
+			<_name type="a">VSConfig</_name>
+			<_modifiedTimeWeak type="a">11.12.2026::2:31:39</_modifiedTimeWeak>
+			<_modifiedTime type="a">11.12.2026::2:31:39</_modifiedTime>
+			<m_path type="a">..\..\..\50_PF_UTR\01_2wk\RL78\01_Driver\CoreUT\VSConfig</m_path>
+			<Elements type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Elements>
+			<Files type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Files>
+		</IFolder>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

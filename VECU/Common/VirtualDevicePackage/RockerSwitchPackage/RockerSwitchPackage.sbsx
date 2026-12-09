@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RhapsodyArchive>
+	<MagicNumber></MagicNumber>
+	<CODE-PAGE>932</CODE-PAGE>
+	<version>110.0.2</version>
+	<lang>C</lang>
+	<BuildNo>202512161046</BuildNo>
+	<RMMMinimumClientVersion>100.0</RMMMinimumClientVersion>
+	
+	<RHAPSODY-MODEL>
+	<ISubsystem type="e">
+			<_id type="a">GUID 6c7fd95f-129f-483f-9d76-53a5c56ed04e</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">RockerSwitchPackage</_name>
+			<_modifiedTimeWeak type="a">10.22.2026::9:21:28</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\..\..\Driver\Driver.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Driver</_hsubsystem>
+					<_hname type="a">VecuStructureView</_hname>
+					<_hid type="a">GUID fd4f1a31-3a62-4018-bf16-88ccfc6675b5</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">9.25.2026::0:13:25</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<weakCGTime type="a">10.22.2026::9:21:28</weakCGTime>
+			<strongCGTime type="a">10.22.2026::9:14:22</strongCGTime>
+			<_defaultComposite type="s">GUID 0e4827e1-5e84-4ca6-9561-de1642803724</_defaultComposite>
+			<_eventsBaseID type="a">-1</_eventsBaseID>
+			<_configurationRelatedTime type="a">1.2.1990::0:0:0</_configurationRelatedTime>
+			<AggregatesList type="e">
+				<value>GUID 0e4827e1-5e84-4ca6-9561-de1642803724</value>
+				<value>GUID 6d80a42f-c3dc-4767-a398-52a59fc086df</value>
+			</AggregatesList>
+		</ISubsystem>
+		<IClass type="e">
+			<_id type="a">GUID 0e4827e1-5e84-4ca6-9561-de1642803724</_id>
+			<_myState type="a">40960</_myState>
+			<_name type="a">TopLevel</_name>
+			<_modifiedTimeWeak type="a">10.22.2026::9:14:22</_modifiedTimeWeak>
+			<_modifiedTime type="a">1.2.1990::0:0:0</_modifiedTime>
+			<weakCGTime type="a">10.22.2026::9:14:22</weakCGTime>
+			<strongCGTime type="a">10.22.2026::9:14:22</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<_classModifier type="a">Unspecified</_classModifier>
+		</IClass>
+		<IClass type="e">
+			<_id type="a">GUID 6d80a42f-c3dc-4767-a398-52a59fc086df</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">UpDownSwitch</_name>
+			<_modifiedTimeWeak type="a">10.22.2026::9:21:41</_modifiedTimeWeak>
+			<_theMainDiagram type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IDiagram</_hm2Class>
+					<_hfilename type="a">.\..\..\..\Driver\Driver.sbsx</_hfilename>
+					<_hsubsystem type="a">VECU::Driver</_hsubsystem>
+					<_hname type="a">VecuStructureView</_hname>
+					<_hid type="a">GUID fd4f1a31-3a62-4018-bf16-88ccfc6675b5</_hid>
+				</IHandle>
+			</_theMainDiagram>
+			<_modifiedTime type="a">10.22.2026::9:21:41</_modifiedTime>
+			<_lastID type="a">6</_lastID>
+			<weakCGTime type="a">10.22.2026::9:21:41</weakCGTime>
+			<strongCGTime type="a">10.22.2026::9:14:22</strongCGTime>
+			<_itsStateChart type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_itsStateChart>
+			<Associations type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Associations>
+			<_classModifier type="a">Unspecified</_classModifier>
+			<AggregatesList type="e">
+				<value>GUID 9aaa6a89-3e48-478d-8cc1-d114853d3ed0</value>
+				<value>GUID 02e7dd09-4d95-4560-9247-c819ba51c2ad</value>
+				<value>GUID 78e5b22d-c461-4f1f-8bcd-4a275dab39da</value>
+				<value>GUID 6cb7e916-2614-422b-afa5-65477e32b281</value>
+				<value>GUID 4f88ccde-fe3d-4157-ad70-84d3b959d698</value>
+				<value>GUID a585a140-ae5d-414f-87a6-12a63c1f7a32</value>
+			</AggregatesList>
+		</IClass>
+		<IType type="e">
+			<_id type="a">GUID 9aaa6a89-3e48-478d-8cc1-d114853d3ed0</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">UP_DOWN_SWITCH_STATE</_name>
+			<_modifiedTimeWeak type="a">10.22.2026::9:14:22</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.24.2026::23:31:58</_modifiedTime>
+			<_lastID type="a">5</_lastID>
+			<_declaration type="a">#define %25s_OFF					0%0D
+#define %25s_UP					3%0D
+#define %25s_DOWN					1%0D
+#define %25s_AUTO_UP				4%0D
+#define %25s_AUTO_DOWN			2%0D
+#define %25s_EXPRESS_SHORTED		5%0D
+#define %25s_UP_DOWN_SHORTED		6%0D
+#define %25s_UP_DOWN_AUTO_SHORTED	7</_declaration>
+			<_kind type="a">Language</_kind>
+		</IType>
+		<IConstructor type="e">
+			<_id type="a">GUID 02e7dd09-4d95-4560-9247-c819ba51c2ad</_id>
+			<_myState type="a">8192</_myState>
+			<_modifiedTimeWeak type="a">8.3.2026::7:9:48</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.3.2026::7:9:48</_modifiedTime>
+			<_virtual type="a">0</_virtual>
+			<Args type="c">
+				<IRPYRawContainer type="e">
+				</IRPYRawContainer>
+			</Args>
+			<_returnType type="r">
+				<IHandle type="e">
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<_itsBody type="p"><IBody type="e">
+				<_bodyData type="a">me-&gt;upDownSwitchState = 0;</_bodyData>
+			</IBody>
+			</_itsBody>
+		</IConstructor>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID 78e5b22d-c461-4f1f-8bcd-4a275dab39da</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ReadUp</_name>
+			<_modifiedTimeWeak type="a">9.24.2026::23:33:52</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.24.2026::23:33:52</_modifiedTime>
+			<_lastID type="a">2</_lastID>
+			<_virtual type="a">0</_virtual>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<_itsBody type="p"><IBody type="e">
+				<_bodyData type="a">u8 l_retVal;%0D
+%0D
+switch(me-&gt;upDownSwitchState)%0D
+{%0D
+case UP_DOWN_SWITCH_STATE_OFF:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_DOWN:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_UP:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_DOWN:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_EXPRESS_SHORTED:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_AUTO_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+default:%0D
+	l_retVal = 1;%0D
+	break;%0D
+}%0D
+%0D
+*o_pinLevel = l_retVal;</_bodyData>
+			</IBody>
+			</_itsBody>
+			<AggregatesList type="e">
+				<value>GUID 0820d5ec-1101-42af-812a-7d811bdc2b99</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IArgument type="e">
+			<_id type="a">GUID 0820d5ec-1101-42af-812a-7d811bdc2b99</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">o_pinLevel</_name>
+			<_modifiedTimeWeak type="a">8.3.2026::7:11:16</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.3.2026::7:11:16</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+					<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+					<_hname type="a">u8</_hname>
+					<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<_argumentDirection type="a">Out</_argumentDirection>
+		</IArgument>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID 6cb7e916-2614-422b-afa5-65477e32b281</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ReadDown</_name>
+			<_modifiedTimeWeak type="a">9.25.2026::0:11:57</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.25.2026::0:11:57</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">0</_virtual>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<_itsBody type="p"><IBody type="e">
+				<_bodyData type="a">u8 l_retVal;%0D
+%0D
+switch(me-&gt;upDownSwitchState)%0D
+{%0D
+case UP_DOWN_SWITCH_STATE_OFF:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_DOWN:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_UP:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_DOWN:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_EXPRESS_SHORTED:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_AUTO_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+default:%0D
+	l_retVal = 1;%0D
+	break;%0D
+}%0D
+%0D
+*o_pinLevel = l_retVal;</_bodyData>
+			</IBody>
+			</_itsBody>
+			<AggregatesList type="e">
+				<value>GUID 9b9447a9-022e-4b51-9c39-c2b315e0c461</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IArgument type="e">
+			<_id type="a">GUID 9b9447a9-022e-4b51-9c39-c2b315e0c461</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">o_pinLevel</_name>
+			<_modifiedTimeWeak type="a">8.3.2026::7:12:4</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.3.2026::7:12:4</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+					<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+					<_hname type="a">u8</_hname>
+					<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<_argumentDirection type="a">Out</_argumentDirection>
+		</IArgument>
+		<IPrimitiveOperation type="e">
+			<_id type="a">GUID 4f88ccde-fe3d-4157-ad70-84d3b959d698</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">ReadAuto</_name>
+			<_modifiedTimeWeak type="a">9.25.2026::0:13:28</_modifiedTimeWeak>
+			<_modifiedTime type="a">9.25.2026::0:13:28</_modifiedTime>
+			<_lastID type="a">1</_lastID>
+			<_virtual type="a">0</_virtual>
+			<_returnType type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hsubsystem type="a">PredefinedTypesC</_hsubsystem>
+					<_hname type="a">void</_hname>
+					<_hid type="a">GUID 1ae3fac8-89cb-11d2-b813-00104b3e6572</_hid>
+				</IHandle>
+			</_returnType>
+			<_abstract type="a">0</_abstract>
+			<_final type="a">0</_final>
+			<_concurrency type="a">Sequential</_concurrency>
+			<_protection type="a">iPublic</_protection>
+			<_static type="a">0</_static>
+			<_constant type="a">0</_constant>
+			<_itsBody type="p"><IBody type="e">
+				<_bodyData type="a">u8 l_retVal;%0D
+%0D
+switch(me-&gt;upDownSwitchState)%0D
+{%0D
+case UP_DOWN_SWITCH_STATE_OFF:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_DOWN:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_UP:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_AUTO_DOWN:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_EXPRESS_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_SHORTED:%0D
+	l_retVal = 1;%0D
+	break;%0D
+case UP_DOWN_SWITCH_STATE_UP_DOWN_AUTO_SHORTED:%0D
+	l_retVal = 0;%0D
+	break;%0D
+default:%0D
+	l_retVal = 1;%0D
+	break;%0D
+}%0D
+%0D
+*o_pinLevel = l_retVal;</_bodyData>
+			</IBody>
+			</_itsBody>
+			<AggregatesList type="e">
+				<value>GUID f3dfb42c-6b45-41fe-a9c5-e259b210db4d</value>
+			</AggregatesList>
+		</IPrimitiveOperation>
+		<IArgument type="e">
+			<_id type="a">GUID f3dfb42c-6b45-41fe-a9c5-e259b210db4d</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">o_pinLevel</_name>
+			<_modifiedTimeWeak type="a">8.3.2026::7:12:42</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.3.2026::7:12:42</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+					<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+					<_hname type="a">u8</_hname>
+					<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<_argumentDirection type="a">Out</_argumentDirection>
+		</IArgument>
+		<IAttribute type="e">
+			<_id type="a">GUID a585a140-ae5d-414f-87a6-12a63c1f7a32</_id>
+			<_myState type="a">8192</_myState>
+			<_name type="a">upDownSwitchState</_name>
+			<Stereotypes type="c">
+				<IRPYRawContainer type="e">
+					
+						<IHandle type="e">
+							<_hm2Class type="a">IStereotype</_hm2Class>
+							<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_Profile.sbsx</_hfilename>
+							<_hsubsystem type="a">ALAP_Profile</_hsubsystem>
+							<_hname type="a">Set</_hname>
+							<_hid type="a">GUID 45dcd4fc-9509-481c-9bbf-e267f4c9082a</_hid>
+						</IHandle>
+					
+				</IRPYRawContainer>
+			</Stereotypes>
+			<_modifiedTimeWeak type="a">8.3.2026::7:17:17</_modifiedTimeWeak>
+			<_modifiedTime type="a">8.3.2026::7:17:17</_modifiedTime>
+			<_typeOf type="r">
+				<IHandle type="e">
+					<_hm2Class type="a">IType</_hm2Class>
+					<_hfilename type="a">.\..\..\..\..\..\..\..\..\..\..\..\IBM\Rhapsody\ALAP\Property\ALAP_PredefinedTypes.sbsx</_hfilename>
+					<_hsubsystem type="a">ALAP_PredefinedTypes</_hsubsystem>
+					<_hname type="a">u8</_hname>
+					<_hid type="a">GUID ae8835ee-abf2-41ee-bc50-383b3af4d23b</_hid>
+				</IHandle>
+			</_typeOf>
+			<_isOrdered type="a">0</_isOrdered>
+			<_protection type="a">iPrivate</_protection>
+			<_static type="a">0</_static>
+			<_isReferenceAttr type="a">0</_isReferenceAttr>
+			<_isConstant type="a">0</_isConstant>
+		</IAttribute>
+		
+	</RHAPSODY-MODEL>
+	<OslcLinks type="c">
+		<IRPYRawContainer type="e">
+		</IRPYRawContainer>
+	</OslcLinks>
+
+<INCLUDES-RHAPSODY-INDEX>false</INCLUDES-RHAPSODY-INDEX>
+</RhapsodyArchive>
+

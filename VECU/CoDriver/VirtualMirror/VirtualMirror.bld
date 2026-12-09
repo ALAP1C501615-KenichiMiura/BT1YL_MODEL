@@ -1,0 +1,22 @@
+gcc_compiler()
+
+inc_dir("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/VirtualMirror")
+src_files("$(PROJECT)/\.\./\.\./SourceCode/VECU/CoDriver/VirtualMirror/.+\.c")
+
+a2l_base("VirtualMirror_base.a2l")
+
+task_initial(TaskInit)
+task_periodic(Task1ms, 0.001)
+
+
+//Input
+input(VeDSP2O_U_ORVM_AdjustRight, VirtualMirror_AdjustRight)  // type = Boolean
+input(VeDSP2O_U_ORVM_AdjustUp, VirtualMirror_AdjustUp)  // type = Boolean
+input(VeDSP2O_U_ORVM_AdjustDnLeft, VirtualMirror_AdjustDnLeft)  // type = Boolean
+input(VeDSP2O_U_ORVM_Unfold, VirtualMirror_Unfold)  // type = Boolean
+input(VeDSP2O_U_ORVM_Fold, VirtualMirror_Fold)  // type = Boolean
+
+//Output
+output(VeORVMO_U_HorizPosRgtFdbk, VirtualMirror_HorizontalPosition)  // type = Float32
+output(VeORVMO_U_VertPosRgtFdbk, VirtualMirror_VerticalPosition)  // type = Float32
+output(xA_VeRFRI_U_FoldCurrentRgt, VirtualMirror_FoldCurrent)  // type = Float32
